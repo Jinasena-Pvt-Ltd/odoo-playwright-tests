@@ -315,12 +315,12 @@ test.describe('Fix Repair - How to Re-Estimate the Repair Quotation @module:fix_
     await shot('return-receipt', field('x_studio_return_receipt_location'));
     {
       const locInput = field('x_studio_return_receipt_location').locator('input').first();
-      for (const term of [FIX_REPAIR_TEST_CONFIG.returnReceiptLocationExample, 'BR-AM', 'Stock']) {
+      for (const term of [FIX_REPAIR_TEST_CONFIG.returnReceiptLocationExample, 'Stock']) {
         await locInput.fill(term);
         await page.waitForTimeout(2_500);
         const texts = await page.locator('.o-autocomplete--dropdown-menu, .o_field_many2one_dropdown').allInnerTexts();
         note(`return receipt search "${term}": ${JSON.stringify(texts)}`);
-        if (texts.join('').includes('BR-AM/Stock')) break;
+        if (texts.join('').includes(FIX_REPAIR_TEST_CONFIG.returnReceiptLocationExample)) break;
       }
       await pickOption(FIX_REPAIR_TEST_CONFIG.returnReceiptLocationExample);
     }

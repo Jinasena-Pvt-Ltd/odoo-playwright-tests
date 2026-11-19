@@ -1,5 +1,6 @@
 import { today } from '../../../core/utils/DateHelper';
 
+
 /** Static test configuration for the fix_repair module */
 export const FIX_REPAIR_TEST_CONFIG = {
   repairTypeNotUnderWarrantyNoSerial: 'Repair - Not Under Warranty (Without Ser',
@@ -18,6 +19,8 @@ export const FIX_REPAIR_TEST_CONFIG = {
   warrantyCardImagePath: 'images/WarrantyCard.jpg',
   jobLocationFactory: 'Factory Repair',
   jobLocationCentre: 'Centre Repair',
+  // The Return Receipt Location field only offers locations assigned to the ticket's 'Assigned to'
+  // user, so the test user must be assigned BR-AM/Stock (company 2) on the instance.
   returnReceiptLocationExample: 'BR-AM/Stock',
   // Confirmed to exist on the target instance (Data.txt) — used to reach the
   // "Send to Factory" step deterministically, rather than picking whichever

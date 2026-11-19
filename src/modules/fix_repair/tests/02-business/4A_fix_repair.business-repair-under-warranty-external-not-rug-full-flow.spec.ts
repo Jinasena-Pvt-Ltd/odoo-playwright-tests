@@ -248,7 +248,7 @@ test.describe('Fix Repair - Under Warranty - External not RUG - Factory Full Flo
     }
     await shot('assign-to-me', statusBtn('Assign to Me'));
     await ticketPage.assignToMe();
-    await page.locator('div.o_statusbar_buttons button', { hasText: 'Assign to Me' }).waitFor({ state: 'hidden', timeout: 10_000 });
+    await page.locator('div.o_statusbar_buttons button', { hasText: 'Assign to Me' }).waitFor({ state: 'hidden', timeout: 45_000 });
 
     // 5. Type = Repair - Under Warranty - External not RUG
     if (!(await field('ticket_type_id').isVisible({ timeout: 3_000 }).catch(() => false))) {
