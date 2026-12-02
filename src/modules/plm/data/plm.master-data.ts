@@ -8,4 +8,8 @@ export const PLM_TEST_CONFIG = {
   oldQty: 20,
   newQty: 18,
   ecoTypeName: 'BOM Updates',
+  // PLM_2: category used for the new item (tour: RM-GE-02).
+  categoryCode: 'RM-GE-02',
+  // PLM_3: ECO type used for the first BOM version.
+  npiTypeName: 'New Product Introduction',
 };
