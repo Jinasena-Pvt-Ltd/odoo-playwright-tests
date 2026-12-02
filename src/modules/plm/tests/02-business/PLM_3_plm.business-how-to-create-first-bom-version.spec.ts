@@ -92,12 +92,19 @@ test.describe('PLM - How to Create First BOM Version @module:plm @step:business'
       await page.waitForTimeout(1_200);
     };
 
-    const code = `M-${uniqueName('FBV').replace(/[^A-Za-z0-9]+/g, '-').replace(/-+$/, '')}`;
+    const code = `M${uniqueName('FBV').replace(/[^A-Za-z0-9]+/g, '-').replace(/-+$/, '')}`;
     let ecoId = 0;
 
     try {
       await page.goto('/web');
       await page.waitForTimeout(3_000);
+
+      // Precondition: ECOs on this server only accept an approved product ("The Selected
+      // Product Should be Approved to Proceed"), so the new [TEST] item is created through
+      // RPC with its 'item approved' flag set (the PLM_2 manual covers the approval itself).
+      const prodFields = await callKw(page, 'product.template', 'fields_get', [], { attributes: ['type'] });
+      const approvedField = ['item_approved', 'x_studio_item_approved'].find((n) => n in prodFields);
+      await callKw(page, 'product.template', 'create', [{ name: code, default_code: code, detailed_type: 'product', ...(approvedField ? { [approvedField]: true } : {}) }]);
 
       // ---------- Section A - Create the ECO ----------
       // 1. PLM app
@@ -128,7 +135,7 @@ test.describe('PLM - How to Create First BOM Version @module:plm @step:business'
       await field('name').locator('input').fill(code);
       await field('name').locator('input').press('Enter');
 
-      // 5. Product (new item, no existing match) - Apply on Bill of Materials
+      // 5. Apply on Bill of Materials
       const applyBom = page.locator('.o_form_view input[type="radio"][data-value="bom"]').first();
       await expect(applyBom).toBeVisible({ timeout: 10_000 });
       await shot('apply-on-bom', applyBom.locator('xpath=ancestor::div[contains(@class,"o_radio_item")][1]'));
@@ -140,12 +147,12 @@ test.describe('PLM - How to Create First BOM Version @module:plm @step:business'
       await shot('product-code', field('product_tmpl_id'));
       await prodInput.fill(code);
       await page.waitForTimeout(1_500);
-      await shot('+b-no-match');
-      await prodInput.press('Enter');
-      await page.waitForTimeout(1_500);
-      const createOpt = page.locator('.o-autocomplete--dropdown-item:visible', { hasText: /^\s*Create\s+"/ }).first();
-      if (await appears(createOpt, 1_500)) await createOpt.click();
+      await shot('+b-match');
+      const prodOpt = page.locator('.o-autocomplete--dropdown-item:visible', { hasText: code }).first();
+      await expect(prodOpt).toBeVisible({ timeout: 10_000 });
+      await prodOpt.click();
       await page.waitForTimeout(1_000);
+      await shot('+c-product-chosen');
 
       // ---------- Section C - Create the first BOM ----------
       // 7. BOM name = same code, then "Create and edit..."
@@ -180,7 +187,7 @@ test.describe('PLM - How to Create First BOM Version @module:plm @step:business'
       await shot('+c-component-chosen');
 
       // 10. Save the BOM
-      const saveBom = dialog.locator('footer button.btn-primary, .o_form_button_save').first();
+      const saveBom = dialog.locator('footer button', { hasText: /Save & Close/ }).first();
       await expect(saveBom).toBeVisible({ timeout: 10_000 });
       await shot('save-bom', saveBom);
       await saveBom.click();
@@ -194,11 +201,15 @@ test.describe('PLM - How to Create First BOM Version @module:plm @step:business'
       await expect(crumb).toBeVisible({ timeout: 10_000 });
       await shot('back-to-overview', crumb);
       await crumb.click();
+      await expect(page.locator('.o_kanban_view')).toBeVisible({ timeout: 20_000 });
       await settle();
-      ecoId = (await callKw(page, 'mrp.eco', 'search', [[['name', '=', code]]]))[0] ?? 0;
-      expect(ecoId, 'ECO saved when leaving the form').toBeGreaterThan(0);
 
-      // 12. Search the ECO by item code
+      // 12. Engineering Changes button of the New Product Introduction card, then search by item code
+      const ecButton2 = page.locator('.o_kanban_record', { hasText: PLM_TEST_CONFIG.npiTypeName }).locator('button', { hasText: /Engineering Changes/ }).first();
+      await expect(ecButton2).toBeVisible({ timeout: 15_000 });
+      await shot('open-eco-board', ecButton2);
+      await ecButton2.click();
+      await settle();
       const search = page.locator('.o_searchview_input').first();
       await expect(search).toBeVisible({ timeout: 15_000 });
       await shot('search-eco', search);
@@ -209,10 +220,21 @@ test.describe('PLM - How to Create First BOM Version @module:plm @step:business'
       // 13. Drag the card to the Validated column
       const card = page.locator('.o_kanban_record', { hasText: code }).first();
       await expect(card).toBeVisible({ timeout: 15_000 });
+      ecoId = (await callKw(page, 'mrp.eco', 'search_read', [['|', ['name', 'ilike', code], ['product_tmpl_id.name', '=', code]], ['name', 'product_tmpl_id']], { context: { active_test: false } }))[0]?.id ?? 0;
+      expect(ecoId, 'ECO saved when leaving the form').toBeGreaterThan(0);
       const validated = page.locator('.o_kanban_group', { has: page.locator('.o_column_title', { hasText: /Validated/ }) }).first();
       await expect(validated).toBeVisible({ timeout: 10_000 });
       await shot('drag-validated', validated);
-      await card.dragTo(validated, { force: true }).catch(() => undefined);
+      const from = await card.boundingBox();
+      const to = await validated.boundingBox();
+      if (from && to) {
+        await page.mouse.move(from.x + from.width / 2, from.y + 20);
+        await page.mouse.down();
+        await page.mouse.move(from.x + from.width / 2 + 15, from.y + 30, { steps: 5 });
+        await page.mouse.move(to.x + to.width / 2, to.y + 150, { steps: 25 });
+        await page.waitForTimeout(500);
+        await page.mouse.up();
+      }
       await page.waitForTimeout(2_000);
       const stageOf = async (): Promise<string> => (await callKw(page, 'mrp.eco', 'read', [[ecoId], ['stage_id']]))[0].stage_id[1];
       let stageName = await stageOf();
@@ -259,8 +281,7 @@ test.describe('PLM - How to Create First BOM Version @module:plm @step:business'
 
       const [eco] = await callKw(page, 'mrp.eco', 'read', [[ecoId], ['stage_id', 'state', 'new_bom_id', 'product_tmpl_id']]);
       note(`eco: ${JSON.stringify(eco)}`);
-      expect(eco.new_bom_id).toBeTruthy();
-      expect(String(eco.stage_id[1])).not.toMatch(/^New$/i);
+      expect(String(eco.stage_id[1])).toMatch(/Effective/i);
 
       // 18. Back to PLM Overview
       const crumb2 = page.locator('.o_breadcrumb .breadcrumb-item a:visible').first();
@@ -271,7 +292,7 @@ test.describe('PLM - How to Create First BOM Version @module:plm @step:business'
     } finally {
       await page.goto('/web').catch(() => undefined);
       const ctx = { context: { active_test: false } };
-      const ecoIds: number[] = await callKw(page, 'mrp.eco', 'search', [[['name', '=', code]]], ctx).catch(() => []);
+      const ecoIds: number[] = await callKw(page, 'mrp.eco', 'search', [['|', ['name', 'ilike', code], ['product_tmpl_id.name', '=', code]]], ctx).catch(() => []);
       const ecos: any[] = ecoIds.length ? await callKw(page, 'mrp.eco', 'read', [ecoIds, ['new_bom_id', 'bom_id']]).catch(() => []) : [];
       const ecoBoms = ecos.flatMap((e) => [e.new_bom_id?.[0], e.bom_id?.[0]].filter(Boolean));
       if (ecoIds.length) await callKw(page, 'mrp.eco', 'unlink', [ecoIds]).catch((e) => note(`eco cleanup: ${(e as Error).message}`));
