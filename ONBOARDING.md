@@ -47,6 +47,7 @@ Every `test.describe()` must carry **both** `@module:<domain>` and `@step:<step>
 | Add a page object | `/new-page <domain> <ModelName>` |
 | Debug a failing test | `/debug-test` |
 | Review before committing | `/review-tests src/modules/<domain>/tests/` |
+| Publish a generated guide to Odoo Knowledge | `/upload-knowledge <domain> [slug]` |
 
 ---
 
@@ -132,6 +133,48 @@ Use this during development. Run all configured roles only before raising a PR.
 
 ---
 
+### Tours → Tests → Manuals
+
+If you have an Odoo Tour Recorder JSON export, hand it to Claude along with the target module — the `tour2playwright` agent (`.claude/agents/tour2playwright.md`) turns it into a real Playwright spec and an illustrated HTML manual, written **directly into that module's own structure**, not a separate output tree.
+
+**What it produces:**
+- `src/modules/<domain>/tests/02-business/<domain>.<slug>-tour.spec.ts` — tagged `@module:<domain> @step:business @e2e`, importing from `../../../../core/fixtures/index` like any hand-written spec. It's a real, committed test: it shows up in `npm test`, the master report, and passes `/review-tests` with no special-casing. For other kinds of tour (configuration, permissions, validations, …) `--step <name>` picks a different test folder and tag.
+- `src/modules/<domain>/documentation/<slug>.<lang>.html` — a self-contained HTML manual per language, screenshots embedded as base64. Open it in a browser, select all, and paste it straight into Odoo Knowledge with formatting and images intact — or publish it directly with `/upload-knowledge` (below).
+- A scratch `tools/tour2playwright/generated/REVIEW.md` (gitignored, local) listing every step the translator couldn't map with full confidence — treat the generated spec as a strong first draft, not ground truth.
+
+**How it runs:** the spec executes via the **main suite's own runner and auth** (`npx playwright test <path> --project=admin`, reusing `auth-storage/admin.json`) — there's no separate login flow, no separate `.env`, and no separate `npm install`; the tool has zero dependencies of its own. It reads credentials from this repo's root `.env` — the same one the rest of the suite uses. Because it runs against the same Odoo instance the test suite already exercises, the same care applies: the generated spec performs real clicks and can create real records.
+
+**Precondition:** the target module must already exist (`/add-module <domain>` first if not), and `auth-storage/admin.json` must exist (`npx playwright test --project=setup` once, per First-Day Setup).
+
+---
+
+### Publishing Guides to Odoo Knowledge
+
+Once a guide exists in `src/modules/<domain>/documentation/`, run `/upload-knowledge <domain> [slug]` and Claude will publish it into Odoo Knowledge for you. **You choose where it goes every time** — Claude helps you search or browse the article tree, but never picks the destination.
+
+**How it works:** a small helper (`tools/knowledge-upload/`, zero dependencies) writes the article straight into Knowledge over Odoo's JSON-RPC API. Nothing is pasted, so screenshots keep their full-width sizing — pasting the HTML by hand makes Odoo strip the image styling and the screenshots come out distorted.
+
+**What the skill does:**
+1. Shows the instance, database and user it will publish as, and asks you to confirm.
+2. Asks which languages to upload (English is the default). Each language becomes its own article named `<Tour> (<Language>)`.
+3. Lets you search or browse the article tree, or paste an article URL or id, or pick the top level of Workspace. Other people's private articles are never offered.
+4. Shows a **dry run** — the full parent path and a `CREATE` / `UPDATE` / `OVERWRITE` line per article — and writes only after you confirm.
+
+**Re-uploading** a guide updates the article that was created before instead of making a duplicate. `src/modules/<domain>/documentation/.knowledge-map.json` records which article each guide went to (per instance) — commit it so teammates update the same articles. The helper never deletes or moves articles, and only touches an article it didn't create if you name that exact article.
+
+**Which instance:** by default articles go to the same test instance as the rest of the suite (`ODOO_*` in `.env`). To publish to a different instance, add all four of these to the repo-root `.env`:
+
+```
+KNOWLEDGE_ODOO_URL=https://your-instance.odoo.com
+KNOWLEDGE_ODOO_DB=your-database
+KNOWLEDGE_ODOO_LOGIN=you@example.com
+KNOWLEDGE_ODOO_API_KEY=...        # Odoo: Preferences → Account Security → New API Key
+```
+
+If `KNOWLEDGE_ODOO_URL` is set, the other three are required — credentials are never mixed between the two sets.
+
+---
+
 ### Three Non-Negotiable Rules
 
 1. **Never import `test` from `@playwright/test`** — always `../../../../core/fixtures/index`
@@ -191,7 +234,9 @@ Regardless of project state, create (or overwrite if outdated):
 4. `.claude/commands/new-page.md`
 5. `.claude/commands/debug-test.md`
 6. `.claude/commands/review-tests.md`
-7. `ONBOARDING.md` — this file itself (skip if already present)
+7. `.claude/commands/upload-knowledge.md` — from the **Skill Files** section (it drives `tools/knowledge-upload/`, which ships as real committed files like `scripts/`, so it is not recreated here)
+8. `.claude/agents/tour2playwright.md` — from the **Agent Files** section
+9. `ONBOARDING.md` — this file itself (skip if already present)
 
 ### Step 4 — Final checks
 
@@ -957,6 +1002,147 @@ File path/glob or auto-detect from `git status --short`.
 ### Suggestions (WARN/INFO)
 ```
 If clean: `All convention checks passed for <file>.`
+````
+
+---
+
+### `.claude/commands/upload-knowledge.md`
+
+````markdown
+# Upload Generated Guides to Odoo Knowledge
+
+You are publishing the HTML guides in `src/modules/<domain>/documentation/` (produced by `tour2playwright`) into Odoo Knowledge, using the helper in `tools/knowledge-upload/`. **The user chooses the destination every time — never pick it for them.**
+
+## Arguments
+$ARGUMENTS
+
+Parse as: `<domain> [slug]`. Example: `hr employee`. If `slug` is missing, ask which guide.
+
+All commands below run from `tools/knowledge-upload/`.
+
+## Steps
+
+### 1. Confirm the target instance
+```bash
+node src/cli.mjs whoami
+```
+Show the user the instance URL, database, user and where the credentials came from. Ask them to confirm this is the right Knowledge instance before going further.
+- `Source: ODOO_* test-instance variables` means the guide would go to the same instance the test suite runs against.
+- To publish somewhere else (e.g. production), the user sets `KNOWLEDGE_ODOO_URL`, `KNOWLEDGE_ODOO_DB`, `KNOWLEDGE_ODOO_LOGIN` and `KNOWLEDGE_ODOO_API_KEY` in the repo-root `.env`. An API key is created in Odoo under *Preferences → Account Security → New API Key*.
+- If login fails or "Can create Knowledge articles" says NO, stop and tell the user which variables to fix. Never search for, guess, or reuse credentials from anywhere else, and never print them.
+
+### 2. Pick the guide and languages
+List `src/modules/<domain>/documentation/<slug>.<lang>.html`. Ask which languages to upload — English (`en_US`) is the default. Each language becomes its own article named `<Tour> (<Language>)`.
+
+### 3. Ask where it goes
+Offer these ways to choose, and let the user drive:
+- **Search by name:** `node src/cli.mjs tree --search "<text>"`
+- **Browse:** `node src/cli.mjs tree` for the top level, then `node src/cli.mjs tree --parent <id>` to go a level deeper, repeating until they find the spot
+- **Paste** an article URL or id they already have
+- **Top level of Workspace:** `--parent root`
+
+Other people's private articles are never listed or offered. Skip this step only when re-uploading a guide this tool already published — it updates that same article in place.
+
+### 4. Dry run, then confirm
+```bash
+node src/cli.mjs upload <domain> <slug> --lang <en_US[,si_LK,…]|all> --parent <id|url|root>
+```
+Without `--yes` this writes nothing. Show the user the output: the instance, the full parent path, and each line as `CREATE`, `UPDATE` or `OVERWRITE`.
+- `UPDATE` replaces the body of an article this tool published earlier.
+- `OVERWRITE` (only with `--article <id|url>`) replaces an article someone else wrote. Use it only if the user named that exact article, and say clearly that its existing content will be replaced.
+
+Ask the user to confirm the exact plan before writing.
+
+### 5. Apply
+Only after the user confirms, re-run the same command with `--yes` added. Report each article link and that the images were verified.
+
+Tell the user that `src/modules/<domain>/documentation/.knowledge-map.json` now records which article each guide went to. Committing it lets teammates update the same articles instead of creating duplicates.
+
+## Rules
+- Never delete, move or rename articles. This tool only creates articles and updates the body of ones it created (or one the user explicitly named).
+- Never add `--yes` before the user has seen and confirmed the dry run for this exact command.
+- Never print or log credentials.
+- Screenshots are uploaded as full-width inline images, so they don't need the "fit images" fix that pasting does.
+````
+
+---
+
+## Agent Files
+
+Write this file to `.claude/agents/<filename>` exactly as shown.
+
+---
+
+### `.claude/agents/tour2playwright.md`
+
+````markdown
+---
+name: tour2playwright
+description: Use when the user provides an Odoo Tour Recorder JSON export (a tour.json file) and wants a Playwright regression test and/or an illustrated user manual generated from it, written directly into the target module's own structure. Proactively invoke when the user mentions a tour export, a recorded tour, or asks to convert/generate tests or manuals from one.
+tools: Read, Write, Edit, Glob, Grep, Bash
+model: sonnet
+---
+
+You run the `tour2playwright` pipeline (`tools/tour2playwright/`) to turn an Odoo Tour
+Recorder JSON export into a real, committed Playwright spec plus an illustrated HTML
+manual — both written directly into the target module's own structure, not a separate
+output tree. The user should only ever have to hand you a tour export file path and
+tell you which module it belongs to (ask if they haven't said).
+
+## Before running anything
+
+1. Confirm the target module already exists at `src/modules/<domain>/`. If it doesn't,
+   tell the user to scaffold it first with `/add-module <domain>` — never auto-create it.
+2. Confirm `auth-storage/admin.json` exists. If not, run `npx playwright test --project=setup`
+   from the repo root first (a normal First-Day-Setup step) — the generated spec runs via
+   the main suite's own `admin` project and reuses that session.
+3. There is no separate `.env` or `npm install` for this tool — it has zero dependencies
+   and reads the repo-root `.env` directly.
+
+## Running the pipeline
+
+From `tools/tour2playwright/`, run:
+```bash
+npm run build -- <domain> <path-to-export.json>
+```
+This writes the spec into `src/modules/<domain>/tests/02-business/<domain>.<slug>-tour.spec.ts`,
+runs it via `npx playwright test <path> --project=admin` from the repo root (capturing
+screenshots into `tools/tour2playwright/generated/screenshots/`, which is scratch/gitignored),
+then writes the HTML manual into `src/modules/<domain>/documentation/<slug>.<lang>.html`.
+
+Use `npm run gen -- <domain> <path>` / `npm run manual -- <domain> <path>` separately only
+if the user explicitly wants to inspect the spec before running it.
+
+By default the spec is a business-flow test in `02-business/`. For other kinds of tour
+(configuration, permissions, validations, edge cases, …) add
+`--step <config|business|reporting|permissions|validations|edge|archive>` to `gen` or
+`build` — it picks the test folder and the `@step:` tag (`@e2e` is only added for
+`business`). If it isn't obvious which step a tour belongs to, ask the user.
+
+## After it finishes
+
+1. **Run `npm run lint` then `npm run report:generate` from the repo root** — the generated
+   spec is now a real part of the module, exactly like a hand-written one, so it must
+   type-check and should show up correctly in the master report.
+2. Report back:
+   - The spec's path and how many steps it has
+   - Whether the run passed, and where the Playwright HTML report is
+   - The manual's path(s) per language, and remind the user to open the `.html` in a
+     browser and paste it directly into Odoo Knowledge — screenshots are embedded, so
+     formatting and images should carry over as-is
+   - **Always read and summarize `tools/tour2playwright/generated/REVIEW.md`** if it exists
+     — this lists every step the translator couldn't map with confidence. Treat the
+     generated spec as a strong first draft, not ground truth; tell the user exactly
+     what needs manual review, and fix flagged steps directly in the committed spec
+     when asked.
+
+Never commit anything under `tools/tour2playwright/generated/` — it's gitignored, local,
+regenerate-on-demand scratch space (screenshots + REVIEW.md), not a source artifact. The
+spec and the HTML manual, by contrast, ARE meant to be committed — they're real source
+under `src/modules/<domain>/`.
+
+Once the manual exists, offer to publish it with `/upload-knowledge <domain> <slug>` — the user chooses
+the destination article; never upload without asking.
 ````
 
 ---

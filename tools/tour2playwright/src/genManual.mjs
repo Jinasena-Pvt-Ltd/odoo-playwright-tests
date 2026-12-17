@@ -51,6 +51,17 @@ function embedImage(absPath) {
   return `data:image/png;base64,${buf.toString("base64")}`;
 }
 
+/** Render free-form multi-line text (e.g. a step's longer description) as
+ *  paragraphs, splitting on blank lines and preserving single line breaks. */
+function formatMultiline(text) {
+  return String(text || "")
+    .split(/\n\s*\n/)
+    .map((para) => para.trim())
+    .filter(Boolean)
+    .map((para) => `<p>${escapeHtml(para).replace(/\n/g, "<br>")}</p>`)
+    .join("\n    ");
+}
+
 function genHtml(tour, lang, total) {
   const dir = shotDir(tour.slug);
   const title = tr(tour.name, tour.name_i18n, lang);
@@ -59,6 +70,7 @@ function genHtml(tour, lang, total) {
   const stepSections = tour.steps.map((step) => {
     const stepTitle = tr(step.title, step.title_i18n, lang) || `Step ${step.number}`;
     const stepContent = tr(step.content, step.content_i18n, lang);
+    const stepDescription = tr(step.description, step.description_i18n, lang);
     const file = shotFile(step.number, total);
     const shotPath = path.join(dir, file);
     const dataUri = embedImage(shotPath);
@@ -76,9 +88,13 @@ function genHtml(tour, lang, total) {
       if (vmsg) hintHtml = `<p class="t2p-hint">ℹ️ ${escapeHtml(vmsg)}</p>`;
     }
 
+    const descHtml = stepDescription
+      ? `    <div class="t2p-step-desc">\n    ${formatMultiline(stepDescription)}\n    </div>\n`
+      : "";
+
     return `  <section class="t2p-step">
     <h2>${step.number}. ${escapeHtml(stepTitle)}</h2>
-${stepContent ? `    <p>${escapeHtml(stepContent)}</p>\n` : ""}${hintHtml ? `    ${hintHtml}\n` : ""}    ${imgHtml}
+${stepContent ? `    <p>${escapeHtml(stepContent)}</p>\n` : ""}${descHtml}${hintHtml ? `    ${hintHtml}\n` : ""}    ${imgHtml}
   </section>`;
   });
 
@@ -94,6 +110,9 @@ ${stepContent ? `    <p>${escapeHtml(stepContent)}</p>\n` : ""}${hintHtml ? `   
   .t2p-desc { margin-bottom: 24px; }
   .t2p-step { margin-bottom: 32px; padding-bottom: 24px; border-bottom: 1px solid #e5e7eb; }
   .t2p-step h2 { font-size: 1.15rem; margin: 0 0 8px; }
+  .t2p-step-desc { color: #444d56; font-size: 0.92rem; background: #f6f8fa; border-left: 3px solid #d0d7de; border-radius: 4px; padding: 8px 14px; margin: 8px 0; }
+  .t2p-step-desc p { margin: 0 0 8px; }
+  .t2p-step-desc p:last-child { margin-bottom: 0; }
   .t2p-shot { max-width: 100%; border: 1px solid #d0d7de; border-radius: 6px; margin-top: 10px; }
   .t2p-hint { background: #fff8e1; border: 1px solid #f5d76e; border-radius: 6px; padding: 8px 12px; font-size: 0.9rem; }
   .t2p-missing { color: #9ca3af; font-style: italic; }

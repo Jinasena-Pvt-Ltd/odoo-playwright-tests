@@ -1,0 +1,16 @@
+{
+  "name": "knowledge-upload",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Publish generated HTML guides (e.g. from tour2playwright) into Odoo Knowledge over JSON-RPC.",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "whoami": "node src/cli.mjs whoami",
+    "tree": "node src/cli.mjs tree",
+    "upload": "node src/cli.mjs upload",
+    "test": "node --test"
+  }
+}
