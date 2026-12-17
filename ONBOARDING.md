@@ -47,6 +47,7 @@ Every `test.describe()` must carry **both** `@module:<domain>` and `@step:<step>
 | Add a page object | `/new-page <domain> <ModelName>` |
 | Debug a failing test | `/debug-test` |
 | Review before committing | `/review-tests src/modules/<domain>/tests/` |
+| Publish a generated guide to Odoo Knowledge | `/upload-knowledge <domain> [slug]` |
 
 ---
 
@@ -132,6 +133,33 @@ Use this during development. Run all configured roles only before raising a PR.
 
 ---
 
+### Publishing Guides to Odoo Knowledge
+
+Once a guide exists in `src/modules/<domain>/documentation/`, run `/upload-knowledge <domain> [slug]` and Claude will publish it into Odoo Knowledge for you. **You choose where it goes every time** — Claude helps you search or browse the article tree, but never picks the destination.
+
+**How it works:** a small helper (`tools/knowledge-upload/`, zero dependencies) writes the article straight into Knowledge over Odoo's JSON-RPC API. Nothing is pasted, so screenshots keep their full-width sizing — pasting the HTML by hand makes Odoo strip the image styling and the screenshots come out distorted.
+
+**What the skill does:**
+1. Shows the instance, database and user it will publish as, and asks you to confirm.
+2. Asks which languages to upload (English is the default). Each language becomes its own article named `<Tour> (<Language>)`.
+3. Lets you search or browse the article tree, or paste an article URL or id, or pick the top level of Workspace. Other people's private articles are never offered.
+4. Shows a **dry run** — the full parent path and a `CREATE` / `UPDATE` / `OVERWRITE` line per article — and writes only after you confirm.
+
+**Re-uploading** a guide updates the article that was created before instead of making a duplicate. `src/modules/<domain>/documentation/.knowledge-map.json` records which article each guide went to (per instance) — commit it so teammates update the same articles. The helper never deletes or moves articles, and only touches an article it didn't create if you name that exact article.
+
+**Which instance:** by default articles go to the same test instance as the rest of the suite (`ODOO_*` in `.env`). To publish to a different instance, add all four of these to the repo-root `.env`:
+
+```
+KNOWLEDGE_ODOO_URL=https://your-instance.odoo.com
+KNOWLEDGE_ODOO_DB=your-database
+KNOWLEDGE_ODOO_LOGIN=you@example.com
+KNOWLEDGE_ODOO_API_KEY=...        # Odoo: Preferences → Account Security → New API Key
+```
+
+If `KNOWLEDGE_ODOO_URL` is set, the other three are required — credentials are never mixed between the two sets.
+
+---
+
 ### Three Non-Negotiable Rules
 
 1. **Never import `test` from `@playwright/test`** — always `../../../../core/fixtures/index`
@@ -191,7 +219,8 @@ Regardless of project state, create (or overwrite if outdated):
 4. `.claude/commands/new-page.md`
 5. `.claude/commands/debug-test.md`
 6. `.claude/commands/review-tests.md`
-7. `ONBOARDING.md` — this file itself (skip if already present)
+7. `.claude/commands/upload-knowledge.md` — from the **Skill Files** section (it drives `tools/knowledge-upload/`, which ships as real committed files like `scripts/`, so it is not recreated here)
+8. `ONBOARDING.md` — this file itself (skip if already present)
 
 ### Step 4 — Final checks
 
@@ -957,6 +986,67 @@ File path/glob or auto-detect from `git status --short`.
 ### Suggestions (WARN/INFO)
 ```
 If clean: `All convention checks passed for <file>.`
+````
+
+---
+
+### `.claude/commands/upload-knowledge.md`
+
+````markdown
+# Upload Generated Guides to Odoo Knowledge
+
+You are publishing the HTML guides in `src/modules/<domain>/documentation/` (produced by `tour2playwright`) into Odoo Knowledge, using the helper in `tools/knowledge-upload/`. **The user chooses the destination every time — never pick it for them.**
+
+## Arguments
+$ARGUMENTS
+
+Parse as: `<domain> [slug]`. Example: `hr employee`. If `slug` is missing, ask which guide.
+
+All commands below run from `tools/knowledge-upload/`.
+
+## Steps
+
+### 1. Confirm the target instance
+```bash
+node src/cli.mjs whoami
+```
+Show the user the instance URL, database, user and where the credentials came from. Ask them to confirm this is the right Knowledge instance before going further.
+- `Source: ODOO_* test-instance variables` means the guide would go to the same instance the test suite runs against.
+- To publish somewhere else (e.g. production), the user sets `KNOWLEDGE_ODOO_URL`, `KNOWLEDGE_ODOO_DB`, `KNOWLEDGE_ODOO_LOGIN` and `KNOWLEDGE_ODOO_API_KEY` in the repo-root `.env`. An API key is created in Odoo under *Preferences → Account Security → New API Key*.
+- If login fails or "Can create Knowledge articles" says NO, stop and tell the user which variables to fix. Never search for, guess, or reuse credentials from anywhere else, and never print them.
+
+### 2. Pick the guide and languages
+List `src/modules/<domain>/documentation/<slug>.<lang>.html`. Ask which languages to upload — English (`en_US`) is the default. Each language becomes its own article named `<Tour> (<Language>)`.
+
+### 3. Ask where it goes
+Offer these ways to choose, and let the user drive:
+- **Search by name:** `node src/cli.mjs tree --search "<text>"`
+- **Browse:** `node src/cli.mjs tree` for the top level, then `node src/cli.mjs tree --parent <id>` to go a level deeper, repeating until they find the spot
+- **Paste** an article URL or id they already have
+- **Top level of Workspace:** `--parent root`
+
+Other people's private articles are never listed or offered. Skip this step only when re-uploading a guide this tool already published — it updates that same article in place.
+
+### 4. Dry run, then confirm
+```bash
+node src/cli.mjs upload <domain> <slug> --lang <en_US[,si_LK,…]|all> --parent <id|url|root>
+```
+Without `--yes` this writes nothing. Show the user the output: the instance, the full parent path, and each line as `CREATE`, `UPDATE` or `OVERWRITE`.
+- `UPDATE` replaces the body of an article this tool published earlier.
+- `OVERWRITE` (only with `--article <id|url>`) replaces an article someone else wrote. Use it only if the user named that exact article, and say clearly that its existing content will be replaced.
+
+Ask the user to confirm the exact plan before writing.
+
+### 5. Apply
+Only after the user confirms, re-run the same command with `--yes` added. Report each article link and that the images were verified.
+
+Tell the user that `src/modules/<domain>/documentation/.knowledge-map.json` now records which article each guide went to. Committing it lets teammates update the same articles instead of creating duplicates.
+
+## Rules
+- Never delete, move or rename articles. This tool only creates articles and updates the body of ones it created (or one the user explicitly named).
+- Never add `--yes` before the user has seen and confirmed the dry run for this exact command.
+- Never print or log credentials.
+- Screenshots are uploaded as full-width inline images, so they don't need the "fit images" fix that pasting does.
 ````
 
 ---

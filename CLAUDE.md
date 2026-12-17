@@ -195,6 +195,14 @@ npm run test:report       # run tests then regenerate with real pass/fail result
 - **Auto-hook:** Stop hook regenerates the report whenever a `*.spec.ts` file changes
 - **Commit:** `git add -f reports/master-report-*.html` (reports/ is gitignored)
 
+### Publishing Guides to Odoo Knowledge
+
+`/upload-knowledge <domain> [slug]` publishes a guide from `src/modules/<domain>/documentation/` into Odoo Knowledge via `tools/knowledge-upload/` (JSON-RPC, zero dependencies) — **the user picks the destination article every time**.
+
+- Writes the article body directly over RPC, so screenshots keep `width:100%` (pasting the HTML by hand makes Odoo strip image styling and distorts them).
+- `upload` is a dry run unless `--yes` is passed; it never deletes or moves articles, and only updates articles it created (tracked per instance in `documentation/.knowledge-map.json`) or one explicitly named with `--article`.
+- Default target is the `ODOO_*` test instance; set all four of `KNOWLEDGE_ODOO_URL` / `_DB` / `_LOGIN` / `_API_KEY` in `.env` to publish elsewhere.
+
 ---
 
 ## Generated Artifacts (not committed)
