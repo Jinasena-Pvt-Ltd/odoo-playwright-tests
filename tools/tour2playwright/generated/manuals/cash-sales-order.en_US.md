@@ -126,233 +126,243 @@ _Why: the quantity decides the price and what the delivery must hand over. Check
 
 ---
 
-## 13. Open the Other Info tab to fill in the payment, sales team and warehouse details
+## 13. Click the Discount field on the product row and check the discount for this sale
+
+On the same product row, find the **Discount** column (a percentage, 0.00 by default). Click the cell. For a normal cash sale leave it at **0.00**; type a percentage only if the customer was promised a discount.
+
+_Why: the discount lowers the line price and the order total. Check: the Total at the bottom changes when you enter a percentage. Watch out: a high discount needs approval before the order can be confirmed (see the High Discount Sales Order manual)._
+
+![Step 13](../screenshots/cash-sales-order/step-125.png)
+
+---
+
+## 14. Open the Other Info tab to fill in the payment, sales team and warehouse details
 
 Below the order lines, find the row of tabs (Order Lines, Optional Products, Other Info). Click the **Other Info** tab. It shows the payment, sales team and delivery fields.
 
 _Important: in the next steps (14 to 21) the Payment Terms, Sales Team and Warehouse fields are usually filled in automatically by Odoo. Do not skip them. Check: look at each field and confirm the value is correct for this sale (Payment Terms = Immediate Payment, your own Sales Team, the warehouse that holds the stock). If a value is already correct, leave it and go to the next field. If it is empty or wrong, follow steps 14 to 21 to change it. Watch out: a wrong warehouse or team is the most common mistake, and it only shows up later on the delivery and the reports._
 
-![Step 13](../screenshots/cash-sales-order/step-130.png)
+![Step 14](../screenshots/cash-sales-order/step-130.png)
 
 ---
 
-## 14. Click the Payment Terms field to see the available payment terms
+## 15. Click the Payment Terms field to see the available payment terms
 
 In the **Payment Terms** field, click once. A list of payment terms opens (for example Immediate Payment, 30 Days, 90 Days).
 
 _Why: payment terms decide when the customer must pay. Tip: the list shows only a few options, so type to search if yours is not listed._
 
-![Step 14](../screenshots/cash-sales-order/step-140.png)
+![Step 15](../screenshots/cash-sales-order/step-140.png)
 
 ---
 
-## 15. Select Immediate Payment because a cash sale is paid straight away
+## 16. Select Immediate Payment because a cash sale is paid straight away
 
 Click **Immediate Payment** in the list. Do not choose terms such as "90 Days", because those create a credit sale and not a cash sale.
 
 _Why: a cash sale is paid on the spot, so the invoice is due immediately. Watch out: terms like "90 Days" would create a credit invoice and break the cash flow._
 
-![Step 15](../screenshots/cash-sales-order/step-150.png)
+![Step 16](../screenshots/cash-sales-order/step-150.png)
 
 ---
 
-## 16. Click the Sales Team field to choose the team that is making this sale
+## 17. Click the Sales Team field to choose the team that is making this sale
 
 Find the **Sales Team** field and click it. A short list of teams opens. If your team is not in the list, use the next step.
 
 _Why: the team groups the order for sales reports and targets. Tip: the field may already hold your default team, and you can leave it if it is correct._
 
-![Step 16](../screenshots/cash-sales-order/step-160.png)
+![Step 17](../screenshots/cash-sales-order/step-160.png)
 
 ---
 
-## 17. Click Search More... to see the full list of sales teams
+## 18. Click Search More... to see the full list of sales teams
 
 At the bottom of the short list, click **Search More...**. A window opens with all sales teams, so you can find yours quickly.
 
 _Why: the short dropdown shows only a few teams. Search More... opens the full list in a window, where you can also search and filter._
 
-![Step 17](../screenshots/cash-sales-order/step-170.png)
+![Step 18](../screenshots/cash-sales-order/step-170.png)
 
 ---
 
-## 18. Select your own sales team from the list
+## 19. Select your own sales team from the list
 
 In the window, click **your own sales team** (for example Colombo Sales Centre). The window closes and the team name shows in the field.
 
 _Check: the team name shows in the field after the window closes. Watch out: choose the team for the branch that is making the sale, because reports and commissions use it._
 
-![Step 18](../screenshots/cash-sales-order/step-180.png)
+![Step 19](../screenshots/cash-sales-order/step-180.png)
 
 ---
 
-## 19. Click the Warehouse field to choose where the goods will be shipped from
+## 20. Click the Warehouse field to choose where the goods will be shipped from
 
 Find the **Warehouse** field in the same tab and click it. A short list of warehouses opens. The warehouse is the place the goods will leave from.
 
 _Why: the warehouse is where Odoo reserves and ships the stock from. Watch out: the wrong warehouse means the delivery is created in the wrong branch, and the stock may not be available._
 
-![Step 19](../screenshots/cash-sales-order/step-181.png)
+![Step 20](../screenshots/cash-sales-order/step-181.png)
 
 ---
 
-## 20. Click Search More... to see the full list of warehouses
+## 21. Click Search More... to see the full list of warehouses
 
 At the bottom of the list, click **Search More...** to open the window with all warehouses.
 
 _Why: same as for the team, the full list helps you find the right branch quickly._
 
-![Step 20](../screenshots/cash-sales-order/step-182.png)
+![Step 21](../screenshots/cash-sales-order/step-182.png)
 
 ---
 
-## 21. Select the correct warehouse so the stock is taken from the right branch
+## 22. Select the correct warehouse so the stock is taken from the right branch
 
 Click **the warehouse that holds the stock** (for example JAM Warehouse Ekala- (JM-EK)). The window closes and the name shows in the Warehouse field.
 
 _Check: the warehouse name appears in the field. The product must be in stock here, or the delivery cannot be validated (a serial-tracked product also needs its serial number in this warehouse)._
 
-![Step 21](../screenshots/cash-sales-order/step-183.png)
+![Step 22](../screenshots/cash-sales-order/step-183.png)
 
 ---
 
-## 22. Click Confirm to turn the quotation into a confirmed Sales Order
+## 23. Click Confirm to turn the quotation into a confirmed Sales Order
 
 Scroll to the top of the form. In the header, click the purple **Confirm** button. The status bar moves from Quotation to Sales Order, and new buttons such as **Delivery** appear.
 
 _Why: confirming turns the quotation into a Sales Order and creates the delivery. Check: the status bar moves to Sales Order and a Delivery button appears. Watch out: if a purchase error such as "no matching vendor price" appears, the product's route is Buy / Make to Order and its Purchase tab needs a vendor line with a valid price and dates._
 
-![Step 22](../screenshots/cash-sales-order/step-184.png)
+![Step 23](../screenshots/cash-sales-order/step-184.png)
 
 ---
 
-## 23. Click the Delivery button at the top of the order to open the delivery document
+## 24. Click the Delivery button at the top of the order to open the delivery document
 
 At the top of the sales order, click the **Delivery** smart button (a small box icon with a number). The delivery document opens, and its status should show Ready.
 
 _Why: the delivery is the stock document that moves the goods out of the warehouse. Check: the delivery shows status Ready. If it is Waiting, the stock is not available yet._
 
-![Step 23](../screenshots/cash-sales-order/step-185.png)
+![Step 24](../screenshots/cash-sales-order/step-185.png)
 
 ---
 
-## 24. Click Validate on the delivery to confirm the goods were handed over to the customer
+## 25. Click Validate on the delivery to confirm the goods were handed over to the customer
 
 In the header of the delivery, click the purple **Validate** button. Odoo records that the goods have left the warehouse, and the status changes to Done.
 
 _Why: validating tells Odoo the goods have left the warehouse, and it reduces the stock. Watch out: a serial-tracked product asks for a Lot/Serial Number in Detailed Operations. If a locked order blocks validation ("Analytic Distribution"), open the sales order, click Unlock, then validate again._
 
-![Step 24](../screenshots/cash-sales-order/step-186.png)
+![Step 25](../screenshots/cash-sales-order/step-186.png)
 
 ---
 
-## 25. Click the order number at the top to go back to the sales order
+## 26. Click the order number at the top to go back to the sales order
 
 At the top left, click the **order number** (for example S01881) in the breadcrumb trail. You go back to the sales order.
 
 _Why: the invoice is created from the sales order, not from the delivery. Check: the order now shows the Delivered quantity on its lines._
 
-![Step 25](../screenshots/cash-sales-order/step-187.png)
+![Step 26](../screenshots/cash-sales-order/step-187.png)
 
 ---
 
-## 26. Click Create Invoice on the sales order to start billing the customer
+## 27. Click Create Invoice on the sales order to start billing the customer
 
 In the header of the sales order, click **Create Invoice**. A small window opens that asks how you want to invoice.
 
 _Why: this starts the billing wizard for the delivered goods. Check: a window opens that asks how to invoice._
 
-![Step 26](../screenshots/cash-sales-order/step-188.png)
+![Step 27](../screenshots/cash-sales-order/step-188.png)
 
 ---
 
-## 27. Click Create Invoice again in the pop-up window to confirm and create the invoice
+## 28. Click Create Invoice again in the pop-up window to confirm and create the invoice
 
 In the window, leave the default option (Regular invoice) and click **Create Invoice**. A draft invoice opens. If you see a **Confirm** button on it, click it so that the invoice is posted.
 
 _Why: the default option Regular invoice is correct for a cash sale. Check: a draft invoice opens. Tip: check the amounts and the customer before going on._
 
-![Step 27](../screenshots/cash-sales-order/step-189.png)
+![Step 28](../screenshots/cash-sales-order/step-189.png)
 
 ---
 
-## 28. Click Register Payment on the invoice to record the cash received from the customer
+## 29. Click Register Payment on the invoice to record the cash received from the customer
 
 In the header of the invoice, click **Register Payment**. A window opens where you enter how the customer paid.
 
 _Why: the invoice is only marked paid after a payment is recorded. Check: the invoice must be confirmed (posted) first. If you see a Confirm button, click it before registering the payment._
 
-![Step 28](../screenshots/cash-sales-order/step-192.png)
+![Step 29](../screenshots/cash-sales-order/step-192.png)
 
 ---
 
-## 29. Click the Journal field to choose where the payment will be recorded
+## 30. Click the Journal field to choose where the payment will be recorded
 
 In the window, click the **Journal** field. A short list of journals (cash and bank accounts) opens.
 
 _Why: the journal decides which account receives the money. For a cash sale it must be a cash journal, not a bank journal._
 
-![Step 29](../screenshots/cash-sales-order/step-193.png)
+![Step 30](../screenshots/cash-sales-order/step-193.png)
 
 ---
 
-## 30. Click Search More... to see the full list of journals
+## 31. Click Search More... to see the full list of journals
 
 At the bottom of the list, click **Search More...** to see every journal.
 
 _Why: the dropdown may not list every journal, so Search More... shows the full list._
 
-![Step 30](../screenshots/cash-sales-order/step-194.png)
+![Step 31](../screenshots/cash-sales-order/step-194.png)
 
 ---
 
-## 31. Select Customer Receipts - Cash as the journal for this cash payment
+## 32. Select Customer Receipts - Cash as the journal for this cash payment
 
 Click **Customer Receipts - Cash**. Check that the Amount equals the invoice total.
 
 _Check: the Journal field shows Customer Receipts - Cash, and the amount equals the invoice total. Watch out: choosing a bank journal posts the money to the bank account instead._
 
-![Step 31](../screenshots/cash-sales-order/step-195.png)
+![Step 32](../screenshots/cash-sales-order/step-195.png)
 
 ---
 
-## 32. Click Create Payment to finish, and the invoice is now paid
+## 33. Click Create Payment to finish, and the invoice is now paid
 
 Click the purple **Create Payment** button. The window closes and the invoice is now paid.
 
 _Why: this posts the payment and links it to the invoice. Check: the window closes and the invoice status changes to In Payment or Paid._
 
-![Step 32](../screenshots/cash-sales-order/step-196.png)
+![Step 33](../screenshots/cash-sales-order/step-196.png)
 
 ---
 
-## 33. Click the Sale Orders button to go back to the sales order
+## 34. Click the Sale Orders button to go back to the sales order
 
 At the top of the invoice, click the **Sale Orders** smart button. You go back to the sales order.
 
 _Why: the order and the invoice are linked, so you can move between them. Check: the sales order shows the status Fully Invoiced._
 
-![Step 33](../screenshots/cash-sales-order/step-197.png)
+![Step 34](../screenshots/cash-sales-order/step-197.png)
 
 ---
 
-## 34. Click the Invoices button to open the invoice and check it one last time
+## 35. Click the Invoices button to open the invoice and check it one last time
 
 On the sales order, click the **Invoices** smart button to open the invoice again and check it one last time.
 
 _Why: a last look confirms that everything is consistent: customer, amounts and status._
 
-![Step 34](../screenshots/cash-sales-order/step-198.png)
+![Step 35](../screenshots/cash-sales-order/step-198.png)
 
 ---
 
-## 35. Check the green In Payment ribbon, which shows the cash sale is complete
+## 36. Check the green In Payment ribbon, which shows the cash sale is complete
 
 Look at the top right of the invoice. A green **In Payment** ribbon means the payment has been recorded. The cash sale is now complete.
 
 _Result: the cash sale is complete: order confirmed, goods delivered, invoice issued and payment recorded. Check: the green In Payment ribbon is on the invoice, and the order's smart buttons show one delivery and one invoice._
 
-![Step 35](../screenshots/cash-sales-order/step-199.png)
+![Step 36](../screenshots/cash-sales-order/step-199.png)
 
 ---
 

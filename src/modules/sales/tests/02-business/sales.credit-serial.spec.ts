@@ -21,6 +21,7 @@ import {
   COMPANY, openSalesApp, switchCompany, createQuotation, approveAndConfirm, validateDelivery,
   createInvoice, registerCashPayment, headerButtons, throwIfOdooError,
 } from '../../flows/flowHelpers';
+import { nameMapper } from '../../flows/fieldNames';
 
 const CUSTOMER = process.env.CREDIT_CUSTOMER ?? 'DIDULA MOTORES';
 const SERIAL_CODE = process.env.SERIAL_PRODUCT_CODE ?? 'JMC6';
@@ -61,16 +62,21 @@ test.describe.serial('Sales credit order with serial product @module:sales @step
       expect(rows[0], `Company "${COMPANY}" not found`).toBeTruthy();
       return rows;
     });
-    const [partner] = await rpc.callMethod<Array<{
-      name: string; total_overdue: number; x_studio_payment_method: string | false;
-      use_partner_credit_limit: boolean; credit_limit: number;
-      x_studio_mandatory_bank_guarantee: boolean; x_studio_valid_bank_guarantee: boolean;
-    }>>('res.partner', 'search_read', [[['name', '=', CUSTOMER]]], {
-      fields: ['name', 'total_overdue', 'x_studio_payment_method', 'use_partner_credit_limit', 'credit_limit',
-        'x_studio_mandatory_bank_guarantee', 'x_studio_valid_bank_guarantee'],
+    const m = await nameMapper(rpc);
+    const [raw] = await rpc.callMethod<Array<Record<string, unknown>>>('res.partner', 'search_read', [[['name', '=', CUSTOMER]]], {
+      fields: ['name', 'total_overdue', m('x_studio_payment_method'), 'use_partner_credit_limit', 'credit_limit',
+        m('x_studio_mandatory_bank_guarantee'), m('x_studio_valid_bank_guarantee')],
       limit: 1,
       context: { allowed_company_ids: [company.id], company_id: company.id },
     });
+    // read the fields under their Studio names whichever build this is
+    const partner = raw && {
+      name: raw.name as string, total_overdue: raw.total_overdue as number,
+      x_studio_payment_method: raw[m('x_studio_payment_method')] as string | false,
+      credit_limit: raw.credit_limit as number,
+      x_studio_mandatory_bank_guarantee: raw[m('x_studio_mandatory_bank_guarantee')] as boolean,
+      x_studio_valid_bank_guarantee: raw[m('x_studio_valid_bank_guarantee')] as boolean,
+    };
     await test.step(`Customer "${CUSTOMER}" exists`, async () => {
       expect(partner, `Customer "${CUSTOMER}" not found`).toBeTruthy();
     });
@@ -102,7 +108,7 @@ test.describe.serial('Sales credit order with serial product @module:sales @step
       expect(orderNumber).toMatch(/^S\d+/);
     });
     await test.step('Order Payment Type shows Credit', async () => {
-      await expect(page.locator('[name="x_studio_order_payment_method"] select').first()).toHaveValue(/credit/i);
+      await expect(page.locator('[name="x_studio_order_payment_method"] select, [name="order_payment_method"] select').first()).toHaveValue(/credit/i);
     });
     await test.step(`Payment Terms show ${PAYMENT_TERM}, not Immediate Payment`, async () => {
       await page.locator('.o_notebook .nav-link').filter({ hasText: /other\s*info/i }).first().click();

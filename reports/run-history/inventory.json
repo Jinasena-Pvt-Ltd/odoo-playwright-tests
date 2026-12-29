@@ -210,36 +210,6 @@
   "placeholder": false
  },
  {
-  "key": "admin|sales|edge|Sales credit limit control|within the credit limit: Confirm is available, no approval needed",
-  "project": "admin",
-  "mod": "sales",
-  "stepKey": "edge",
-  "describe": "Sales credit limit control",
-  "title": "within the credit limit: Confirm is available, no approval needed",
-  "file": "sales.credit-control.spec.ts",
-  "placeholder": false
- },
- {
-  "key": "admin|sales|edge|Sales credit limit control|over the credit limit: Confirm is blocked, approval must be requested",
-  "project": "admin",
-  "mod": "sales",
-  "stepKey": "edge",
-  "describe": "Sales credit limit control",
-  "title": "over the credit limit: Confirm is blocked, approval must be requested",
-  "file": "sales.credit-control.spec.ts",
-  "placeholder": false
- },
- {
-  "key": "admin|sales|edge|Sales credit limit control|customer with overdue invoices: Confirm is blocked, approval must be requested",
-  "project": "admin",
-  "mod": "sales",
-  "stepKey": "edge",
-  "describe": "Sales credit limit control",
-  "title": "customer with overdue invoices: Confirm is blocked, approval must be requested",
-  "file": "sales.credit-control.spec.ts",
-  "placeholder": false
- },
- {
   "key": "admin|sales|edge|Sales Edge Cases|placeholder — replace with real test",
   "project": "admin",
   "mod": "sales",
@@ -270,12 +240,12 @@
   "placeholder": false
  },
  {
-  "key": "admin|sales|business|Sales return of a cash order|3. delivery: validate → Done",
+  "key": "admin|sales|business|Sales return of a cash order|4. delivery: validate → Done",
   "project": "admin",
   "mod": "sales",
   "stepKey": "business",
   "describe": "Sales return of a cash order",
-  "title": "3. delivery: validate → Done",
+  "title": "4. delivery: validate → Done",
   "file": "sales.return-cash.spec.ts",
   "placeholder": false
  },
@@ -340,12 +310,12 @@
   "placeholder": false
  },
  {
-  "key": "admin|sales|business|Sales return and re-invoice of a cash order|3. delivery: validate → Done",
+  "key": "admin|sales|business|Sales return and re-invoice of a cash order|4. delivery: validate → Done",
   "project": "admin",
   "mod": "sales",
   "stepKey": "business",
   "describe": "Sales return and re-invoice of a cash order",
-  "title": "3. delivery: validate → Done",
+  "title": "4. delivery: validate → Done",
   "file": "sales.return-reinvoice.spec.ts",
   "placeholder": false
  },
@@ -410,12 +380,12 @@
   "placeholder": false
  },
  {
-  "key": "admin|sales|business|Credit sales order, invoice and cash receipt|3. delivery: validate → Done",
+  "key": "admin|sales|business|Credit sales order, invoice and cash receipt|4. delivery: validate → Done",
   "project": "admin",
   "mod": "sales",
   "stepKey": "business",
   "describe": "Credit sales order, invoice and cash receipt",
-  "title": "3. delivery: validate → Done",
+  "title": "4. delivery: validate → Done",
   "file": "sales.credit-order.spec.ts",
   "placeholder": false
  },
@@ -430,22 +400,22 @@
   "placeholder": false
  },
  {
-  "key": "admin|sales|business|Credit sales order, invoice and cash receipt|5. payment: find the order in Sales Orders, open its invoice and register the cash payment",
+  "key": "admin|sales|business|Credit sales order, invoice and cash receipt|6. payment: find the order in Sales Orders, open its invoice and register the cash payment",
   "project": "admin",
   "mod": "sales",
   "stepKey": "business",
   "describe": "Credit sales order, invoice and cash receipt",
-  "title": "5. payment: find the order in Sales Orders, open its invoice and register the cash payment",
+  "title": "6. payment: find the order in Sales Orders, open its invoice and register the cash payment",
   "file": "sales.credit-order.spec.ts",
   "placeholder": false
  },
  {
-  "key": "admin|sales|business|Credit sales order, invoice and cash receipt|6. trace: payment → Sales Orders smart button leads back to the order",
+  "key": "admin|sales|business|Credit sales order, invoice and cash receipt|7. trace: payment → Sales Orders smart button leads back to the order",
   "project": "admin",
   "mod": "sales",
   "stepKey": "business",
   "describe": "Credit sales order, invoice and cash receipt",
-  "title": "6. trace: payment → Sales Orders smart button leads back to the order",
+  "title": "7. trace: payment → Sales Orders smart button leads back to the order",
   "file": "sales.credit-order.spec.ts",
   "placeholder": false
  },
@@ -470,12 +440,12 @@
   "placeholder": false
  },
  {
-  "key": "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|3. delivery: validate → Done",
+  "key": "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|4. delivery: validate → Done",
   "project": "admin",
   "mod": "sales",
   "stepKey": "business",
   "describe": "Overdue credit sales order: approval, invoice and cash receipt",
-  "title": "3. delivery: validate → Done",
+  "title": "4. delivery: validate → Done",
   "file": "sales.overdue-credit.spec.ts",
   "placeholder": false
  },
@@ -490,22 +460,22 @@
   "placeholder": false
  },
  {
-  "key": "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|5. payment: find the order in Sales Orders, open its invoice and register the cash payment",
+  "key": "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|6. payment: find the order in Sales Orders, open its invoice and register the cash payment",
   "project": "admin",
   "mod": "sales",
   "stepKey": "business",
   "describe": "Overdue credit sales order: approval, invoice and cash receipt",
-  "title": "5. payment: find the order in Sales Orders, open its invoice and register the cash payment",
+  "title": "6. payment: find the order in Sales Orders, open its invoice and register the cash payment",
   "file": "sales.overdue-credit.spec.ts",
   "placeholder": false
  },
  {
-  "key": "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|6. trace: payment → Sales Orders smart button leads back to the order",
+  "key": "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|7. trace: payment → Sales Orders smart button leads back to the order",
   "project": "admin",
   "mod": "sales",
   "stepKey": "business",
   "describe": "Overdue credit sales order: approval, invoice and cash receipt",
-  "title": "6. trace: payment → Sales Orders smart button leads back to the order",
+  "title": "7. trace: payment → Sales Orders smart button leads back to the order",
   "file": "sales.overdue-credit.spec.ts",
   "placeholder": false
  },
@@ -530,12 +500,12 @@
   "placeholder": false
  },
  {
-  "key": "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|3. delivery: validate → Done",
+  "key": "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|4. delivery: validate → Done",
   "project": "admin",
   "mod": "sales",
   "stepKey": "business",
   "describe": "High discount cash sales order: over-commission approval, invoice and receipt",
-  "title": "3. delivery: validate → Done",
+  "title": "4. delivery: validate → Done",
   "file": "sales.high-discount.spec.ts",
   "placeholder": false
  },
@@ -550,22 +520,22 @@
   "placeholder": false
  },
  {
-  "key": "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|5. payment: find the order in Sales Orders, open its invoice and register the cash payment",
+  "key": "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|6. payment: find the order in Sales Orders, open its invoice and register the cash payment",
   "project": "admin",
   "mod": "sales",
   "stepKey": "business",
   "describe": "High discount cash sales order: over-commission approval, invoice and receipt",
-  "title": "5. payment: find the order in Sales Orders, open its invoice and register the cash payment",
+  "title": "6. payment: find the order in Sales Orders, open its invoice and register the cash payment",
   "file": "sales.high-discount.spec.ts",
   "placeholder": false
  },
  {
-  "key": "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|6. trace: payment → Sales Orders smart button leads back to the order",
+  "key": "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|7. trace: payment → Sales Orders smart button leads back to the order",
   "project": "admin",
   "mod": "sales",
   "stepKey": "business",
   "describe": "High discount cash sales order: over-commission approval, invoice and receipt",
-  "title": "6. trace: payment → Sales Orders smart button leads back to the order",
+  "title": "7. trace: payment → Sales Orders smart button leads back to the order",
   "file": "sales.high-discount.spec.ts",
   "placeholder": false
  },
@@ -720,112 +690,92 @@
   "placeholder": false
  },
  {
-  "key": "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|4. delivery: validate → Done",
+  "key": "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|3. delivery: validate → Done",
   "project": "admin",
   "mod": "sales",
   "stepKey": "business",
   "describe": "Credit order, bank guarantee customer: validity notification, invoice and cash receipt",
-  "title": "4. delivery: validate → Done",
+  "title": "3. delivery: validate → Done",
   "file": "sales.bank-guarantee-approval.spec.ts",
   "placeholder": false
  },
  {
-  "key": "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|5. invoice: create, send the bank guarantee notification if asked, confirm → Posted",
+  "key": "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|4. invoice: create, send the bank guarantee notification if asked, confirm → Posted",
   "project": "admin",
   "mod": "sales",
   "stepKey": "business",
   "describe": "Credit order, bank guarantee customer: validity notification, invoice and cash receipt",
-  "title": "5. invoice: create, send the bank guarantee notification if asked, confirm → Posted",
+  "title": "4. invoice: create, send the bank guarantee notification if asked, confirm → Posted",
   "file": "sales.bank-guarantee-approval.spec.ts",
   "placeholder": false
  },
  {
-  "key": "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|6. payment: find the order in Sales Orders, open its invoice and register the full cash payment",
+  "key": "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|5. payment: find the order in Sales Orders, open its invoice and register the full cash payment",
   "project": "admin",
   "mod": "sales",
   "stepKey": "business",
   "describe": "Credit order, bank guarantee customer: validity notification, invoice and cash receipt",
-  "title": "6. payment: find the order in Sales Orders, open its invoice and register the full cash payment",
+  "title": "5. payment: find the order in Sales Orders, open its invoice and register the full cash payment",
   "file": "sales.bank-guarantee-approval.spec.ts",
   "placeholder": false
  },
  {
-  "key": "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|7. trace: payment → Sales Orders smart button leads back to 1 source order",
+  "key": "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|6. trace: payment → Sales Orders smart button leads back to 1 source order",
   "project": "admin",
   "mod": "sales",
   "stepKey": "business",
   "describe": "Credit order, bank guarantee customer: validity notification, invoice and cash receipt",
-  "title": "7. trace: payment → Sales Orders smart button leads back to 1 source order",
+  "title": "6. trace: payment → Sales Orders smart button leads back to 1 source order",
   "file": "sales.bank-guarantee-approval.spec.ts",
   "placeholder": false
  },
  {
-  "key": "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|8. over guarantee: Confirm is hidden and Request Bank Guarantee Approval is offered",
+  "key": "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|7. over guarantee: Confirm is hidden and Request Bank Guarantee Approval is offered",
   "project": "admin",
   "mod": "sales",
   "stepKey": "business",
   "describe": "Credit order above the bank guarantee amount: Request / Approve Bank Guarantee",
-  "title": "8. over guarantee: Confirm is hidden and Request Bank Guarantee Approval is offered",
+  "title": "7. over guarantee: Confirm is hidden and Request Bank Guarantee Approval is offered",
   "file": "sales.bank-guarantee-approval.spec.ts",
   "placeholder": false
  },
  {
-  "key": "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|9. approval: Request Bank Guarantee Approval, Approve Bank Guarantee, then Confirm → Sales Order",
+  "key": "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|8. approval: Request Bank Guarantee Approval, Approve Bank Guarantee, then Confirm → Sales Order",
   "project": "admin",
   "mod": "sales",
   "stepKey": "business",
   "describe": "Credit order above the bank guarantee amount: Request / Approve Bank Guarantee",
-  "title": "9. approval: Request Bank Guarantee Approval, Approve Bank Guarantee, then Confirm → Sales Order",
+  "title": "8. approval: Request Bank Guarantee Approval, Approve Bank Guarantee, then Confirm → Sales Order",
   "file": "sales.bank-guarantee-approval.spec.ts",
   "placeholder": false
  },
  {
-  "key": "admin|sales|business|Order above a 5,000,000 bank guarantee: Request / Approve Bank Guarantee|10. order above the 5,000,000 guarantee: Confirm is hidden and Request Bank Guarantee Approval is offered",
-  "project": "admin",
-  "mod": "sales",
-  "stepKey": "business",
-  "describe": "Order above a 5,000,000 bank guarantee: Request / Approve Bank Guarantee",
-  "title": "10. order above the 5,000,000 guarantee: Confirm is hidden and Request Bank Guarantee Approval is offered",
-  "file": "sales.bank-guarantee-approval.spec.ts",
-  "placeholder": false
- },
- {
-  "key": "admin|sales|business|Order above a 5,000,000 bank guarantee: Request / Approve Bank Guarantee|11. approval: Request Bank Guarantee Approval, Approve Bank Guarantee, then Confirm → Sales Order",
-  "project": "admin",
-  "mod": "sales",
-  "stepKey": "business",
-  "describe": "Order above a 5,000,000 bank guarantee: Request / Approve Bank Guarantee",
-  "title": "11. approval: Request Bank Guarantee Approval, Approve Bank Guarantee, then Confirm → Sales Order",
-  "file": "sales.bank-guarantee-approval.spec.ts",
-  "placeholder": false
- },
- {
-  "key": "admin|sales|business|Low-profit product on a bank guarantee customer: Request / Approve Margin|12. low-profit product: Confirm is hidden and the margin approval button is offered",
+  "key": "admin|sales|business|Low-profit product on a bank guarantee customer: Request / Approve Margin|9. low-profit product: Confirm is hidden and the margin approval button is offered",
   "project": "admin",
   "mod": "sales",
   "stepKey": "business",
   "describe": "Low-profit product on a bank guarantee customer: Request / Approve Margin",
-  "title": "12. low-profit product: Confirm is hidden and the margin approval button is offered",
+  "title": "9. low-profit product: Confirm is hidden and the margin approval button is offered",
   "file": "sales.bank-guarantee-approval.spec.ts",
   "placeholder": false
  },
  {
-  "key": "admin|sales|business|Low-profit product on a bank guarantee customer: Request / Approve Margin|13. approval: Request Margin Approval, Approve Margin, then Confirm → Sales Order",
+  "key": "admin|sales|business|Low-profit product on a bank guarantee customer: Request / Approve Margin|10. approval: Request Margin Approval, Approve Margin, then Confirm → Sales Order",
   "project": "admin",
   "mod": "sales",
   "stepKey": "business",
   "describe": "Low-profit product on a bank guarantee customer: Request / Approve Margin",
-  "title": "13. approval: Request Margin Approval, Approve Margin, then Confirm → Sales Order",
+  "title": "10. approval: Request Margin Approval, Approve Margin, then Confirm → Sales Order",
   "file": "sales.bank-guarantee-approval.spec.ts",
   "placeholder": false
  },
  {
-  "key": "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|3. approvals and confirm: any approval the order needs, then Confirm → Sales Order",
+  "key": "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|2. approvals and confirm: any approval the order needs, then Confirm → Sales Order",
   "project": "admin",
   "mod": "sales",
   "stepKey": "business",
   "describe": "Credit order, bank guarantee customer: validity notification, invoice and cash receipt",
-  "title": "3. approvals and confirm: any approval the order needs, then Confirm → Sales Order",
+  "title": "2. approvals and confirm: any approval the order needs, then Confirm → Sales Order",
   "file": "sales.bank-guarantee-approval.spec.ts",
   "placeholder": false
  },
@@ -1300,83 +1250,113 @@
   "placeholder": false
  },
  {
-  "key": "admin|sales|config|Configuration field validations › payment term form|payment term: a blank name cannot be saved",
+  "key": "admin|sales|business|Credit sales order, invoice and cash receipt|3. delivery: validate → Done",
   "project": "admin",
   "mod": "sales",
-  "stepKey": "config",
-  "describe": "Configuration field validations › payment term form",
-  "title": "payment term: a blank name cannot be saved",
-  "file": "sales.config-validations.spec.ts",
+  "stepKey": "business",
+  "describe": "Credit sales order, invoice and cash receipt",
+  "title": "3. delivery: validate → Done",
+  "file": "sales.credit-order.spec.ts",
   "placeholder": false
  },
  {
-  "key": "admin|sales|config|Configuration field validations › sales team form|sales team: a blank name cannot be saved",
+  "key": "admin|sales|business|Credit sales order, invoice and cash receipt|5. payment: find the order in Sales Orders, open its invoice and register the cash payment",
   "project": "admin",
   "mod": "sales",
-  "stepKey": "config",
-  "describe": "Configuration field validations › sales team form",
-  "title": "sales team: a blank name cannot be saved",
-  "file": "sales.config-validations.spec.ts",
+  "stepKey": "business",
+  "describe": "Credit sales order, invoice and cash receipt",
+  "title": "5. payment: find the order in Sales Orders, open its invoice and register the cash payment",
+  "file": "sales.credit-order.spec.ts",
   "placeholder": false
  },
  {
-  "key": "admin|sales|config|Configuration field validations › customer group form|customer group: a blank name cannot be saved",
+  "key": "admin|sales|business|Credit sales order, invoice and cash receipt|6. trace: payment → Sales Orders smart button leads back to the order",
   "project": "admin",
   "mod": "sales",
-  "stepKey": "config",
-  "describe": "Configuration field validations › customer group form",
-  "title": "customer group: a blank name cannot be saved",
-  "file": "sales.config-validations.spec.ts",
+  "stepKey": "business",
+  "describe": "Credit sales order, invoice and cash receipt",
+  "title": "6. trace: payment → Sales Orders smart button leads back to the order",
+  "file": "sales.credit-order.spec.ts",
   "placeholder": false
  },
  {
-  "key": "admin|sales|config|Configuration field validations › customer group form|customer group: the other mandatory fields are flagged when only the name is filled",
+  "key": "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|3. delivery: validate → Done",
   "project": "admin",
   "mod": "sales",
-  "stepKey": "config",
-  "describe": "Configuration field validations › customer group form",
-  "title": "customer group: the other mandatory fields are flagged when only the name is filled",
-  "file": "sales.config-validations.spec.ts",
+  "stepKey": "business",
+  "describe": "High discount cash sales order: over-commission approval, invoice and receipt",
+  "title": "3. delivery: validate → Done",
+  "file": "sales.high-discount.spec.ts",
   "placeholder": false
  },
  {
-  "key": "admin|sales|config|Configuration field validations › pricelist form|pricelist: a blank name cannot be saved",
+  "key": "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|5. payment: find the order in Sales Orders, open its invoice and register the cash payment",
   "project": "admin",
   "mod": "sales",
-  "stepKey": "config",
-  "describe": "Configuration field validations › pricelist form",
-  "title": "pricelist: a blank name cannot be saved",
-  "file": "sales.config-validations.spec.ts",
+  "stepKey": "business",
+  "describe": "High discount cash sales order: over-commission approval, invoice and receipt",
+  "title": "5. payment: find the order in Sales Orders, open its invoice and register the cash payment",
+  "file": "sales.high-discount.spec.ts",
   "placeholder": false
  },
  {
-  "key": "admin|sales|config|Configuration field validations › pricelist form|pricelist: the other mandatory fields are flagged when only the name is filled",
+  "key": "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|6. trace: payment → Sales Orders smart button leads back to the order",
   "project": "admin",
   "mod": "sales",
-  "stepKey": "config",
-  "describe": "Configuration field validations › pricelist form",
-  "title": "pricelist: the other mandatory fields are flagged when only the name is filled",
-  "file": "sales.config-validations.spec.ts",
+  "stepKey": "business",
+  "describe": "High discount cash sales order: over-commission approval, invoice and receipt",
+  "title": "6. trace: payment → Sales Orders smart button leads back to the order",
+  "file": "sales.high-discount.spec.ts",
   "placeholder": false
  },
  {
-  "key": "admin|sales|config|Configuration field validations › product form|product: a blank name cannot be saved",
+  "key": "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|3. delivery: validate → Done",
   "project": "admin",
   "mod": "sales",
-  "stepKey": "config",
-  "describe": "Configuration field validations › product form",
-  "title": "product: a blank name cannot be saved",
-  "file": "sales.config-validations.spec.ts",
+  "stepKey": "business",
+  "describe": "Overdue credit sales order: approval, invoice and cash receipt",
+  "title": "3. delivery: validate → Done",
+  "file": "sales.overdue-credit.spec.ts",
   "placeholder": false
  },
  {
-  "key": "admin|sales|config|Configuration field validations › product form|product: the other mandatory fields are flagged when only the name is filled",
+  "key": "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|5. payment: find the order in Sales Orders, open its invoice and register the cash payment",
   "project": "admin",
   "mod": "sales",
-  "stepKey": "config",
-  "describe": "Configuration field validations › product form",
-  "title": "product: the other mandatory fields are flagged when only the name is filled",
-  "file": "sales.config-validations.spec.ts",
+  "stepKey": "business",
+  "describe": "Overdue credit sales order: approval, invoice and cash receipt",
+  "title": "5. payment: find the order in Sales Orders, open its invoice and register the cash payment",
+  "file": "sales.overdue-credit.spec.ts",
+  "placeholder": false
+ },
+ {
+  "key": "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|6. trace: payment → Sales Orders smart button leads back to the order",
+  "project": "admin",
+  "mod": "sales",
+  "stepKey": "business",
+  "describe": "Overdue credit sales order: approval, invoice and cash receipt",
+  "title": "6. trace: payment → Sales Orders smart button leads back to the order",
+  "file": "sales.overdue-credit.spec.ts",
+  "placeholder": false
+ },
+ {
+  "key": "admin|sales|business|Sales return of a cash order|3. delivery: validate → Done",
+  "project": "admin",
+  "mod": "sales",
+  "stepKey": "business",
+  "describe": "Sales return of a cash order",
+  "title": "3. delivery: validate → Done",
+  "file": "sales.return-cash.spec.ts",
+  "placeholder": false
+ },
+ {
+  "key": "admin|sales|business|Sales return and re-invoice of a cash order|3. delivery: validate → Done",
+  "project": "admin",
+  "mod": "sales",
+  "stepKey": "business",
+  "describe": "Sales return and re-invoice of a cash order",
+  "title": "3. delivery: validate → Done",
+  "file": "sales.return-reinvoice.spec.ts",
   "placeholder": false
  }
 ]

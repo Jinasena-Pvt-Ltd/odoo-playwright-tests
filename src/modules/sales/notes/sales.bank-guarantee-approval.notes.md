@@ -28,17 +28,17 @@ All three: Mandatory Bank Guarantee on, Valid Bank Guarantee on, Payment Type Cr
 | # | Test | What it checks |
 |---|------|----------------|
 | 1 | quotation | Credit order, Quotation Type Sales, Payment Terms 14 Days, stage Quotation |
-| 3 | approvals and confirm | Any approval the order needs (e.g. Request / Approve Bank Guarantee), then Confirm -> Sales Order. Test 2 (validity-notification gating) was removed: the "Send Bank Guarantee Validity Notification" button is not needed, the approval buttons cover it |
-| 4 | delivery | Delivery validated, stage Done |
-| 5 | invoice | Invoice created; notification clicked if Confirm is hidden; Posted |
-| 6 | payment | Order found via Sales > Orders > Sales Orders; Register Payment with the cash journal for the full total; ribbon Paid / In Payment |
-| 7 | trace | Payment's "Sales Orders" smart button shows 1 and leads back to the order |
-| 8 | over guarantee | Low-guarantee customer: Confirm hidden and "Request Bank Guarantee Approval" offered |
-| 9 | approval | Request -> Approve Bank Guarantee -> Confirm -> Sales Order |
-| 10 | order above the 5,000,000 guarantee | Customer with the valid 5,000,000 guarantee, one line at 6,000,000 (`FLOW_BG_OVER_AMOUNT`, below the 10,000,000 credit limit): Confirm hidden, "Request Bank Guarantee Approval" offered |
-| 11 | approval (5,000,000 customer) | Request Bank Guarantee Approval -> Approve Bank Guarantee -> Confirm -> Sales Order |
-| 12 | low-profit product | Bank guarantee customer, TESTMARGIN1 sold at 1000 against a cost of 1200: Confirm hidden, margin approval request button offered |
-| 13 | margin approval | Request Margin Approval -> Approve Margin -> Confirm -> Sales Order |
+| 2 | approvals and confirm | Any approval the order needs (e.g. Request / Approve Bank Guarantee), then Confirm -> Sales Order. The old separate validity-notification test was removed (tests were renumbered): the "Send Bank Guarantee Validity Notification" button is not needed, the approval buttons cover it |
+| 3 | delivery | Delivery validated, stage Done |
+| 4 | invoice | Invoice created; notification clicked if Confirm is hidden; Posted |
+| 5 | payment | Order found via Sales > Orders > Sales Orders; Register Payment with the cash journal for the full total; ribbon Paid / In Payment |
+| 6 | trace | Payment's "Sales Orders" smart button shows 1 and leads back to the order |
+| 7 | over guarantee | Low-guarantee customer: Confirm hidden and "Request Bank Guarantee Approval" offered |
+| 8 | approval | Request -> Approve Bank Guarantee -> Confirm -> Sales Order |
+| 9 | low-profit product | Bank guarantee customer, TESTMARGIN1 sold at 1000 against a cost of 1200: Confirm hidden, margin approval request button offered |
+| 10 | margin approval | Request Margin Approval -> Approve Margin -> Confirm -> Sales Order |
+
+**Note:** tests were renumbered on 2026-11-19 (old 3-13 are now 2-12; the two over-5,000,000 tests were removed afterwards, so the margin tests are 9-10). Run notes below dated before that use the old numbers.
 
 ## Last run
 **2026-11-09, headed, admin:** all 12 tests passed (tests 1, 3-13).

@@ -256,11 +256,11 @@ async function createQuotationImpl(page: Page, input: OrderInput): Promise<strin
   });
 
   await test.step(`Set Order Payment Type = ${input.paymentType}, Quotation Type = Sales`, async () => {
-    const payType = page.locator('[name="x_studio_order_payment_method"] select').first();
+    const payType = page.locator('[name="x_studio_order_payment_method"] select, [name="order_payment_method"] select').first();
     await expect(payType).toBeVisible({ timeout: 10_000 });
     await payType.selectOption({ label: input.paymentType });
 
-    const qType = page.locator('[name="x_studio_quotation_type"] select').first();
+    const qType = page.locator('[name="x_studio_quotation_type"] select, [name="quotation_type"] select').first();
     if (await qType.isVisible({ timeout: 3_000 }).catch(() => false)) await qType.selectOption({ label: 'Sales' });
   });
 
@@ -704,8 +704,8 @@ export interface BlankField {
 
 export const BLANK_FIELDS: BlankField[] = [
   { label: 'Customer', name: 'partner_id', kind: 'many2one' },
-  { label: 'Order Payment Type', name: 'x_studio_order_payment_method', kind: 'select' },
-  { label: 'Quotation Type', name: 'x_studio_quotation_type', kind: 'select' },
+  { label: 'Order Payment Type', name: 'order_payment_method', kind: 'select' },
+  { label: 'Quotation Type', name: 'quotation_type', kind: 'select' },
   { label: 'Payment Terms', name: 'payment_term_id', kind: 'many2one', tab: /other\s*info/i },
   { label: 'Salesperson', name: 'user_id', kind: 'many2one', tab: /other\s*info/i },
   { label: 'Sales Team', name: 'team_id', kind: 'many2one', tab: /other\s*info/i },
@@ -720,7 +720,7 @@ export type BlankResult = 'blocked' | 'saved' | 'not-blankable' | 'field-not-sho
  */
 async function blankFieldAndTrySaveImpl(page: Page, f: BlankField): Promise<BlankResult> {
   if (f.tab) await clickTab(page, f.tab).catch(() => {});
-  const root = page.locator(`.o_form_view [name="${f.name}"]`).first();
+  const root = page.locator(`.o_form_view [name="${f.name}"], .o_form_view [name="x_studio_${f.name}"]`).first();
   if (!(await root.isVisible({ timeout: 3_000 }).catch(() => false))) return 'field-not-shown';
 
   if (f.kind === 'select') {

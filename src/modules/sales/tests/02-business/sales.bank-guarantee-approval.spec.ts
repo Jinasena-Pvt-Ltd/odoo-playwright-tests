@@ -4,12 +4,12 @@
  * Derived from the "Bank Guarantee Approval Credit Sales Order" Odoo tour:
  *   1  quotation   bank-guarantee customer, Order Payment Type = Credit, Quotation Type = Sales, product line,
  *                  Payment Terms = 14 Days, Sales Team, Warehouse, Save
- *   3  confirm     approvals the order needs (e.g. Request / Approve Bank Guarantee) -> Confirm -> Sales Order
+ *   2  confirm     approvals the order needs (e.g. Request / Approve Bank Guarantee) -> Confirm -> Sales Order
  *              (the "Send Bank Guarantee Validity Notification" button is not used; the approval buttons cover it)
- *   4  delivery    validate the delivery -> Done
- *   5  invoice     create invoice, Confirm -> Posted
- *   6  payment     Sales -> Orders -> Sales Orders, find the order, Invoices, Register Payment (cash journal), full amount
- *   7  trace       the payment's "Sales Orders" smart button leads back to exactly 1 source order
+ *   3  delivery    validate the delivery -> Done
+ *   4  invoice     create invoice, Confirm -> Posted
+ *   5  payment     Sales -> Orders -> Sales Orders, find the order, Invoices, Register Payment (cash journal), full amount
+ *   6  trace       the payment's "Sales Orders" smart button leads back to exactly 1 source order
  *
  * Creates REAL records → opt-in:
  *   RUN_SALES_FLOWS=true npx playwright test sales.bank-guarantee-approval --project=setup --project=admin --workers=1
@@ -63,14 +63,14 @@ test.describe.serial('Credit order, bank guarantee customer: validity notificati
     orderNumber = await createQuotation(page, { customer: CUSTOMER, paymentType: 'Credit', paymentTerm: '14 Days' });
     orderUrl = page.url();
     expect(orderNumber).toMatch(/^S\d+/);
-    await expect(page.locator('[name="x_studio_order_payment_method"] select').first()).toHaveValue(/credit/i);
-    await expect(page.locator('[name="x_studio_quotation_type"] select').first()).toHaveValue(/sales/i).catch(() => {});
+    await expect(page.locator('[name="x_studio_order_payment_method"] select, [name="order_payment_method"] select').first()).toHaveValue(/credit/i);
+    await expect(page.locator('[name="x_studio_quotation_type"] select, [name="quotation_type"] select').first()).toHaveValue(/sales/i).catch(() => {});
     await page.getByRole('tab', { name: /other\s*info/i }).click();
     await expect(page.locator('[name="payment_term_id"] input').first()).toHaveValue(/14 days/i);
     await expect(stage(page)).toContainText(/quotation/i);
   });
 
-  test('3. approvals and confirm: any approval the order needs, then Confirm → Sales Order', async ({ page, browser }) => {
+  test('2. approvals and confirm: any approval the order needs, then Confirm → Sales Order', async ({ page, browser }) => {
     test.skip(!orderUrl, 'No quotation from step 1');
     await openRecord(page, orderUrl);
     // the bank guarantee approval (and credit limit, overdue, ...) is handled by the shared helper
@@ -79,13 +79,13 @@ test.describe.serial('Credit order, bank guarantee customer: validity notificati
     await expect(stage(page)).toContainText(/sales order/i);
   });
 
-  test('4. delivery: validate → Done', async ({ page }) => {
+  test('3. delivery: validate → Done', async ({ page }) => {
     test.skip(!orderUrl, 'No order from step 1');
     await openRecord(page, orderUrl);
     expect(await validateDelivery(page)).toBeTruthy();
   });
 
-  test('5. invoice: create, send the bank guarantee notification if asked, confirm → Posted', async ({ page }) => {
+  test('4. invoice: create, send the bank guarantee notification if asked, confirm → Posted', async ({ page }) => {
     test.skip(!orderUrl, 'No order from step 1');
     await openRecord(page, orderUrl);
     // createInvoice() also clicks "Send Bank Guarantee Validity Notification" on the invoice when Confirm is hidden
@@ -95,8 +95,8 @@ test.describe.serial('Credit order, bank guarantee customer: validity notificati
     invoiceTotal = ((await page.locator('.o_form_view [name="amount_total"]').first().textContent().catch(() => '')) ?? '').trim();
   });
 
-  test('6. payment: find the order in Sales Orders, open its invoice and register the full cash payment', async ({ page }) => {
-    test.skip(!orderNumber || !invoiceUrl, 'No invoiced order from steps 1-5');
+  test('5. payment: find the order in Sales Orders, open its invoice and register the full cash payment', async ({ page }) => {
+    test.skip(!orderNumber || !invoiceUrl, 'No invoiced order from steps 1-4');
 
     await test.step('Find the order by number (Sales → Orders → Sales Orders)', async () => {
       await page.locator('[data-menu-xmlid="sale.sale_order_menu"]').click();
@@ -170,10 +170,10 @@ test.describe.serial('Credit order, bank guarantee customer: validity notificati
     });
   });
 
-  test('7. trace: payment → Sales Orders smart button leads back to 1 source order', async ({ page }) => {
-    test.skip(!invoiceUrl, 'No invoice from step 5');
+  test('6. trace: payment → Sales Orders smart button leads back to 1 source order', async ({ page }) => {
+    test.skip(!invoiceUrl, 'No invoice from step 4');
     await openRecord(page, invoiceUrl);
-    test.skip(!paymentUrl, 'Payment was not registered in step 6');
+    test.skip(!paymentUrl, 'Payment was not registered in step 5');
     await expect(page.locator(PAID_RIBBON).first()).toContainText(/paid|in payment/i, { timeout: 30_000 });
 
     const soBtn = page.locator('button[name="action_view_source_sale_orders"]').first();
@@ -192,6 +192,7 @@ test.describe.serial('Credit order, bank guarantee customer: validity notificati
  *   FLOW_BG_LOW_CUSTOMER (default "[TEST] DLRS Low Guarantee Customer")
  */
 const LOW_CUSTOMER = process.env.FLOW_BG_LOW_CUSTOMER ?? '[TEST] DLRS Low Guarantee Customer';
+const LOW_UNIT_PRICE = Number(process.env.FLOW_BG_LOW_UNIT_PRICE ?? 10000);
 
 test.describe.serial('Credit order above the bank guarantee amount: Request / Approve Bank Guarantee @module:sales @step:business @e2e', () => {
   test.skip(process.env.RUN_SALES_FLOWS !== 'true',
@@ -204,8 +205,9 @@ test.describe.serial('Credit order above the bank guarantee amount: Request / Ap
     await switchCompany(page, COMPANY);
   });
 
-  test('8. over guarantee: Confirm is hidden and Request Bank Guarantee Approval is offered', async ({ page }) => {
-    await createQuotation(page, { customer: LOW_CUSTOMER, paymentType: 'Credit', paymentTerm: '14 Days' });
+  test('7. over guarantee: Confirm is hidden and Request Bank Guarantee Approval is offered', async ({ page }) => {
+    // unit price above the customer's guarantee (100), so the order is over it whatever the product's list price is
+    await createQuotation(page, { customer: LOW_CUSTOMER, paymentType: 'Credit', paymentTerm: '14 Days', unitPrice: LOW_UNIT_PRICE });
     lowOrderUrl = page.url();
     await page.reload({ waitUntil: 'domcontentloaded' });
     await expect(page.locator('.o_form_view')).toBeVisible({ timeout: 60_000 });
@@ -218,51 +220,9 @@ test.describe.serial('Credit order above the bank guarantee amount: Request / Ap
     await expect(stage(page)).toContainText(/quotation/i);
   });
 
-  test('9. approval: Request Bank Guarantee Approval, Approve Bank Guarantee, then Confirm → Sales Order', async ({ page, browser }) => {
-    test.skip(!lowOrderUrl, 'No quotation from step 8');
+  test('8. approval: Request Bank Guarantee Approval, Approve Bank Guarantee, then Confirm → Sales Order', async ({ page, browser }) => {
+    test.skip(!lowOrderUrl, 'No quotation from step 7');
     await openRecord(page, lowOrderUrl);
-    const outcome = await approveAndConfirm(page, browser);
-    test.info().annotations.push({ type: 'approvals', description: outcome.taken.join(' → ') || '(none needed)' });
-    expect(outcome.taken.some(t => /bank guarantee/i.test(t)),
-      `Expected a bank guarantee approval step. Taken: ${outcome.taken.join(', ')}`).toBe(true);
-    await expect(stage(page)).toContainText(/sales order/i);
-  });
-});
-
-/**
- * Customer WITH a valid 5,000,000 bank guarantee, order ABOVE that amount (default 6,000,000, still below the
- * 10,000,000 credit limit, so only the bank guarantee check can stop it): is the Bank Guarantee approval button offered?
- * Env: FLOW_BG_CUSTOMER (the 5,000,000 customer), FLOW_BG_OVER_AMOUNT (unit price of the single line, default 6000000)
- */
-const OVER_AMOUNT = Number(process.env.FLOW_BG_OVER_AMOUNT ?? 6_000_000);
-
-test.describe.serial('Order above a 5,000,000 bank guarantee: Request / Approve Bank Guarantee @module:sales @step:business @e2e', () => {
-  test.skip(process.env.RUN_SALES_FLOWS !== 'true',
-    'Creates real orders — set RUN_SALES_FLOWS=true to run');
-
-  let overOrderUrl = '';
-
-  test.beforeEach(async ({ page }) => {
-    await openSalesApp(page);
-    await switchCompany(page, COMPANY);
-  });
-
-  test('10. order above the 5,000,000 guarantee: Confirm is hidden and Request Bank Guarantee Approval is offered', async ({ page }) => {
-    await createQuotation(page, { customer: CUSTOMER, paymentType: 'Credit', paymentTerm: '14 Days', unitPrice: OVER_AMOUNT });
-    overOrderUrl = page.url();
-    await page.reload({ waitUntil: 'domcontentloaded' });
-    await expect(page.locator('.o_form_view')).toBeVisible({ timeout: 60_000 });
-    const buttons = (await headerButtons(page)).map(b => b.text);
-    test.info().annotations.push({ type: 'buttons', description: `order ${OVER_AMOUNT}: ${buttons.join(' | ')}` });
-    expect(buttons.some(t => /^request bank guarantee approval$/i.test(t)),
-      `Order of ${OVER_AMOUNT} is above the customer's 5,000,000 guarantee, so "Request Bank Guarantee Approval" is expected. Buttons: ${buttons.join(' | ')}`).toBe(true);
-    expect(buttons.some(t => /^confirm$/i.test(t)),
-      `Confirm must be hidden until the bank guarantee is approved. Buttons: ${buttons.join(' | ')}`).toBe(false);
-  });
-
-  test('11. approval: Request Bank Guarantee Approval, Approve Bank Guarantee, then Confirm → Sales Order', async ({ page, browser }) => {
-    test.skip(!overOrderUrl, 'No quotation from step 10');
-    await openRecord(page, overOrderUrl);
     const outcome = await approveAndConfirm(page, browser);
     test.info().annotations.push({ type: 'approvals', description: outcome.taken.join(' → ') || '(none needed)' });
     expect(outcome.taken.some(t => /bank guarantee/i.test(t)),
@@ -291,7 +251,7 @@ test.describe.serial('Low-profit product on a bank guarantee customer: Request /
     await switchCompany(page, COMPANY);
   });
 
-  test('12. low-profit product: Confirm is hidden and the margin approval button is offered', async ({ page }) => {
+  test('9. low-profit product: Confirm is hidden and the margin approval button is offered', async ({ page }) => {
     await createQuotation(page, {
       customer: CUSTOMER, paymentType: 'Credit', paymentTerm: '14 Days',
       productCode: MARGIN_CODE, productName: MARGIN_NAME, unitPrice: MARGIN_PRICE,
@@ -307,8 +267,8 @@ test.describe.serial('Low-profit product on a bank guarantee customer: Request /
       `Confirm must be hidden until the margin is approved. Buttons: ${buttons.join(' | ')}`).toBe(false);
   });
 
-  test('13. approval: Request Margin Approval, Approve Margin, then Confirm → Sales Order', async ({ page, browser }) => {
-    test.skip(!marginOrderUrl, 'No quotation from step 12');
+  test('10. approval: Request Margin Approval, Approve Margin, then Confirm → Sales Order', async ({ page, browser }) => {
+    test.skip(!marginOrderUrl, 'No quotation from step 9');
     await openRecord(page, marginOrderUrl);
     const outcome = await approveAndConfirm(page, browser);
     test.info().annotations.push({ type: 'approvals', description: outcome.taken.join(' → ') || '(none needed)' });

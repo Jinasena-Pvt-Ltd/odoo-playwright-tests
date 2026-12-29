@@ -2,11 +2,11 @@
   "version": 2,
   "tours": [
     {
-      "name": "Sales Order",
+      "name": "Cash Sales Order (Profit Margin Control)",
       "name_i18n": {
-        "en_US": "Sales Order",
-        "si_LK": "Sales Order",
-        "ta_IN": "Sales Order"
+        "en_US": "Cash Sales Order (Profit Margin Control)",
+        "si_LK": "Cash Sales Order (Profit Margin Control)",
+        "ta_IN": "Cash Sales Order (Profit Margin Control)"
       },
       "description": "New Sales Order  ",
       "description_i18n": {
@@ -163,7 +163,7 @@
             "ta_IN": "find a customer..."
           },
           "position": "bottom",
-          "run": "edit",
+          "run": "click",
           "is_check": false,
           "validation_type": "none",
           "description": "",
@@ -189,11 +189,11 @@
             "ta_IN": "abc"
           },
           "trigger": "#autocomplete_0_2",
-          "content": "Select Customer",
+          "content": "Select a customer",
           "content_i18n": {
-            "en_US": "Select Customer",
-            "si_LK": "Select Customer",
-            "ta_IN": "Select Customer"
+            "en_US": "Select a customer",
+            "si_LK": "Select a customer",
+            "ta_IN": "Select a customer"
           },
           "position": "bottom",
           "run": "click",
@@ -221,7 +221,7 @@
             "si_LK": "Cash Credit",
             "ta_IN": "Cash Credit"
           },
-          "trigger": "#x_studio_order_payment_method_0",
+          "trigger": "#order_payment_method_0",
           "content": "Select the Cash",
           "content_i18n": {
             "en_US": "Select the Cash",
@@ -254,7 +254,7 @@
             "si_LK": "Sales Project Repair",
             "ta_IN": "Sales Project Repair"
           },
-          "trigger": "#x_studio_quotation_type_0",
+          "trigger": "#quotation_type_0",
           "content": "Select the sales",
           "content_i18n": {
             "en_US": "Select the sales",
@@ -280,7 +280,7 @@
           }
         },
         {
-          "sequence": 82,
+          "sequence": 90,
           "title": "Add a product",
           "title_i18n": {
             "en_US": "Add a product",
@@ -288,11 +288,11 @@
             "ta_IN": "Add a product"
           },
           "trigger": "td.o_field_x2many_list_row_add > a:nth-of-type(1)",
-          "content": "Click for dropdown",
+          "content": "Click for dropdown box",
           "content_i18n": {
-            "en_US": "Click for dropdown",
-            "si_LK": "Click for dropdown",
-            "ta_IN": "Click for dropdown"
+            "en_US": "Click for dropdown box",
+            "si_LK": "Click for dropdown box",
+            "ta_IN": "Click for dropdown box"
           },
           "position": "bottom",
           "run": "click",
@@ -313,12 +313,12 @@
           }
         },
         {
-          "sequence": 83,
-          "title": "",
+          "sequence": 100,
+          "title": "Search the Product",
           "title_i18n": {
-            "en_US": "",
-            "si_LK": "",
-            "ta_IN": ""
+            "en_US": "Search the Product",
+            "si_LK": "Search the Product",
+            "ta_IN": "Search the Product"
           },
           "trigger": "td.o_data_cell.cursor-pointer:nth-of-type(2) > div.o_field_widget.o_required_modifier > div.o_field_many2one_selection > div.o_input_dropdown > div.o-autocomplete.dropdown > input.o-autocomplete--input.o_input",
           "content": "Search the product",
@@ -328,7 +328,7 @@
             "ta_IN": "Search the product"
           },
           "position": "bottom",
-          "run": "edit",
+          "run": "click",
           "is_check": false,
           "validation_type": "none",
           "description": "",
@@ -346,19 +346,19 @@
           }
         },
         {
-          "sequence": 84,
-          "title": "[02BB 023] BALL BEARING 6202-2RS",
+          "sequence": 110,
+          "title": "[JMC6] Multi Chopper 6Hp (Tractor Type)",
           "title_i18n": {
-            "en_US": "[02BB 023] BALL BEARING 6202-2RS",
-            "si_LK": "[02BB 023] BALL BEARING 6202-2RS",
-            "ta_IN": "[02BB 023] BALL BEARING 6202-2RS"
+            "en_US": "[JMC6] Multi Chopper 6Hp (Tractor Type)",
+            "si_LK": "[JMC6] Multi Chopper 6Hp (Tractor Type)",
+            "ta_IN": "[JMC6] Multi Chopper 6Hp (Tractor Type)"
           },
-          "trigger": "#autocomplete_0_0",
-          "content": "Add the product",
+          "trigger": "#autocomplete_0_3",
+          "content": "Click Multi Chopper",
           "content_i18n": {
-            "en_US": "Add the product",
-            "si_LK": "Add the product",
-            "ta_IN": "Add the product"
+            "en_US": "Click Multi Chopper",
+            "si_LK": "Click Multi Chopper",
+            "ta_IN": "Click Multi Chopper"
           },
           "position": "bottom",
           "run": "click",
@@ -379,7 +379,7 @@
           }
         },
         {
-          "sequence": 85,
+          "sequence": 120,
           "title": "1.0000",
           "title_i18n": {
             "en_US": "1.0000",
@@ -387,11 +387,11 @@
             "ta_IN": "1.0000"
           },
           "trigger": "td[name=\"product_uom_qty\"]",
-          "content": "set the quantity",
+          "content": "Set the quantity",
           "content_i18n": {
-            "en_US": "set the quantity",
-            "si_LK": "set the quantity",
-            "ta_IN": "set the quantity"
+            "en_US": "Set the quantity",
+            "si_LK": "Set the quantity",
+            "ta_IN": "Set the quantity"
           },
           "position": "bottom",
           "run": "click",
@@ -412,29 +412,29 @@
           }
         },
         {
-          "sequence": 86,
-          "title": "Confirm",
+          "sequence": 130,
+          "title": "Other Info",
           "title_i18n": {
-            "en_US": "Confirm",
-            "si_LK": "Confirm",
-            "ta_IN": "Confirm"
+            "en_US": "Other Info",
+            "si_LK": "Other Info",
+            "ta_IN": "Other Info"
           },
-          "trigger": "[data-hotkey=\"q\"]",
-          "content": "",
+          "trigger": "a[name=\"other_information\"]",
+          "content": "Click Other Inform",
           "content_i18n": {
-            "en_US": "",
-            "si_LK": "",
-            "ta_IN": ""
+            "en_US": "Click Other Inform",
+            "si_LK": "Click Other Inform",
+            "ta_IN": "Click Other Inform"
           },
           "position": "bottom",
           "run": "click",
           "is_check": false,
           "validation_type": "none",
-          "description": "click Confirm button",
+          "description": "",
           "description_i18n": {
-            "en_US": "click Confirm button",
-            "si_LK": "click Confirm button",
-            "ta_IN": "click Confirm button"
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
           },
           "validation_regex": "",
           "validation_message": "",
@@ -445,7 +445,469 @@
           }
         },
         {
-          "sequence": 87,
+          "sequence": 140,
+          "title": "90 Days",
+          "title_i18n": {
+            "en_US": "90 Days",
+            "si_LK": "90 Days",
+            "ta_IN": "90 Days"
+          },
+          "trigger": "#payment_term_id_0",
+          "content": "Click Payment Terms",
+          "content_i18n": {
+            "en_US": "Click Payment Terms",
+            "si_LK": "Click Payment Terms",
+            "ta_IN": "Click Payment Terms"
+          },
+          "position": "bottom",
+          "run": "click",
+          "is_check": false,
+          "validation_type": "none",
+          "description": "",
+          "description_i18n": {
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
+          },
+          "validation_regex": "",
+          "validation_message": "",
+          "validation_message_i18n": {
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
+          }
+        },
+        {
+          "sequence": 150,
+          "title": "Immediate Payment",
+          "title_i18n": {
+            "en_US": "Immediate Payment",
+            "si_LK": "Immediate Payment",
+            "ta_IN": "Immediate Payment"
+          },
+          "trigger": "#payment_term_id_0_0_0",
+          "content": "Click Immediate payment because cash order",
+          "content_i18n": {
+            "en_US": "Click Immediate payment because cash order",
+            "si_LK": "Click Immediate payment because cash order",
+            "ta_IN": "Click Immediate payment because cash order"
+          },
+          "position": "bottom",
+          "run": "click",
+          "is_check": false,
+          "validation_type": "none",
+          "description": "",
+          "description_i18n": {
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
+          },
+          "validation_regex": "",
+          "validation_message": "",
+          "validation_message_i18n": {
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
+          }
+        },
+        {
+          "sequence": 160,
+          "title": "Colombo Sales Centre",
+          "title_i18n": {
+            "en_US": "Colombo Sales Centre",
+            "si_LK": "Colombo Sales Centre",
+            "ta_IN": "Colombo Sales Centre"
+          },
+          "trigger": "#team_id_0",
+          "content": "Click the Sales Team",
+          "content_i18n": {
+            "en_US": "Click the Sales Team",
+            "si_LK": "Click the Sales Team",
+            "ta_IN": "Click the Sales Team"
+          },
+          "position": "bottom",
+          "run": "click",
+          "is_check": false,
+          "validation_type": "none",
+          "description": "",
+          "description_i18n": {
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
+          },
+          "validation_regex": "",
+          "validation_message": "",
+          "validation_message_i18n": {
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
+          }
+        },
+        {
+          "sequence": 170,
+          "title": "Search More...",
+          "title_i18n": {
+            "en_US": "Search More...",
+            "si_LK": "Search More...",
+            "ta_IN": "Search More..."
+          },
+          "trigger": "#team_id_0_0_8",
+          "content": "Click Search More",
+          "content_i18n": {
+            "en_US": "Click Search More",
+            "si_LK": "Click Search More",
+            "ta_IN": "Click Search More"
+          },
+          "position": "bottom",
+          "run": "click",
+          "is_check": false,
+          "validation_type": "none",
+          "description": "",
+          "description_i18n": {
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
+          },
+          "validation_regex": "",
+          "validation_message": "",
+          "validation_message_i18n": {
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
+          }
+        },
+        {
+          "sequence": 180,
+          "title": "Colombo Sales Centre",
+          "title_i18n": {
+            "en_US": "Colombo Sales Centre",
+            "si_LK": "Colombo Sales Centre",
+            "ta_IN": "Colombo Sales Centre"
+          },
+          "trigger": "tr.o_data_row.o_row_draggable:nth-of-type(7) > td.o_data_cell.cursor-pointer:nth-of-type(2)",
+          "content": "Click Colombo Sales Centre",
+          "content_i18n": {
+            "en_US": "Click Colombo Sales Centre",
+            "si_LK": "Click Colombo Sales Centre",
+            "ta_IN": "Click Colombo Sales Centre"
+          },
+          "position": "bottom",
+          "run": "click",
+          "is_check": false,
+          "validation_type": "none",
+          "description": "",
+          "description_i18n": {
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
+          },
+          "validation_regex": "",
+          "validation_message": "",
+          "validation_message_i18n": {
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
+          }
+        },
+        {
+          "sequence": 190,
+          "title": "JAM Warehouse Ekala- (JM-EK)",
+          "title_i18n": {
+            "en_US": "JAM Warehouse Ekala- (JM-EK)",
+            "si_LK": "JAM Warehouse Ekala- (JM-EK)",
+            "ta_IN": "JAM Warehouse Ekala- (JM-EK)"
+          },
+          "trigger": "#warehouse_id_1",
+          "content": "Click Warehouse",
+          "content_i18n": {
+            "en_US": "Click Warehouse",
+            "si_LK": "Click Warehouse",
+            "ta_IN": "Click Warehouse"
+          },
+          "position": "bottom",
+          "run": "click",
+          "is_check": false,
+          "validation_type": "none",
+          "description": "",
+          "description_i18n": {
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
+          },
+          "validation_regex": "",
+          "validation_message": "",
+          "validation_message_i18n": {
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
+          }
+        },
+        {
+          "sequence": 200,
+          "title": "Search More...",
+          "title_i18n": {
+            "en_US": "Search More...",
+            "si_LK": "Search More...",
+            "ta_IN": "Search More..."
+          },
+          "trigger": "#warehouse_id_1_0_8",
+          "content": "Click Search More",
+          "content_i18n": {
+            "en_US": "Click Search More",
+            "si_LK": "Click Search More",
+            "ta_IN": "Click Search More"
+          },
+          "position": "bottom",
+          "run": "click",
+          "is_check": false,
+          "validation_type": "none",
+          "description": "",
+          "description_i18n": {
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
+          },
+          "validation_regex": "",
+          "validation_message": "",
+          "validation_message_i18n": {
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
+          }
+        },
+        {
+          "sequence": 210,
+          "title": "JAM Warehouse Ekala- (JM-EK)",
+          "title_i18n": {
+            "en_US": "JAM Warehouse Ekala- (JM-EK)",
+            "si_LK": "JAM Warehouse Ekala- (JM-EK)",
+            "ta_IN": "JAM Warehouse Ekala- (JM-EK)"
+          },
+          "trigger": "tr.o_data_row.o_row_draggable:nth-of-type(4) > td.o_data_cell.cursor-pointer:nth-of-type(3)",
+          "content": "Click JAM Warehouse Ekala- (JM-EK)",
+          "content_i18n": {
+            "en_US": "Click JAM Warehouse Ekala- (JM-EK)",
+            "si_LK": "Click JAM Warehouse Ekala- (JM-EK)",
+            "ta_IN": "Click JAM Warehouse Ekala- (JM-EK)"
+          },
+          "position": "bottom",
+          "run": "click",
+          "is_check": false,
+          "validation_type": "none",
+          "description": "",
+          "description_i18n": {
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
+          },
+          "validation_regex": "",
+          "validation_message": "",
+          "validation_message_i18n": {
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
+          }
+        },
+        {
+          "sequence": 220,
+          "title": "",
+          "title_i18n": {
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
+          },
+          "trigger": "[data-hotkey=\"s\"]",
+          "content": "Save manually",
+          "content_i18n": {
+            "en_US": "Save manually",
+            "si_LK": "Save manually",
+            "ta_IN": "Save manually"
+          },
+          "position": "bottom",
+          "run": "click",
+          "is_check": false,
+          "validation_type": "none",
+          "description": "",
+          "description_i18n": {
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
+          },
+          "validation_regex": "",
+          "validation_message": "",
+          "validation_message_i18n": {
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
+          }
+        },
+        {
+          "sequence": 230,
+          "title": "Insufficient Margin Details",
+          "title_i18n": {
+            "en_US": "Insufficient Margin Details",
+            "si_LK": "Insufficient Margin Details",
+            "ta_IN": "Insufficient Margin Details"
+          },
+          "trigger": "button[name=\"1517\"]",
+          "content": "Click Margin Details",
+          "content_i18n": {
+            "en_US": "Click Margin Details",
+            "si_LK": "Click Margin Details",
+            "ta_IN": "Click Margin Details"
+          },
+          "position": "bottom",
+          "run": "click",
+          "is_check": false,
+          "validation_type": "none",
+          "description": "",
+          "description_i18n": {
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
+          },
+          "validation_regex": "",
+          "validation_message": "",
+          "validation_message_i18n": {
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
+          }
+        },
+        {
+          "sequence": 240,
+          "title": "Close",
+          "title_i18n": {
+            "en_US": "Close",
+            "si_LK": "Close",
+            "ta_IN": "Close"
+          },
+          "trigger": "footer.modal-footer.justify-content-around > button.btn.btn-primary",
+          "content": "Click Close",
+          "content_i18n": {
+            "en_US": "Click Close",
+            "si_LK": "Click Close",
+            "ta_IN": "Click Close"
+          },
+          "position": "bottom",
+          "run": "click",
+          "is_check": false,
+          "validation_type": "none",
+          "description": "",
+          "description_i18n": {
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
+          },
+          "validation_regex": "",
+          "validation_message": "",
+          "validation_message_i18n": {
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
+          }
+        },
+        {
+          "sequence": 250,
+          "title": "Request Insufficient Marginn Approval",
+          "title_i18n": {
+            "en_US": "Request Insufficient Marginn Approval",
+            "si_LK": "Request Insufficient Marginn Approval",
+            "ta_IN": "Request Insufficient Marginn Approval"
+          },
+          "trigger": "button[name=\"1513\"]",
+          "content": "Click Request Margin Approval",
+          "content_i18n": {
+            "en_US": "Click Request Margin Approval",
+            "si_LK": "Click Request Margin Approval",
+            "ta_IN": "Click Request Margin Approval"
+          },
+          "position": "bottom",
+          "run": "click",
+          "is_check": false,
+          "validation_type": "none",
+          "description": "",
+          "description_i18n": {
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
+          },
+          "validation_regex": "",
+          "validation_message": "",
+          "validation_message_i18n": {
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
+          }
+        },
+        {
+          "sequence": 260,
+          "title": "Approve Insufficient Margin",
+          "title_i18n": {
+            "en_US": "Approve Insufficient Margin",
+            "si_LK": "Approve Insufficient Margin",
+            "ta_IN": "Approve Insufficient Margin"
+          },
+          "trigger": "button[name=\"1515\"]",
+          "content": "Approve the margin",
+          "content_i18n": {
+            "en_US": "Approve the margin",
+            "si_LK": "Approve the margin",
+            "ta_IN": "Approve the margin"
+          },
+          "position": "bottom",
+          "run": "click",
+          "is_check": false,
+          "validation_type": "none",
+          "description": "",
+          "description_i18n": {
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
+          },
+          "validation_regex": "",
+          "validation_message": "",
+          "validation_message_i18n": {
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
+          }
+        },
+        {
+          "sequence": 270,
+          "title": "Confirm",
+          "title_i18n": {
+            "en_US": "Confirm",
+            "si_LK": "Confirm",
+            "ta_IN": "Confirm"
+          },
+          "trigger": "[data-hotkey=\"q\"]",
+          "content": "Click the confirm button",
+          "content_i18n": {
+            "en_US": "Click the confirm button",
+            "si_LK": "Click the confirm button",
+            "ta_IN": "Click the confirm button"
+          },
+          "position": "bottom",
+          "run": "click",
+          "is_check": false,
+          "validation_type": "none",
+          "description": "",
+          "description_i18n": {
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
+          },
+          "validation_regex": "",
+          "validation_message": "",
+          "validation_message_i18n": {
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
+          }
+        },
+        {
+          "sequence": 280,
           "title": "Delivery",
           "title_i18n": {
             "en_US": "Delivery",
@@ -478,7 +940,7 @@
           }
         },
         {
-          "sequence": 88,
+          "sequence": 290,
           "title": "Validate",
           "title_i18n": {
             "en_US": "Validate",
@@ -511,7 +973,7 @@
           }
         },
         {
-          "sequence": 89,
+          "sequence": 300,
           "title": "S01881",
           "title_i18n": {
             "en_US": "S01881",
@@ -544,7 +1006,7 @@
           }
         },
         {
-          "sequence": 90,
+          "sequence": 310,
           "title": "Create Invoice",
           "title_i18n": {
             "en_US": "Create Invoice",
@@ -577,106 +1039,7 @@
           }
         },
         {
-          "sequence": 91,
-          "title": "Confirm",
-          "title_i18n": {
-            "en_US": "Confirm",
-            "si_LK": "Confirm",
-            "ta_IN": "Confirm"
-          },
-          "trigger": "[data-hotkey=\"q\"]",
-          "content": "Click Confirm",
-          "content_i18n": {
-            "en_US": "Click Confirm",
-            "si_LK": "Click Confirm",
-            "ta_IN": "Click Confirm"
-          },
-          "position": "bottom",
-          "run": "click",
-          "is_check": false,
-          "validation_type": "none",
-          "description": "",
-          "description_i18n": {
-            "en_US": "",
-            "si_LK": "",
-            "ta_IN": ""
-          },
-          "validation_regex": "",
-          "validation_message": "",
-          "validation_message_i18n": {
-            "en_US": "",
-            "si_LK": "",
-            "ta_IN": ""
-          }
-        },
-        {
-          "sequence": 92,
-          "title": "Sale Orders",
-          "title_i18n": {
-            "en_US": "Sale Orders",
-            "si_LK": "Sale Orders",
-            "ta_IN": "Sale Orders"
-          },
-          "trigger": "button[name=\"action_view_source_sale_orders\"]",
-          "content": "Click Sales smart button ",
-          "content_i18n": {
-            "en_US": "Click Sales smart button ",
-            "si_LK": "Click Sales smart button ",
-            "ta_IN": "Click Sales smart button "
-          },
-          "position": "bottom",
-          "run": "click",
-          "is_check": false,
-          "validation_type": "none",
-          "description": "",
-          "description_i18n": {
-            "en_US": "",
-            "si_LK": "",
-            "ta_IN": ""
-          },
-          "validation_regex": "",
-          "validation_message": "",
-          "validation_message_i18n": {
-            "en_US": "",
-            "si_LK": "",
-            "ta_IN": ""
-          }
-        },
-        {
-          "sequence": 93,
-          "title": "Invoices",
-          "title_i18n": {
-            "en_US": "Invoices",
-            "si_LK": "Invoices",
-            "ta_IN": "Invoices"
-          },
-          "trigger": "button[name=\"action_view_invoice\"]",
-          "content": "Click invoice button",
-          "content_i18n": {
-            "en_US": "Click invoice button",
-            "si_LK": "Click invoice button",
-            "ta_IN": "Click invoice button"
-          },
-          "position": "bottom",
-          "run": "click",
-          "is_check": false,
-          "validation_type": "none",
-          "description": "",
-          "description_i18n": {
-            "en_US": "",
-            "si_LK": "",
-            "ta_IN": ""
-          },
-          "validation_regex": "",
-          "validation_message": "",
-          "validation_message_i18n": {
-            "en_US": "",
-            "si_LK": "",
-            "ta_IN": ""
-          }
-        },
-        {
-          "sequence": 94,
+          "sequence": 320,
           "title": "Register Payment",
           "title_i18n": {
             "en_US": "Register Payment",
@@ -709,7 +1072,7 @@
           }
         },
         {
-          "sequence": 95,
+          "sequence": 330,
           "title": "12345",
           "title_i18n": {
             "en_US": "12345",
@@ -742,50 +1105,17 @@
           }
         },
         {
-          "sequence": 96,
-          "title": "Search More...",
-          "title_i18n": {
-            "en_US": "Search More...",
-            "si_LK": "Search More...",
-            "ta_IN": "Search More..."
-          },
-          "trigger": "#journal_id_0_0_8",
-          "content": "Click Search More",
-          "content_i18n": {
-            "en_US": "Click Search More",
-            "si_LK": "Click Search More",
-            "ta_IN": "Click Search More"
-          },
-          "position": "bottom",
-          "run": "click",
-          "is_check": false,
-          "validation_type": "none",
-          "description": "Click Search More",
-          "description_i18n": {
-            "en_US": "Click Search More",
-            "si_LK": "Click Search More",
-            "ta_IN": "Click Search More"
-          },
-          "validation_regex": "",
-          "validation_message": "",
-          "validation_message_i18n": {
-            "en_US": "",
-            "si_LK": "",
-            "ta_IN": ""
-          }
-        },
-        {
-          "sequence": 97,
+          "sequence": 350,
           "title": "Customer Receipts - Cash",
           "title_i18n": {
             "en_US": "Customer Receipts - Cash",
             "si_LK": "Customer Receipts - Cash",
             "ta_IN": "Customer Receipts - Cash"
           },
-          "trigger": "tr.o_data_row.o_row_draggable:nth-of-type(4) > td.o_data_cell.cursor-pointer:nth-of-type(2)",
-          "content": "Customer Receipts - Cash",
+          "trigger": "#journal_id_0_0_5",
+          "content": " Cash",
           "content_i18n": {
-            "en_US": "Customer Receipts - Cash",
+            "en_US": " Cash",
             "si_LK": "Customer Receipts - Cash",
             "ta_IN": "Customer Receipts - Cash"
           },
@@ -793,11 +1123,11 @@
           "run": "click",
           "is_check": false,
           "validation_type": "none",
-          "description": "Select the cash customer",
+          "description": "",
           "description_i18n": {
-            "en_US": "Select the cash customer",
-            "si_LK": "Select the cash customer",
-            "ta_IN": "Select the cash customer"
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
           },
           "validation_regex": "",
           "validation_message": "",
@@ -808,7 +1138,7 @@
           }
         },
         {
-          "sequence": 98,
+          "sequence": 360,
           "title": "Create Payment",
           "title_i18n": {
             "en_US": "Create Payment",
@@ -841,7 +1171,7 @@
           }
         },
         {
-          "sequence": 99,
+          "sequence": 370,
           "title": "Sale Orders",
           "title_i18n": {
             "en_US": "Sale Orders",
@@ -874,7 +1204,7 @@
           }
         },
         {
-          "sequence": 100,
+          "sequence": 380,
           "title": "Invoices",
           "title_i18n": {
             "en_US": "Invoices",
@@ -892,11 +1222,11 @@
           "run": "click",
           "is_check": false,
           "validation_type": "none",
-          "description": "Click the invoice smart button",
+          "description": "",
           "description_i18n": {
-            "en_US": "Click the invoice smart button",
-            "si_LK": "Click the invoice smart button",
-            "ta_IN": "Click the invoice smart button"
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
           },
           "validation_regex": "",
           "validation_message": "",

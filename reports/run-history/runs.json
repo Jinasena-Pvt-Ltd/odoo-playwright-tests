@@ -15,32 +15,32 @@
     "durationMs": 18379,
     "error": ""
    },
-   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|4. delivery: validate → Done": {
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|3. delivery: validate → Done": {
     "status": "passed",
     "durationMs": 12200,
     "error": ""
    },
-   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|5. invoice: create, send the bank guarantee notification if asked, confirm → Posted": {
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|4. invoice: create, send the bank guarantee notification if asked, confirm → Posted": {
     "status": "passed",
     "durationMs": 8576,
     "error": ""
    },
-   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|6. payment: find the order in Sales Orders, open its invoice and register the full cash payment": {
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|5. payment: find the order in Sales Orders, open its invoice and register the full cash payment": {
     "status": "passed",
     "durationMs": 12889,
     "error": ""
    },
-   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|7. trace: payment → Sales Orders smart button leads back to 1 source order": {
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|6. trace: payment → Sales Orders smart button leads back to 1 source order": {
     "status": "passed",
     "durationMs": 7217,
     "error": ""
    },
-   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|8. over guarantee: Confirm is hidden and Request Bank Guarantee Approval is offered": {
+   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|7. over guarantee: Confirm is hidden and Request Bank Guarantee Approval is offered": {
     "status": "passed",
     "durationMs": 20080,
     "error": ""
    },
-   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|9. approval: Request Bank Guarantee Approval, Approve Bank Guarantee, then Confirm → Sales Order": {
+   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|8. approval: Request Bank Guarantee Approval, Approve Bank Guarantee, then Confirm → Sales Order": {
     "status": "passed",
     "durationMs": 17563,
     "error": ""
@@ -55,7 +55,7 @@
     "durationMs": 27169,
     "error": ""
    },
-   "admin|sales|business|Credit sales order, invoice and cash receipt|3. delivery: validate → Done": {
+   "admin|sales|business|Credit sales order, invoice and cash receipt|4. delivery: validate → Done": {
     "status": "passed",
     "durationMs": 11881,
     "error": ""
@@ -65,12 +65,12 @@
     "durationMs": 8643,
     "error": ""
    },
-   "admin|sales|business|Credit sales order, invoice and cash receipt|5. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
+   "admin|sales|business|Credit sales order, invoice and cash receipt|6. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
     "status": "passed",
     "durationMs": 14540,
     "error": ""
    },
-   "admin|sales|business|Credit sales order, invoice and cash receipt|6. trace: payment → Sales Orders smart button leads back to the order": {
+   "admin|sales|business|Credit sales order, invoice and cash receipt|7. trace: payment → Sales Orders smart button leads back to the order": {
     "status": "passed",
     "durationMs": 7677,
     "error": ""
@@ -155,7 +155,7 @@
     "durationMs": 0,
     "error": ""
    },
-   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|3. delivery: validate → Done": {
+   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|4. delivery: validate → Done": {
     "status": "skipped",
     "durationMs": 0,
     "error": ""
@@ -165,12 +165,12 @@
     "durationMs": 0,
     "error": ""
    },
-   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|5. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
+   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|6. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
     "status": "skipped",
     "durationMs": 0,
     "error": ""
    },
-   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|6. trace: payment → Sales Orders smart button leads back to the order": {
+   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|7. trace: payment → Sales Orders smart button leads back to the order": {
     "status": "skipped",
     "durationMs": 0,
     "error": ""
@@ -220,7 +220,7 @@
     "durationMs": 0,
     "error": ""
    },
-   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|3. delivery: validate → Done": {
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|4. delivery: validate → Done": {
     "status": "skipped",
     "durationMs": 0,
     "error": ""
@@ -230,12 +230,12 @@
     "durationMs": 0,
     "error": ""
    },
-   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|5. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|6. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
     "status": "skipped",
     "durationMs": 0,
     "error": ""
    },
-   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|6. trace: payment → Sales Orders smart button leads back to the order": {
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|7. trace: payment → Sales Orders smart button leads back to the order": {
     "status": "skipped",
     "durationMs": 0,
     "error": ""
@@ -255,7 +255,7 @@
     "durationMs": 0,
     "error": ""
    },
-   "admin|sales|business|Sales return of a cash order|3. delivery: validate → Done": {
+   "admin|sales|business|Sales return of a cash order|4. delivery: validate → Done": {
     "status": "skipped",
     "durationMs": 0,
     "error": ""
@@ -290,7 +290,7 @@
     "durationMs": 0,
     "error": ""
    },
-   "admin|sales|business|Sales return and re-invoice of a cash order|3. delivery: validate → Done": {
+   "admin|sales|business|Sales return and re-invoice of a cash order|4. delivery: validate → Done": {
     "status": "skipped",
     "durationMs": 0,
     "error": ""
@@ -374,21 +374,6 @@
     "status": "skipped",
     "durationMs": 0,
     "error": ""
-   },
-   "admin|sales|edge|Sales credit limit control|within the credit limit: Confirm is available, no approval needed": {
-    "status": "failed",
-    "durationMs": 0,
-    "error": "Error: worker process exited unexpectedly (code=3221225794, signal=null)"
-   },
-   "admin|sales|edge|Sales credit limit control|over the credit limit: Confirm is blocked, approval must be requested": {
-    "status": "skipped",
-    "durationMs": 0,
-    "error": ""
-   },
-   "admin|sales|edge|Sales credit limit control|customer with overdue invoices: Confirm is blocked, approval must be requested": {
-    "status": "skipped",
-    "durationMs": 0,
-    "error": ""
    }
   }
  },
@@ -408,32 +393,32 @@
     "durationMs": 24819,
     "error": ""
    },
-   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|4. delivery: validate → Done": {
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|3. delivery: validate → Done": {
     "status": "passed",
     "durationMs": 16254,
     "error": ""
    },
-   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|5. invoice: create, send the bank guarantee notification if asked, confirm → Posted": {
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|4. invoice: create, send the bank guarantee notification if asked, confirm → Posted": {
     "status": "passed",
     "durationMs": 12774,
     "error": ""
    },
-   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|6. payment: find the order in Sales Orders, open its invoice and register the full cash payment": {
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|5. payment: find the order in Sales Orders, open its invoice and register the full cash payment": {
     "status": "passed",
     "durationMs": 20068,
     "error": ""
    },
-   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|7. trace: payment → Sales Orders smart button leads back to 1 source order": {
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|6. trace: payment → Sales Orders smart button leads back to 1 source order": {
     "status": "passed",
     "durationMs": 11950,
     "error": ""
    },
-   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|8. over guarantee: Confirm is hidden and Request Bank Guarantee Approval is offered": {
+   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|7. over guarantee: Confirm is hidden and Request Bank Guarantee Approval is offered": {
     "status": "passed",
     "durationMs": 25618,
     "error": ""
    },
-   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|9. approval: Request Bank Guarantee Approval, Approve Bank Guarantee, then Confirm → Sales Order": {
+   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|8. approval: Request Bank Guarantee Approval, Approve Bank Guarantee, then Confirm → Sales Order": {
     "status": "passed",
     "durationMs": 23912,
     "error": ""
@@ -448,7 +433,7 @@
     "durationMs": 31435,
     "error": ""
    },
-   "admin|sales|business|Credit sales order, invoice and cash receipt|3. delivery: validate → Done": {
+   "admin|sales|business|Credit sales order, invoice and cash receipt|4. delivery: validate → Done": {
     "status": "passed",
     "durationMs": 15985,
     "error": ""
@@ -458,12 +443,12 @@
     "durationMs": 14170,
     "error": ""
    },
-   "admin|sales|business|Credit sales order, invoice and cash receipt|5. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
+   "admin|sales|business|Credit sales order, invoice and cash receipt|6. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
     "status": "passed",
     "durationMs": 19358,
     "error": ""
    },
-   "admin|sales|business|Credit sales order, invoice and cash receipt|6. trace: payment → Sales Orders smart button leads back to the order": {
+   "admin|sales|business|Credit sales order, invoice and cash receipt|7. trace: payment → Sales Orders smart button leads back to the order": {
     "status": "passed",
     "durationMs": 9908,
     "error": ""
@@ -548,7 +533,7 @@
     "durationMs": 26114,
     "error": ""
    },
-   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|3. delivery: validate → Done": {
+   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|4. delivery: validate → Done": {
     "status": "passed",
     "durationMs": 13750,
     "error": ""
@@ -558,12 +543,12 @@
     "durationMs": 10562,
     "error": ""
    },
-   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|5. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
+   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|6. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
     "status": "passed",
     "durationMs": 15787,
     "error": ""
    },
-   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|6. trace: payment → Sales Orders smart button leads back to the order": {
+   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|7. trace: payment → Sales Orders smart button leads back to the order": {
     "status": "passed",
     "durationMs": 8788,
     "error": ""
@@ -613,7 +598,7 @@
     "durationMs": 11006,
     "error": ""
    },
-   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|3. delivery: validate → Done": {
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|4. delivery: validate → Done": {
     "status": "passed",
     "durationMs": 17572,
     "error": ""
@@ -623,12 +608,12 @@
     "durationMs": 14746,
     "error": ""
    },
-   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|5. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|6. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
     "status": "passed",
     "durationMs": 21411,
     "error": ""
    },
-   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|6. trace: payment → Sales Orders smart button leads back to the order": {
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|7. trace: payment → Sales Orders smart button leads back to the order": {
     "status": "passed",
     "durationMs": 10871,
     "error": ""
@@ -648,7 +633,7 @@
     "durationMs": 10396,
     "error": ""
    },
-   "admin|sales|business|Sales return of a cash order|3. delivery: validate → Done": {
+   "admin|sales|business|Sales return of a cash order|4. delivery: validate → Done": {
     "status": "passed",
     "durationMs": 16545,
     "error": ""
@@ -683,7 +668,7 @@
     "durationMs": 8576,
     "error": ""
    },
-   "admin|sales|business|Sales return and re-invoice of a cash order|3. delivery: validate → Done": {
+   "admin|sales|business|Sales return and re-invoice of a cash order|4. delivery: validate → Done": {
     "status": "passed",
     "durationMs": 13139,
     "error": ""
@@ -767,21 +752,6 @@
     "status": "passed",
     "durationMs": 24297,
     "error": ""
-   },
-   "admin|sales|edge|Sales credit limit control|within the credit limit: Confirm is available, no approval needed": {
-    "status": "failed",
-    "durationMs": 38221,
-    "error": "Error: Quotation was not saved (title shows \"New\")."
-   },
-   "admin|sales|edge|Sales credit limit control|over the credit limit: Confirm is blocked, approval must be requested": {
-    "status": "failed",
-    "durationMs": 39940,
-    "error": "Error: Quotation was not saved (title shows \"New\")."
-   },
-   "admin|sales|edge|Sales credit limit control|customer with overdue invoices: Confirm is blocked, approval must be requested": {
-    "status": "passed",
-    "durationMs": 17623,
-    "error": ""
    }
   }
  },
@@ -801,32 +771,32 @@
     "durationMs": 21360,
     "error": ""
    },
-   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|4. delivery: validate → Done": {
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|3. delivery: validate → Done": {
     "status": "passed",
     "durationMs": 13565,
     "error": ""
    },
-   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|5. invoice: create, send the bank guarantee notification if asked, confirm → Posted": {
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|4. invoice: create, send the bank guarantee notification if asked, confirm → Posted": {
     "status": "passed",
     "durationMs": 11154,
     "error": ""
    },
-   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|6. payment: find the order in Sales Orders, open its invoice and register the full cash payment": {
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|5. payment: find the order in Sales Orders, open its invoice and register the full cash payment": {
     "status": "passed",
     "durationMs": 16174,
     "error": ""
    },
-   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|7. trace: payment → Sales Orders smart button leads back to 1 source order": {
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|6. trace: payment → Sales Orders smart button leads back to 1 source order": {
     "status": "passed",
     "durationMs": 8716,
     "error": ""
    },
-   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|8. over guarantee: Confirm is hidden and Request Bank Guarantee Approval is offered": {
+   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|7. over guarantee: Confirm is hidden and Request Bank Guarantee Approval is offered": {
     "status": "passed",
     "durationMs": 22707,
     "error": ""
    },
-   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|9. approval: Request Bank Guarantee Approval, Approve Bank Guarantee, then Confirm → Sales Order": {
+   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|8. approval: Request Bank Guarantee Approval, Approve Bank Guarantee, then Confirm → Sales Order": {
     "status": "passed",
     "durationMs": 22238,
     "error": ""
@@ -841,7 +811,7 @@
     "durationMs": 21787,
     "error": ""
    },
-   "admin|sales|business|Credit sales order, invoice and cash receipt|3. delivery: validate → Done": {
+   "admin|sales|business|Credit sales order, invoice and cash receipt|4. delivery: validate → Done": {
     "status": "passed",
     "durationMs": 14170,
     "error": ""
@@ -851,12 +821,12 @@
     "durationMs": 12539,
     "error": ""
    },
-   "admin|sales|business|Credit sales order, invoice and cash receipt|5. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
+   "admin|sales|business|Credit sales order, invoice and cash receipt|6. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
     "status": "passed",
     "durationMs": 17155,
     "error": ""
    },
-   "admin|sales|business|Credit sales order, invoice and cash receipt|6. trace: payment → Sales Orders smart button leads back to the order": {
+   "admin|sales|business|Credit sales order, invoice and cash receipt|7. trace: payment → Sales Orders smart button leads back to the order": {
     "status": "passed",
     "durationMs": 12574,
     "error": ""
@@ -941,7 +911,7 @@
     "durationMs": 0,
     "error": ""
    },
-   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|3. delivery: validate → Done": {
+   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|4. delivery: validate → Done": {
     "status": "skipped",
     "durationMs": 0,
     "error": ""
@@ -951,12 +921,12 @@
     "durationMs": 0,
     "error": ""
    },
-   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|5. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
+   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|6. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
     "status": "skipped",
     "durationMs": 0,
     "error": ""
    },
-   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|6. trace: payment → Sales Orders smart button leads back to the order": {
+   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|7. trace: payment → Sales Orders smart button leads back to the order": {
     "status": "skipped",
     "durationMs": 0,
     "error": ""
@@ -1006,7 +976,7 @@
     "durationMs": 15033,
     "error": ""
    },
-   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|3. delivery: validate → Done": {
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|4. delivery: validate → Done": {
     "status": "passed",
     "durationMs": 13052,
     "error": ""
@@ -1016,12 +986,12 @@
     "durationMs": 11467,
     "error": ""
    },
-   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|5. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|6. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
     "status": "passed",
     "durationMs": 19449,
     "error": ""
    },
-   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|6. trace: payment → Sales Orders smart button leads back to the order": {
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|7. trace: payment → Sales Orders smart button leads back to the order": {
     "status": "passed",
     "durationMs": 9796,
     "error": ""
@@ -1041,7 +1011,7 @@
     "durationMs": 9097,
     "error": ""
    },
-   "admin|sales|business|Sales return of a cash order|3. delivery: validate → Done": {
+   "admin|sales|business|Sales return of a cash order|4. delivery: validate → Done": {
     "status": "passed",
     "durationMs": 13805,
     "error": ""
@@ -1076,7 +1046,7 @@
     "durationMs": 8451,
     "error": ""
    },
-   "admin|sales|business|Sales return and re-invoice of a cash order|3. delivery: validate → Done": {
+   "admin|sales|business|Sales return and re-invoice of a cash order|4. delivery: validate → Done": {
     "status": "passed",
     "durationMs": 15096,
     "error": ""
@@ -1160,21 +1130,6 @@
     "status": "passed",
     "durationMs": 23904,
     "error": ""
-   },
-   "admin|sales|edge|Sales credit limit control|within the credit limit: Confirm is available, no approval needed": {
-    "status": "failed",
-    "durationMs": 41595,
-    "error": "Error: Quotation was not saved (title shows \"New\")."
-   },
-   "admin|sales|edge|Sales credit limit control|over the credit limit: Confirm is blocked, approval must be requested": {
-    "status": "failed",
-    "durationMs": 43916,
-    "error": "Error: Quotation was not saved (title shows \"New\")."
-   },
-   "admin|sales|edge|Sales credit limit control|customer with overdue invoices: Confirm is blocked, approval must be requested": {
-    "status": "failed",
-    "durationMs": 41398,
-    "error": "Error: Quotation was not saved (title shows \"New\")."
    }
   }
  },
@@ -1264,7 +1219,7 @@
     "durationMs": 22621,
     "error": ""
    },
-   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|3. delivery: validate → Done": {
+   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|4. delivery: validate → Done": {
     "status": "passed",
     "durationMs": 19555,
     "error": ""
@@ -1274,12 +1229,12 @@
     "durationMs": 13738,
     "error": ""
    },
-   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|5. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
+   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|6. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
     "status": "passed",
     "durationMs": 22317,
     "error": ""
    },
-   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|6. trace: payment → Sales Orders smart button leads back to the order": {
+   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|7. trace: payment → Sales Orders smart button leads back to the order": {
     "status": "passed",
     "durationMs": 12235,
     "error": ""
@@ -1329,7 +1284,7 @@
     "durationMs": 74791,
     "error": "Error: expect(locator).toContainText(expected) failed"
    },
-   "admin|sales|business|Sales return of a cash order|3. delivery: validate → Done": {
+   "admin|sales|business|Sales return of a cash order|4. delivery: validate → Done": {
     "status": "skipped",
     "durationMs": 0,
     "error": ""
@@ -1350,21 +1305,6 @@
     "error": ""
    },
    "admin|sales|business|Sales return of a cash order|7. advance payment on the sales order, then the Payments smart button": {
-    "status": "skipped",
-    "durationMs": 0,
-    "error": ""
-   },
-   "admin|sales|edge|Sales credit limit control|within the credit limit: Confirm is available, no approval needed": {
-    "status": "failed",
-    "durationMs": 0,
-    "error": "Error: worker process exited unexpectedly (code=3221225794, signal=null)"
-   },
-   "admin|sales|edge|Sales credit limit control|over the credit limit: Confirm is blocked, approval must be requested": {
-    "status": "skipped",
-    "durationMs": 0,
-    "error": ""
-   },
-   "admin|sales|edge|Sales credit limit control|customer with overdue invoices: Confirm is blocked, approval must be requested": {
     "status": "skipped",
     "durationMs": 0,
     "error": ""
@@ -1435,32 +1375,32 @@
     "durationMs": 19616,
     "error": ""
    },
-   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|4. delivery: validate → Done": {
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|3. delivery: validate → Done": {
     "status": "passed",
     "durationMs": 13869,
     "error": ""
    },
-   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|5. invoice: create, send the bank guarantee notification if asked, confirm → Posted": {
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|4. invoice: create, send the bank guarantee notification if asked, confirm → Posted": {
     "status": "passed",
     "durationMs": 14050,
     "error": ""
    },
-   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|6. payment: find the order in Sales Orders, open its invoice and register the full cash payment": {
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|5. payment: find the order in Sales Orders, open its invoice and register the full cash payment": {
     "status": "passed",
     "durationMs": 14650,
     "error": ""
    },
-   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|7. trace: payment → Sales Orders smart button leads back to 1 source order": {
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|6. trace: payment → Sales Orders smart button leads back to 1 source order": {
     "status": "passed",
     "durationMs": 8700,
     "error": ""
    },
-   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|8. over guarantee: Confirm is hidden and Request Bank Guarantee Approval is offered": {
+   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|7. over guarantee: Confirm is hidden and Request Bank Guarantee Approval is offered": {
     "status": "passed",
     "durationMs": 22990,
     "error": ""
    },
-   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|9. approval: Request Bank Guarantee Approval, Approve Bank Guarantee, then Confirm → Sales Order": {
+   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|8. approval: Request Bank Guarantee Approval, Approve Bank Guarantee, then Confirm → Sales Order": {
     "status": "passed",
     "durationMs": 21335,
     "error": ""
@@ -1475,7 +1415,7 @@
     "durationMs": 18305,
     "error": ""
    },
-   "admin|sales|business|Credit sales order, invoice and cash receipt|3. delivery: validate → Done": {
+   "admin|sales|business|Credit sales order, invoice and cash receipt|4. delivery: validate → Done": {
     "status": "passed",
     "durationMs": 14131,
     "error": ""
@@ -1485,12 +1425,12 @@
     "durationMs": 9757,
     "error": ""
    },
-   "admin|sales|business|Credit sales order, invoice and cash receipt|5. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
+   "admin|sales|business|Credit sales order, invoice and cash receipt|6. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
     "status": "passed",
     "durationMs": 16768,
     "error": ""
    },
-   "admin|sales|business|Credit sales order, invoice and cash receipt|6. trace: payment → Sales Orders smart button leads back to the order": {
+   "admin|sales|business|Credit sales order, invoice and cash receipt|7. trace: payment → Sales Orders smart button leads back to the order": {
     "status": "passed",
     "durationMs": 8776,
     "error": ""
@@ -1575,7 +1515,7 @@
     "durationMs": 19468,
     "error": ""
    },
-   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|3. delivery: validate → Done": {
+   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|4. delivery: validate → Done": {
     "status": "failed",
     "durationMs": 16066,
     "error": "Error: Could not create serial SNMW3CZ892 in the Create Move Line popup (Create option never accepted; dropdown showed: SNMW3BQGKS | SNMW3BUIU4 | SNMW3BYJDQ | SNMW3C2JP7 | SNMW3C7DDJ | SNMW3CBGNN | SNMW3CGAP3 | SNMW3CKJFQ | Search More... |"
@@ -1585,12 +1525,12 @@
     "durationMs": 0,
     "error": ""
    },
-   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|5. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
+   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|6. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
     "status": "skipped",
     "durationMs": 0,
     "error": ""
    },
-   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|6. trace: payment → Sales Orders smart button leads back to the order": {
+   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|7. trace: payment → Sales Orders smart button leads back to the order": {
     "status": "skipped",
     "durationMs": 0,
     "error": ""
@@ -1640,7 +1580,7 @@
     "durationMs": 10029,
     "error": ""
    },
-   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|3. delivery: validate → Done": {
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|4. delivery: validate → Done": {
     "status": "failed",
     "durationMs": 15586,
     "error": "Error: Could not create serial SNMW3D3HY8 in the Create Move Line popup (Create option never accepted; dropdown showed: SNMW3BQGKS | SNMW3BUIU4 | SNMW3BYJDQ | SNMW3C2JP7 | SNMW3C7DDJ | SNMW3CBGNN | SNMW3CGAP3 | SNMW3CKJFQ | Search More... |"
@@ -1650,12 +1590,12 @@
     "durationMs": 0,
     "error": ""
    },
-   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|5. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|6. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
     "status": "skipped",
     "durationMs": 0,
     "error": ""
    },
-   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|6. trace: payment → Sales Orders smart button leads back to the order": {
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|7. trace: payment → Sales Orders smart button leads back to the order": {
     "status": "skipped",
     "durationMs": 0,
     "error": ""
@@ -1675,7 +1615,7 @@
     "durationMs": 8609,
     "error": ""
    },
-   "admin|sales|business|Sales return of a cash order|3. delivery: validate → Done": {
+   "admin|sales|business|Sales return of a cash order|4. delivery: validate → Done": {
     "status": "failed",
     "durationMs": 15904,
     "error": "Error: Could not create serial SNMW3D5ZGC in the Create Move Line popup (Create option never accepted; dropdown showed: SNMW3BQGKS | SNMW3BUIU4 | SNMW3BYJDQ | SNMW3C2JP7 | SNMW3C7DDJ | SNMW3CBGNN | SNMW3CGAP3 | SNMW3CKJFQ | Search More... |"
@@ -1710,7 +1650,7 @@
     "durationMs": 9151,
     "error": ""
    },
-   "admin|sales|business|Sales return and re-invoice of a cash order|3. delivery: validate → Done": {
+   "admin|sales|business|Sales return and re-invoice of a cash order|4. delivery: validate → Done": {
     "status": "failed",
     "durationMs": 15278,
     "error": "Error: Could not create serial SNMW3D98DQ in the Create Move Line popup (Create option never accepted; dropdown showed: SNMW3BQGKS | SNMW3BUIU4 | SNMW3BYJDQ | SNMW3C2JP7 | SNMW3C7DDJ | SNMW3CBGNN | SNMW3CGAP3 | SNMW3CKJFQ | Search More... |"
@@ -1794,21 +1734,6 @@
     "status": "passed",
     "durationMs": 22941,
     "error": ""
-   },
-   "admin|sales|edge|Sales credit limit control|within the credit limit: Confirm is available, no approval needed": {
-    "status": "failed",
-    "durationMs": 38803,
-    "error": "Error: Quotation was not saved (title shows \"New\")."
-   },
-   "admin|sales|edge|Sales credit limit control|over the credit limit: Confirm is blocked, approval must be requested": {
-    "status": "failed",
-    "durationMs": 38952,
-    "error": "Error: Quotation was not saved (title shows \"New\")."
-   },
-   "admin|sales|edge|Sales credit limit control|customer with overdue invoices: Confirm is blocked, approval must be requested": {
-    "status": "failed",
-    "durationMs": 38296,
-    "error": "Error: Quotation was not saved (title shows \"New\")."
    }
   }
  },
@@ -1828,32 +1753,32 @@
     "durationMs": 17045,
     "error": ""
    },
-   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|4. delivery: validate → Done": {
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|3. delivery: validate → Done": {
     "status": "failed",
     "durationMs": 13207,
     "error": "Error: Could not create serial SNMW3DN47B in the Create Move Line popup (Create option never accepted; dropdown showed: SNMW3BQGKS | SNMW3BUIU4 | SNMW3BYJDQ | SNMW3C2JP7 | SNMW3C7DDJ | SNMW3CBGNN | SNMW3CGAP3 | SNMW3CKJFQ | Search More... |"
    },
-   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|5. invoice: create, send the bank guarantee notification if asked, confirm → Posted": {
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|4. invoice: create, send the bank guarantee notification if asked, confirm → Posted": {
     "status": "skipped",
     "durationMs": 0,
     "error": ""
    },
-   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|6. payment: find the order in Sales Orders, open its invoice and register the full cash payment": {
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|5. payment: find the order in Sales Orders, open its invoice and register the full cash payment": {
     "status": "skipped",
     "durationMs": 0,
     "error": ""
    },
-   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|7. trace: payment → Sales Orders smart button leads back to 1 source order": {
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|6. trace: payment → Sales Orders smart button leads back to 1 source order": {
     "status": "skipped",
     "durationMs": 0,
     "error": ""
    },
-   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|8. over guarantee: Confirm is hidden and Request Bank Guarantee Approval is offered": {
+   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|7. over guarantee: Confirm is hidden and Request Bank Guarantee Approval is offered": {
     "status": "passed",
     "durationMs": 19811,
     "error": ""
    },
-   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|9. approval: Request Bank Guarantee Approval, Approve Bank Guarantee, then Confirm → Sales Order": {
+   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|8. approval: Request Bank Guarantee Approval, Approve Bank Guarantee, then Confirm → Sales Order": {
     "status": "passed",
     "durationMs": 18662,
     "error": ""
@@ -1898,7 +1823,7 @@
     "durationMs": 19255,
     "error": ""
    },
-   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|3. delivery: validate → Done": {
+   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|4. delivery: validate → Done": {
     "status": "failed",
     "durationMs": 15355,
     "error": "Error: Could not create serial SNMW3DQJEI in the Create Move Line popup (Create option never accepted; dropdown showed: SNMW3BQGKS | SNMW3BUIU4 | SNMW3BYJDQ | SNMW3C2JP7 | SNMW3C7DDJ | SNMW3CBGNN | SNMW3CGAP3 | SNMW3CKJFQ | Search More... |"
@@ -1908,12 +1833,12 @@
     "durationMs": 0,
     "error": ""
    },
-   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|5. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
+   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|6. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
     "status": "skipped",
     "durationMs": 0,
     "error": ""
    },
-   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|6. trace: payment → Sales Orders smart button leads back to the order": {
+   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|7. trace: payment → Sales Orders smart button leads back to the order": {
     "status": "skipped",
     "durationMs": 0,
     "error": ""
@@ -1928,7 +1853,7 @@
     "durationMs": 8249,
     "error": ""
    },
-   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|3. delivery: validate → Done": {
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|4. delivery: validate → Done": {
     "status": "failed",
     "durationMs": 16229,
     "error": "Error: Could not create serial SNMW3DRID8 in the Create Move Line popup (Create option never accepted; dropdown showed: SNMW3BQGKS | SNMW3BUIU4 | SNMW3BYJDQ | SNMW3C2JP7 | SNMW3C7DDJ | SNMW3CBGNN | SNMW3CGAP3 | SNMW3CKJFQ | Search More... |"
@@ -1938,12 +1863,12 @@
     "durationMs": 0,
     "error": ""
    },
-   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|5. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|6. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
     "status": "skipped",
     "durationMs": 0,
     "error": ""
    },
-   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|6. trace: payment → Sales Orders smart button leads back to the order": {
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|7. trace: payment → Sales Orders smart button leads back to the order": {
     "status": "skipped",
     "durationMs": 0,
     "error": ""
@@ -1958,7 +1883,7 @@
     "durationMs": 9694,
     "error": ""
    },
-   "admin|sales|business|Sales return of a cash order|3. delivery: validate → Done": {
+   "admin|sales|business|Sales return of a cash order|4. delivery: validate → Done": {
     "status": "failed",
     "durationMs": 16807,
     "error": "Error: Could not create serial SNMW3DSJIR in the Create Move Line popup (Create option never accepted; dropdown showed: SNMW3BQGKS | SNMW3BUIU4 | SNMW3BYJDQ | SNMW3C2JP7 | SNMW3C7DDJ | SNMW3CBGNN | SNMW3CGAP3 | SNMW3CKJFQ | Search More... |"
@@ -1993,7 +1918,7 @@
     "durationMs": 8989,
     "error": ""
    },
-   "admin|sales|business|Sales return and re-invoice of a cash order|3. delivery: validate → Done": {
+   "admin|sales|business|Sales return and re-invoice of a cash order|4. delivery: validate → Done": {
     "status": "failed",
     "durationMs": 16381,
     "error": "Error: Could not create serial SNMW3DTK7A in the Create Move Line popup (Create option never accepted; dropdown showed: SNMW3BQGKS | SNMW3BUIU4 | SNMW3BYJDQ | SNMW3C2JP7 | SNMW3C7DDJ | SNMW3CBGNN | SNMW3CGAP3 | SNMW3CKJFQ | Search More... |"
@@ -2016,21 +1941,6 @@
    "admin|sales|business|Sales return and re-invoice of a cash order|7. credit note: open it from the order's Invoices list, request approval and approve": {
     "status": "skipped",
     "durationMs": 0,
-    "error": ""
-   },
-   "admin|sales|edge|Sales credit limit control|within the credit limit: Confirm is available, no approval needed": {
-    "status": "passed",
-    "durationMs": 21021,
-    "error": ""
-   },
-   "admin|sales|edge|Sales credit limit control|over the credit limit: Confirm is blocked, approval must be requested": {
-    "status": "passed",
-    "durationMs": 19318,
-    "error": ""
-   },
-   "admin|sales|edge|Sales credit limit control|customer with overdue invoices: Confirm is blocked, approval must be requested": {
-    "status": "passed",
-    "durationMs": 19459,
     "error": ""
    }
   }
@@ -2056,7 +1966,7 @@
     "durationMs": 7278,
     "error": ""
    },
-   "admin|sales|business|Sales return of a cash order|3. delivery: validate → Done": {
+   "admin|sales|business|Sales return of a cash order|4. delivery: validate → Done": {
     "status": "failed",
     "durationMs": 10823,
     "error": "Error: Could not create serial SNMW3DX8RQ in the Create Move Line popup (Create option never accepted; dropdown showed: nothing)"
@@ -2104,7 +2014,7 @@
     "durationMs": 7248,
     "error": ""
    },
-   "admin|sales|business|Sales return of a cash order|3. delivery: validate → Done": {
+   "admin|sales|business|Sales return of a cash order|4. delivery: validate → Done": {
     "status": "failed",
     "durationMs": 10587,
     "error": "Error: Could not create serial SNMW3DZ4ZZ in the Create Move Line popup (Create option never accepted; dropdown showed: nothing)"
@@ -2152,7 +2062,7 @@
     "durationMs": 7958,
     "error": ""
    },
-   "admin|sales|business|Sales return of a cash order|3. delivery: validate → Done": {
+   "admin|sales|business|Sales return of a cash order|4. delivery: validate → Done": {
     "status": "failed",
     "durationMs": 27014,
     "error": "Error: Invalid Operation: You cannot validate a transfer if no quantities are reserved, or if only non-reserved moves are picked.To force the transfer, encode quantities."
@@ -2200,7 +2110,7 @@
     "durationMs": 9356,
     "error": ""
    },
-   "admin|sales|business|Sales return of a cash order|3. delivery: validate → Done": {
+   "admin|sales|business|Sales return of a cash order|4. delivery: validate → Done": {
     "status": "failed",
     "durationMs": 14928,
     "error": "Error: expect(received).toBeTruthy()"
@@ -2248,7 +2158,7 @@
     "durationMs": 9564,
     "error": ""
    },
-   "admin|sales|business|Sales return of a cash order|3. delivery: validate → Done": {
+   "admin|sales|business|Sales return of a cash order|4. delivery: validate → Done": {
     "status": "failed",
     "durationMs": 24801,
     "error": "Error: Invalid Operation: You cannot validate a transfer if no quantities are reserved, or if only non-reserved moves are picked.To force the transfer, encode quantities."
@@ -2296,7 +2206,7 @@
     "durationMs": 7673,
     "error": ""
    },
-   "admin|sales|business|Sales return of a cash order|3. delivery: validate → Done": {
+   "admin|sales|business|Sales return of a cash order|4. delivery: validate → Done": {
     "status": "passed",
     "durationMs": 12971,
     "error": ""
@@ -2425,32 +2335,32 @@
     "durationMs": 17021,
     "error": ""
    },
-   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|4. delivery: validate → Done": {
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|3. delivery: validate → Done": {
     "status": "failed",
     "durationMs": 13522,
     "error": "Error: Validation Error: You cannot validate this stock operation because the stock level of the product '[02BB 023] BALL BEARING 6202-2RS' would become negative (-1.0) on the stock location 'JM-EK/Stock' and negative stock is not allowed f"
    },
-   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|5. invoice: create, send the bank guarantee notification if asked, confirm → Posted": {
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|4. invoice: create, send the bank guarantee notification if asked, confirm → Posted": {
     "status": "skipped",
     "durationMs": 0,
     "error": ""
    },
-   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|6. payment: find the order in Sales Orders, open its invoice and register the full cash payment": {
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|5. payment: find the order in Sales Orders, open its invoice and register the full cash payment": {
     "status": "skipped",
     "durationMs": 0,
     "error": ""
    },
-   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|7. trace: payment → Sales Orders smart button leads back to 1 source order": {
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|6. trace: payment → Sales Orders smart button leads back to 1 source order": {
     "status": "skipped",
     "durationMs": 0,
     "error": ""
    },
-   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|8. over guarantee: Confirm is hidden and Request Bank Guarantee Approval is offered": {
+   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|7. over guarantee: Confirm is hidden and Request Bank Guarantee Approval is offered": {
     "status": "passed",
     "durationMs": 18784,
     "error": ""
    },
-   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|9. approval: Request Bank Guarantee Approval, Approve Bank Guarantee, then Confirm → Sales Order": {
+   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|8. approval: Request Bank Guarantee Approval, Approve Bank Guarantee, then Confirm → Sales Order": {
     "status": "passed",
     "durationMs": 15686,
     "error": ""
@@ -2495,7 +2405,7 @@
     "durationMs": 17090,
     "error": ""
    },
-   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|3. delivery: validate → Done": {
+   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|4. delivery: validate → Done": {
     "status": "failed",
     "durationMs": 12521,
     "error": "Error: Validation Error: You cannot validate this stock operation because the stock level of the product '[02BB 023] BALL BEARING 6202-2RS' would become negative (-1.0) on the stock location 'JM-EK/Stock' and negative stock is not allowed f"
@@ -2505,12 +2415,12 @@
     "durationMs": 0,
     "error": ""
    },
-   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|5. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
+   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|6. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
     "status": "skipped",
     "durationMs": 0,
     "error": ""
    },
-   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|6. trace: payment → Sales Orders smart button leads back to the order": {
+   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|7. trace: payment → Sales Orders smart button leads back to the order": {
     "status": "skipped",
     "durationMs": 0,
     "error": ""
@@ -2525,7 +2435,7 @@
     "durationMs": 10968,
     "error": ""
    },
-   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|3. delivery: validate → Done": {
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|4. delivery: validate → Done": {
     "status": "failed",
     "durationMs": 13234,
     "error": "Error: Validation Error: You cannot validate this stock operation because the stock level of the product '[02BB 023] BALL BEARING 6202-2RS' would become negative (-1.0) on the stock location 'JM-EK/Stock' and negative stock is not allowed f"
@@ -2535,12 +2445,12 @@
     "durationMs": 0,
     "error": ""
    },
-   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|5. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|6. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
     "status": "skipped",
     "durationMs": 0,
     "error": ""
    },
-   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|6. trace: payment → Sales Orders smart button leads back to the order": {
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|7. trace: payment → Sales Orders smart button leads back to the order": {
     "status": "skipped",
     "durationMs": 0,
     "error": ""
@@ -2555,7 +2465,7 @@
     "durationMs": 9411,
     "error": ""
    },
-   "admin|sales|business|Sales return of a cash order|3. delivery: validate → Done": {
+   "admin|sales|business|Sales return of a cash order|4. delivery: validate → Done": {
     "status": "failed",
     "durationMs": 12402,
     "error": "Error: Validation Error: You cannot validate this stock operation because the stock level of the product '[02BB 023] BALL BEARING 6202-2RS' would become negative (-1.0) on the stock location 'JM-EK/Stock' and negative stock is not allowed f"
@@ -2590,7 +2500,7 @@
     "durationMs": 7692,
     "error": ""
    },
-   "admin|sales|business|Sales return and re-invoice of a cash order|3. delivery: validate → Done": {
+   "admin|sales|business|Sales return and re-invoice of a cash order|4. delivery: validate → Done": {
     "status": "failed",
     "durationMs": 12276,
     "error": "Error: Validation Error: You cannot validate this stock operation because the stock level of the product '[02BB 023] BALL BEARING 6202-2RS' would become negative (-1.0) on the stock location 'JM-EK/Stock' and negative stock is not allowed f"
@@ -2633,32 +2543,32 @@
     "durationMs": 16615,
     "error": ""
    },
-   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|4. delivery: validate → Done": {
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|3. delivery: validate → Done": {
     "status": "passed",
     "durationMs": 10078,
     "error": ""
    },
-   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|5. invoice: create, send the bank guarantee notification if asked, confirm → Posted": {
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|4. invoice: create, send the bank guarantee notification if asked, confirm → Posted": {
     "status": "passed",
     "durationMs": 7332,
     "error": ""
    },
-   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|6. payment: find the order in Sales Orders, open its invoice and register the full cash payment": {
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|5. payment: find the order in Sales Orders, open its invoice and register the full cash payment": {
     "status": "passed",
     "durationMs": 13399,
     "error": ""
    },
-   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|7. trace: payment → Sales Orders smart button leads back to 1 source order": {
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|6. trace: payment → Sales Orders smart button leads back to 1 source order": {
     "status": "passed",
     "durationMs": 5843,
     "error": ""
    },
-   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|8. over guarantee: Confirm is hidden and Request Bank Guarantee Approval is offered": {
+   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|7. over guarantee: Confirm is hidden and Request Bank Guarantee Approval is offered": {
     "status": "passed",
     "durationMs": 18389,
     "error": ""
    },
-   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|9. approval: Request Bank Guarantee Approval, Approve Bank Guarantee, then Confirm → Sales Order": {
+   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|8. approval: Request Bank Guarantee Approval, Approve Bank Guarantee, then Confirm → Sales Order": {
     "status": "passed",
     "durationMs": 16263,
     "error": ""
@@ -2703,7 +2613,7 @@
     "durationMs": 21255,
     "error": ""
    },
-   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|3. delivery: validate → Done": {
+   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|4. delivery: validate → Done": {
     "status": "passed",
     "durationMs": 13408,
     "error": ""
@@ -2713,12 +2623,12 @@
     "durationMs": 11995,
     "error": ""
    },
-   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|5. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
+   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|6. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
     "status": "passed",
     "durationMs": 16347,
     "error": ""
    },
-   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|6. trace: payment → Sales Orders smart button leads back to the order": {
+   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|7. trace: payment → Sales Orders smart button leads back to the order": {
     "status": "passed",
     "durationMs": 8547,
     "error": ""
@@ -2733,7 +2643,7 @@
     "durationMs": 8961,
     "error": ""
    },
-   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|3. delivery: validate → Done": {
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|4. delivery: validate → Done": {
     "status": "passed",
     "durationMs": 12821,
     "error": ""
@@ -2743,12 +2653,12 @@
     "durationMs": 10649,
     "error": ""
    },
-   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|5. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|6. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
     "status": "passed",
     "durationMs": 16373,
     "error": ""
    },
-   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|6. trace: payment → Sales Orders smart button leads back to the order": {
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|7. trace: payment → Sales Orders smart button leads back to the order": {
     "status": "passed",
     "durationMs": 8666,
     "error": ""
@@ -2763,7 +2673,7 @@
     "durationMs": 8983,
     "error": ""
    },
-   "admin|sales|business|Sales return of a cash order|3. delivery: validate → Done": {
+   "admin|sales|business|Sales return of a cash order|4. delivery: validate → Done": {
     "status": "passed",
     "durationMs": 14542,
     "error": ""
@@ -2798,7 +2708,7 @@
     "durationMs": 9811,
     "error": ""
    },
-   "admin|sales|business|Sales return and re-invoice of a cash order|3. delivery: validate → Done": {
+   "admin|sales|business|Sales return and re-invoice of a cash order|4. delivery: validate → Done": {
     "status": "passed",
     "durationMs": 12788,
     "error": ""
@@ -2846,7 +2756,7 @@
     "durationMs": 5859,
     "error": ""
    },
-   "admin|sales|business|Sales return of a cash order|3. delivery: validate → Done": {
+   "admin|sales|business|Sales return of a cash order|4. delivery: validate → Done": {
     "status": "passed",
     "durationMs": 9804,
     "error": ""
@@ -2894,7 +2804,7 @@
     "durationMs": 6432,
     "error": ""
    },
-   "admin|sales|business|Sales return of a cash order|3. delivery: validate → Done": {
+   "admin|sales|business|Sales return of a cash order|4. delivery: validate → Done": {
     "status": "passed",
     "durationMs": 10534,
     "error": ""
@@ -2942,7 +2852,7 @@
     "durationMs": 6514,
     "error": ""
    },
-   "admin|sales|business|Sales return of a cash order|3. delivery: validate → Done": {
+   "admin|sales|business|Sales return of a cash order|4. delivery: validate → Done": {
     "status": "passed",
     "durationMs": 11014,
     "error": ""
@@ -2979,16 +2889,6 @@
     "status": "passed",
     "durationMs": 19421,
     "error": ""
-   },
-   "admin|sales|business|Order above a 5,000,000 bank guarantee: Request / Approve Bank Guarantee|10. order above the 5,000,000 guarantee: Confirm is hidden and Request Bank Guarantee Approval is offered": {
-    "status": "passed",
-    "durationMs": 21502,
-    "error": ""
-   },
-   "admin|sales|business|Order above a 5,000,000 bank guarantee: Request / Approve Bank Guarantee|11. approval: Request Bank Guarantee Approval, Approve Bank Guarantee, then Confirm → Sales Order": {
-    "status": "passed",
-    "durationMs": 17950,
-    "error": ""
    }
   }
  },
@@ -3003,12 +2903,12 @@
     "durationMs": 15095,
     "error": ""
    },
-   "admin|sales|business|Low-profit product on a bank guarantee customer: Request / Approve Margin|12. low-profit product: Confirm is hidden and the margin approval button is offered": {
+   "admin|sales|business|Low-profit product on a bank guarantee customer: Request / Approve Margin|9. low-profit product: Confirm is hidden and the margin approval button is offered": {
     "status": "passed",
     "durationMs": 21175,
     "error": ""
    },
-   "admin|sales|business|Low-profit product on a bank guarantee customer: Request / Approve Margin|13. approval: Request Margin Approval, Approve Margin, then Confirm → Sales Order": {
+   "admin|sales|business|Low-profit product on a bank guarantee customer: Request / Approve Margin|10. approval: Request Margin Approval, Approve Margin, then Confirm → Sales Order": {
     "status": "passed",
     "durationMs": 17149,
     "error": ""
@@ -3031,57 +2931,47 @@
     "durationMs": 17135,
     "error": ""
    },
-   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|3. approvals and confirm: any approval the order needs, then Confirm → Sales Order": {
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|2. approvals and confirm: any approval the order needs, then Confirm → Sales Order": {
     "status": "passed",
     "durationMs": 8138,
     "error": ""
    },
-   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|4. delivery: validate → Done": {
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|3. delivery: validate → Done": {
     "status": "passed",
     "durationMs": 11045,
     "error": ""
    },
-   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|5. invoice: create, send the bank guarantee notification if asked, confirm → Posted": {
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|4. invoice: create, send the bank guarantee notification if asked, confirm → Posted": {
     "status": "passed",
     "durationMs": 8591,
     "error": ""
    },
-   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|6. payment: find the order in Sales Orders, open its invoice and register the full cash payment": {
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|5. payment: find the order in Sales Orders, open its invoice and register the full cash payment": {
     "status": "passed",
     "durationMs": 13257,
     "error": ""
    },
-   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|7. trace: payment → Sales Orders smart button leads back to 1 source order": {
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|6. trace: payment → Sales Orders smart button leads back to 1 source order": {
     "status": "passed",
     "durationMs": 6551,
     "error": ""
    },
-   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|8. over guarantee: Confirm is hidden and Request Bank Guarantee Approval is offered": {
+   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|7. over guarantee: Confirm is hidden and Request Bank Guarantee Approval is offered": {
     "status": "passed",
     "durationMs": 18000,
     "error": ""
    },
-   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|9. approval: Request Bank Guarantee Approval, Approve Bank Guarantee, then Confirm → Sales Order": {
+   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|8. approval: Request Bank Guarantee Approval, Approve Bank Guarantee, then Confirm → Sales Order": {
     "status": "passed",
     "durationMs": 16047,
     "error": ""
    },
-   "admin|sales|business|Order above a 5,000,000 bank guarantee: Request / Approve Bank Guarantee|10. order above the 5,000,000 guarantee: Confirm is hidden and Request Bank Guarantee Approval is offered": {
-    "status": "passed",
-    "durationMs": 20206,
-    "error": ""
-   },
-   "admin|sales|business|Order above a 5,000,000 bank guarantee: Request / Approve Bank Guarantee|11. approval: Request Bank Guarantee Approval, Approve Bank Guarantee, then Confirm → Sales Order": {
-    "status": "passed",
-    "durationMs": 16707,
-    "error": ""
-   },
-   "admin|sales|business|Low-profit product on a bank guarantee customer: Request / Approve Margin|12. low-profit product: Confirm is hidden and the margin approval button is offered": {
+   "admin|sales|business|Low-profit product on a bank guarantee customer: Request / Approve Margin|9. low-profit product: Confirm is hidden and the margin approval button is offered": {
     "status": "passed",
     "durationMs": 19522,
     "error": ""
    },
-   "admin|sales|business|Low-profit product on a bank guarantee customer: Request / Approve Margin|13. approval: Request Margin Approval, Approve Margin, then Confirm → Sales Order": {
+   "admin|sales|business|Low-profit product on a bank guarantee customer: Request / Approve Margin|10. approval: Request Margin Approval, Approve Margin, then Confirm → Sales Order": {
     "status": "passed",
     "durationMs": 16185,
     "error": ""
@@ -3104,57 +2994,47 @@
     "durationMs": 17903,
     "error": ""
    },
-   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|3. approvals and confirm: any approval the order needs, then Confirm → Sales Order": {
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|2. approvals and confirm: any approval the order needs, then Confirm → Sales Order": {
     "status": "passed",
     "durationMs": 8935,
     "error": ""
    },
-   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|4. delivery: validate → Done": {
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|3. delivery: validate → Done": {
     "status": "passed",
     "durationMs": 13240,
     "error": ""
    },
-   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|5. invoice: create, send the bank guarantee notification if asked, confirm → Posted": {
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|4. invoice: create, send the bank guarantee notification if asked, confirm → Posted": {
     "status": "passed",
     "durationMs": 9829,
     "error": ""
    },
-   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|6. payment: find the order in Sales Orders, open its invoice and register the full cash payment": {
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|5. payment: find the order in Sales Orders, open its invoice and register the full cash payment": {
     "status": "passed",
     "durationMs": 13805,
     "error": ""
    },
-   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|7. trace: payment → Sales Orders smart button leads back to 1 source order": {
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|6. trace: payment → Sales Orders smart button leads back to 1 source order": {
     "status": "passed",
     "durationMs": 8327,
     "error": ""
    },
-   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|8. over guarantee: Confirm is hidden and Request Bank Guarantee Approval is offered": {
+   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|7. over guarantee: Confirm is hidden and Request Bank Guarantee Approval is offered": {
     "status": "passed",
     "durationMs": 20323,
     "error": ""
    },
-   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|9. approval: Request Bank Guarantee Approval, Approve Bank Guarantee, then Confirm → Sales Order": {
+   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|8. approval: Request Bank Guarantee Approval, Approve Bank Guarantee, then Confirm → Sales Order": {
     "status": "passed",
     "durationMs": 17924,
     "error": ""
    },
-   "admin|sales|business|Order above a 5,000,000 bank guarantee: Request / Approve Bank Guarantee|10. order above the 5,000,000 guarantee: Confirm is hidden and Request Bank Guarantee Approval is offered": {
-    "status": "passed",
-    "durationMs": 21132,
-    "error": ""
-   },
-   "admin|sales|business|Order above a 5,000,000 bank guarantee: Request / Approve Bank Guarantee|11. approval: Request Bank Guarantee Approval, Approve Bank Guarantee, then Confirm → Sales Order": {
-    "status": "passed",
-    "durationMs": 17652,
-    "error": ""
-   },
-   "admin|sales|business|Low-profit product on a bank guarantee customer: Request / Approve Margin|12. low-profit product: Confirm is hidden and the margin approval button is offered": {
+   "admin|sales|business|Low-profit product on a bank guarantee customer: Request / Approve Margin|9. low-profit product: Confirm is hidden and the margin approval button is offered": {
     "status": "passed",
     "durationMs": 21477,
     "error": ""
    },
-   "admin|sales|business|Low-profit product on a bank guarantee customer: Request / Approve Margin|13. approval: Request Margin Approval, Approve Margin, then Confirm → Sales Order": {
+   "admin|sales|business|Low-profit product on a bank guarantee customer: Request / Approve Margin|10. approval: Request Margin Approval, Approve Margin, then Confirm → Sales Order": {
     "status": "passed",
     "durationMs": 18278,
     "error": ""
@@ -3169,7 +3049,7 @@
     "durationMs": 20413,
     "error": ""
    },
-   "admin|sales|business|Credit sales order, invoice and cash receipt|3. delivery: validate → Done": {
+   "admin|sales|business|Credit sales order, invoice and cash receipt|4. delivery: validate → Done": {
     "status": "passed",
     "durationMs": 13351,
     "error": ""
@@ -3179,12 +3059,12 @@
     "durationMs": 9873,
     "error": ""
    },
-   "admin|sales|business|Credit sales order, invoice and cash receipt|5. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
+   "admin|sales|business|Credit sales order, invoice and cash receipt|6. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
     "status": "passed",
     "durationMs": 15146,
     "error": ""
    },
-   "admin|sales|business|Credit sales order, invoice and cash receipt|6. trace: payment → Sales Orders smart button leads back to the order": {
+   "admin|sales|business|Credit sales order, invoice and cash receipt|7. trace: payment → Sales Orders smart button leads back to the order": {
     "status": "passed",
     "durationMs": 8634,
     "error": ""
@@ -3269,7 +3149,7 @@
     "durationMs": 17215,
     "error": ""
    },
-   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|3. delivery: validate → Done": {
+   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|4. delivery: validate → Done": {
     "status": "passed",
     "durationMs": 13631,
     "error": ""
@@ -3279,12 +3159,12 @@
     "durationMs": 10217,
     "error": ""
    },
-   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|5. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
+   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|6. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
     "status": "passed",
     "durationMs": 14647,
     "error": ""
    },
-   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|6. trace: payment → Sales Orders smart button leads back to the order": {
+   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|7. trace: payment → Sales Orders smart button leads back to the order": {
     "status": "passed",
     "durationMs": 11295,
     "error": ""
@@ -3334,7 +3214,7 @@
     "durationMs": 9041,
     "error": ""
    },
-   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|3. delivery: validate → Done": {
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|4. delivery: validate → Done": {
     "status": "passed",
     "durationMs": 13067,
     "error": ""
@@ -3344,12 +3224,12 @@
     "durationMs": 10388,
     "error": ""
    },
-   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|5. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|6. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
     "status": "passed",
     "durationMs": 15182,
     "error": ""
    },
-   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|6. trace: payment → Sales Orders smart button leads back to the order": {
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|7. trace: payment → Sales Orders smart button leads back to the order": {
     "status": "passed",
     "durationMs": 14671,
     "error": ""
@@ -3369,7 +3249,7 @@
     "durationMs": 8720,
     "error": ""
    },
-   "admin|sales|business|Sales return of a cash order|3. delivery: validate → Done": {
+   "admin|sales|business|Sales return of a cash order|4. delivery: validate → Done": {
     "status": "passed",
     "durationMs": 13009,
     "error": ""
@@ -3404,7 +3284,7 @@
     "durationMs": 8279,
     "error": ""
    },
-   "admin|sales|business|Sales return and re-invoice of a cash order|3. delivery: validate → Done": {
+   "admin|sales|business|Sales return and re-invoice of a cash order|4. delivery: validate → Done": {
     "status": "passed",
     "durationMs": 12555,
     "error": ""
@@ -3488,21 +3368,6 @@
     "status": "passed",
     "durationMs": 21863,
     "error": ""
-   },
-   "admin|sales|edge|Sales credit limit control|within the credit limit: Confirm is available, no approval needed": {
-    "status": "passed",
-    "durationMs": 19286,
-    "error": ""
-   },
-   "admin|sales|edge|Sales credit limit control|over the credit limit: Confirm is blocked, approval must be requested": {
-    "status": "passed",
-    "durationMs": 17270,
-    "error": ""
-   },
-   "admin|sales|edge|Sales credit limit control|customer with overdue invoices: Confirm is blocked, approval must be requested": {
-    "status": "passed",
-    "durationMs": 18086,
-    "error": ""
    }
   }
  },
@@ -3562,7 +3427,7 @@
     "durationMs": 6716,
     "error": ""
    },
-   "admin|sales|business|Sales return of a cash order|3. delivery: validate → Done": {
+   "admin|sales|business|Sales return of a cash order|4. delivery: validate → Done": {
     "status": "passed",
     "durationMs": 11180,
     "error": ""
@@ -3597,7 +3462,7 @@
     "durationMs": 7578,
     "error": ""
    },
-   "admin|sales|business|Sales return and re-invoice of a cash order|3. delivery: validate → Done": {
+   "admin|sales|business|Sales return and re-invoice of a cash order|4. delivery: validate → Done": {
     "status": "passed",
     "durationMs": 11909,
     "error": ""
@@ -3640,57 +3505,47 @@
     "durationMs": 19771,
     "error": ""
    },
-   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|3. approvals and confirm: any approval the order needs, then Confirm → Sales Order": {
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|2. approvals and confirm: any approval the order needs, then Confirm → Sales Order": {
     "status": "passed",
     "durationMs": 15359,
     "error": ""
    },
-   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|4. delivery: validate → Done": {
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|3. delivery: validate → Done": {
     "status": "passed",
     "durationMs": 13049,
     "error": ""
    },
-   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|5. invoice: create, send the bank guarantee notification if asked, confirm → Posted": {
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|4. invoice: create, send the bank guarantee notification if asked, confirm → Posted": {
     "status": "passed",
     "durationMs": 9773,
     "error": ""
    },
-   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|6. payment: find the order in Sales Orders, open its invoice and register the full cash payment": {
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|5. payment: find the order in Sales Orders, open its invoice and register the full cash payment": {
     "status": "passed",
     "durationMs": 17239,
     "error": ""
    },
-   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|7. trace: payment → Sales Orders smart button leads back to 1 source order": {
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|6. trace: payment → Sales Orders smart button leads back to 1 source order": {
     "status": "passed",
     "durationMs": 10547,
     "error": ""
    },
-   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|8. over guarantee: Confirm is hidden and Request Bank Guarantee Approval is offered": {
+   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|7. over guarantee: Confirm is hidden and Request Bank Guarantee Approval is offered": {
     "status": "passed",
     "durationMs": 21923,
     "error": ""
    },
-   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|9. approval: Request Bank Guarantee Approval, Approve Bank Guarantee, then Confirm → Sales Order": {
+   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|8. approval: Request Bank Guarantee Approval, Approve Bank Guarantee, then Confirm → Sales Order": {
     "status": "passed",
     "durationMs": 17643,
     "error": ""
    },
-   "admin|sales|business|Order above a 5,000,000 bank guarantee: Request / Approve Bank Guarantee|10. order above the 5,000,000 guarantee: Confirm is hidden and Request Bank Guarantee Approval is offered": {
-    "status": "passed",
-    "durationMs": 22071,
-    "error": ""
-   },
-   "admin|sales|business|Order above a 5,000,000 bank guarantee: Request / Approve Bank Guarantee|11. approval: Request Bank Guarantee Approval, Approve Bank Guarantee, then Confirm → Sales Order": {
-    "status": "passed",
-    "durationMs": 18302,
-    "error": ""
-   },
-   "admin|sales|business|Low-profit product on a bank guarantee customer: Request / Approve Margin|12. low-profit product: Confirm is hidden and the margin approval button is offered": {
+   "admin|sales|business|Low-profit product on a bank guarantee customer: Request / Approve Margin|9. low-profit product: Confirm is hidden and the margin approval button is offered": {
     "status": "passed",
     "durationMs": 22207,
     "error": ""
    },
-   "admin|sales|business|Low-profit product on a bank guarantee customer: Request / Approve Margin|13. approval: Request Margin Approval, Approve Margin, then Confirm → Sales Order": {
+   "admin|sales|business|Low-profit product on a bank guarantee customer: Request / Approve Margin|10. approval: Request Margin Approval, Approve Margin, then Confirm → Sales Order": {
     "status": "passed",
     "durationMs": 17650,
     "error": ""
@@ -3705,7 +3560,7 @@
     "durationMs": 18233,
     "error": ""
    },
-   "admin|sales|business|Credit sales order, invoice and cash receipt|3. delivery: validate → Done": {
+   "admin|sales|business|Credit sales order, invoice and cash receipt|4. delivery: validate → Done": {
     "status": "passed",
     "durationMs": 12633,
     "error": ""
@@ -3715,12 +3570,12 @@
     "durationMs": 9710,
     "error": ""
    },
-   "admin|sales|business|Credit sales order, invoice and cash receipt|5. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
+   "admin|sales|business|Credit sales order, invoice and cash receipt|6. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
     "status": "passed",
     "durationMs": 16937,
     "error": ""
    },
-   "admin|sales|business|Credit sales order, invoice and cash receipt|6. trace: payment → Sales Orders smart button leads back to the order": {
+   "admin|sales|business|Credit sales order, invoice and cash receipt|7. trace: payment → Sales Orders smart button leads back to the order": {
     "status": "passed",
     "durationMs": 8162,
     "error": ""
@@ -3805,7 +3660,7 @@
     "durationMs": 16853,
     "error": ""
    },
-   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|3. delivery: validate → Done": {
+   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|4. delivery: validate → Done": {
     "status": "passed",
     "durationMs": 13627,
     "error": ""
@@ -3815,12 +3670,12 @@
     "durationMs": 10897,
     "error": ""
    },
-   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|5. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
+   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|6. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
     "status": "passed",
     "durationMs": 15664,
     "error": ""
    },
-   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|6. trace: payment → Sales Orders smart button leads back to the order": {
+   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|7. trace: payment → Sales Orders smart button leads back to the order": {
     "status": "passed",
     "durationMs": 8186,
     "error": ""
@@ -3870,7 +3725,7 @@
     "durationMs": 7915,
     "error": ""
    },
-   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|3. delivery: validate → Done": {
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|4. delivery: validate → Done": {
     "status": "passed",
     "durationMs": 12886,
     "error": ""
@@ -3880,12 +3735,12 @@
     "durationMs": 9633,
     "error": ""
    },
-   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|5. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|6. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
     "status": "passed",
     "durationMs": 14077,
     "error": ""
    },
-   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|6. trace: payment → Sales Orders smart button leads back to the order": {
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|7. trace: payment → Sales Orders smart button leads back to the order": {
     "status": "passed",
     "durationMs": 8405,
     "error": ""
@@ -3905,7 +3760,7 @@
     "durationMs": 8923,
     "error": ""
    },
-   "admin|sales|business|Sales return of a cash order|3. delivery: validate → Done": {
+   "admin|sales|business|Sales return of a cash order|4. delivery: validate → Done": {
     "status": "passed",
     "durationMs": 12562,
     "error": ""
@@ -3940,7 +3795,7 @@
     "durationMs": 10383,
     "error": ""
    },
-   "admin|sales|business|Sales return and re-invoice of a cash order|3. delivery: validate → Done": {
+   "admin|sales|business|Sales return and re-invoice of a cash order|4. delivery: validate → Done": {
     "status": "passed",
     "durationMs": 14614,
     "error": ""
@@ -4024,21 +3879,6 @@
     "status": "passed",
     "durationMs": 22897,
     "error": ""
-   },
-   "admin|sales|edge|Sales credit limit control|within the credit limit: Confirm is available, no approval needed": {
-    "status": "passed",
-    "durationMs": 18814,
-    "error": ""
-   },
-   "admin|sales|edge|Sales credit limit control|over the credit limit: Confirm is blocked, approval must be requested": {
-    "status": "passed",
-    "durationMs": 17312,
-    "error": ""
-   },
-   "admin|sales|edge|Sales credit limit control|customer with overdue invoices: Confirm is blocked, approval must be requested": {
-    "status": "passed",
-    "durationMs": 18951,
-    "error": ""
    }
   }
  },
@@ -4063,7 +3903,7 @@
     "durationMs": 6847,
     "error": ""
    },
-   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|3. delivery: validate → Done": {
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|4. delivery: validate → Done": {
     "status": "passed",
     "durationMs": 11918,
     "error": ""
@@ -4073,12 +3913,12 @@
     "durationMs": 8255,
     "error": ""
    },
-   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|5. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|6. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
     "status": "passed",
     "durationMs": 12967,
     "error": ""
    },
-   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|6. trace: payment → Sales Orders smart button leads back to the order": {
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|7. trace: payment → Sales Orders smart button leads back to the order": {
     "status": "passed",
     "durationMs": 6490,
     "error": ""
@@ -4106,7 +3946,7 @@
     "durationMs": 12126,
     "error": ""
    },
-   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|3. delivery: validate → Done": {
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|4. delivery: validate → Done": {
     "status": "passed",
     "durationMs": 12023,
     "error": ""
@@ -4116,12 +3956,12 @@
     "durationMs": 9349,
     "error": ""
    },
-   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|5. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|6. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
     "status": "passed",
     "durationMs": 13363,
     "error": ""
    },
-   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|6. trace: payment → Sales Orders smart button leads back to the order": {
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|7. trace: payment → Sales Orders smart button leads back to the order": {
     "status": "passed",
     "durationMs": 6523,
     "error": ""
@@ -4149,7 +3989,7 @@
     "durationMs": 6757,
     "error": ""
    },
-   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|3. delivery: validate → Done": {
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|4. delivery: validate → Done": {
     "status": "passed",
     "durationMs": 11063,
     "error": ""
@@ -4159,12 +3999,12 @@
     "durationMs": 8501,
     "error": ""
    },
-   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|5. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|6. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
     "status": "passed",
     "durationMs": 13442,
     "error": ""
    },
-   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|6. trace: payment → Sales Orders smart button leads back to the order": {
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|7. trace: payment → Sales Orders smart button leads back to the order": {
     "status": "passed",
     "durationMs": 6516,
     "error": ""
@@ -5550,45 +5390,2049 @@
     "status": "passed",
     "durationMs": 22555,
     "error": ""
-   },
-   "admin|sales|config|Configuration field validations › payment term form|payment term: a blank name cannot be saved": {
+   }
+  }
+ },
+ {
+  "id": "2026-11-18T05:55:33.716Z",
+  "startedAt": "2026-11-18T05:55:33.716Z",
+  "label": "Tax cases",
+  "note": "Tax checks: calculations test + invoice tax check in the shared invoice helper",
+  "results": {
+   "setup|setup|setup||authenticate: auth-storage/admin.json": {
     "status": "passed",
-    "durationMs": 15935,
+    "durationMs": 28073,
     "error": ""
    },
-   "admin|sales|config|Configuration field validations › sales team form|sales team: a blank name cannot be saved": {
+   "admin|sales|business|Credit sales order, invoice and cash receipt|1. quotation: Credit order with 14 Days payment terms": {
     "status": "passed",
-    "durationMs": 14519,
+    "durationMs": 19082,
     "error": ""
    },
-   "admin|sales|config|Configuration field validations › customer group form|customer group: a blank name cannot be saved": {
+   "admin|sales|business|Credit sales order, invoice and cash receipt|2. confirm: quotation becomes a Sales Order": {
     "status": "passed",
-    "durationMs": 17345,
+    "durationMs": 30085,
     "error": ""
    },
-   "admin|sales|config|Configuration field validations › customer group form|customer group: the other mandatory fields are flagged when only the name is filled": {
+   "admin|sales|business|Credit sales order, invoice and cash receipt|4. delivery: validate → Done": {
     "status": "passed",
-    "durationMs": 16988,
+    "durationMs": 14585,
     "error": ""
    },
-   "admin|sales|config|Configuration field validations › pricelist form|pricelist: a blank name cannot be saved": {
+   "admin|sales|business|Credit sales order, invoice and cash receipt|4. invoice: create and confirm → Posted": {
     "status": "passed",
-    "durationMs": 13389,
+    "durationMs": 10831,
     "error": ""
    },
-   "admin|sales|config|Configuration field validations › pricelist form|pricelist: the other mandatory fields are flagged when only the name is filled": {
+   "admin|sales|business|Credit sales order, invoice and cash receipt|6. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
     "status": "passed",
-    "durationMs": 15692,
+    "durationMs": 15539,
     "error": ""
    },
-   "admin|sales|config|Configuration field validations › product form|product: a blank name cannot be saved": {
+   "admin|sales|business|Credit sales order, invoice and cash receipt|7. trace: payment → Sales Orders smart button leads back to the order": {
     "status": "passed",
-    "durationMs": 21263,
+    "durationMs": 9184,
     "error": ""
    },
-   "admin|sales|config|Configuration field validations › product form|product: the other mandatory fields are flagged when only the name is filled": {
+   "admin|sales|business|Sales quotation calculations|line, untaxed and total amounts follow the quantity × price arithmetic": {
     "status": "passed",
-    "durationMs": 13423,
+    "durationMs": 24622,
+    "error": ""
+   }
+  }
+ },
+ {
+  "id": "2026-11-18T05:59:53.929Z",
+  "startedAt": "2026-11-18T05:59:53.929Z",
+  "label": "Tax invoice flow",
+  "note": "VAT 18% sale: quotation, confirm, posted invoice with tax checks",
+  "results": {
+   "setup|setup|setup||authenticate: auth-storage/admin.json": {
+    "status": "passed",
+    "durationMs": 15296,
+    "error": ""
+   }
+  }
+ },
+ {
+  "id": "2026-11-18T07:00:23.636Z",
+  "startedAt": "2026-11-18T07:00:23.636Z",
+  "label": "Tax tests",
+  "note": "Tax tests only (tax flow + quotation calculations), headed",
+  "results": {
+   "setup|setup|setup||authenticate: auth-storage/admin.json": {
+    "status": "passed",
+    "durationMs": 27643,
+    "error": ""
+   },
+   "admin|sales|business|Sales quotation calculations|line, untaxed and total amounts follow the quantity × price arithmetic": {
+    "status": "passed",
+    "durationMs": 28123,
+    "error": ""
+   }
+  }
+ },
+ {
+  "id": "2026-11-19T06:17:59.448Z",
+  "startedAt": "2026-11-19T06:17:59.448Z",
+  "label": "Bank guarantee: low guarantee customer",
+  "note": "",
+  "results": {
+   "setup|setup|setup||authenticate: auth-storage/admin.json": {
+    "status": "passed",
+    "durationMs": 12454,
+    "error": ""
+   },
+   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|7. over guarantee: Confirm is hidden and Request Bank Guarantee Approval is offered": {
+    "status": "failed",
+    "durationMs": 23800,
+    "error": "Error: \"Request Bank Guarantee Approval\" expected. Buttons: Preview | Request Insufficient Marginn Approval | Insufficient Margin Details | Sales Order | Quotation Sent | Quotation"
+   },
+   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|8. approval: Request Bank Guarantee Approval, Approve Bank Guarantee, then Confirm → Sales Order": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   }
+  }
+ },
+ {
+  "id": "2026-11-19T06:19:03.691Z",
+  "startedAt": "2026-11-19T06:19:03.691Z",
+  "label": "Bank guarantee: low guarantee customer",
+  "note": "",
+  "results": {
+   "setup|setup|setup||authenticate: auth-storage/admin.json": {
+    "status": "passed",
+    "durationMs": 22185,
+    "error": ""
+   },
+   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|7. over guarantee: Confirm is hidden and Request Bank Guarantee Approval is offered": {
+    "status": "passed",
+    "durationMs": 27691,
+    "error": ""
+   },
+   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|8. approval: Request Bank Guarantee Approval, Approve Bank Guarantee, then Confirm → Sales Order": {
+    "status": "passed",
+    "durationMs": 20850,
+    "error": ""
+   }
+  }
+ },
+ {
+  "id": "2026-11-19T06:29:03.545Z",
+  "startedAt": "2026-11-19T06:29:03.545Z",
+  "label": "Bank guarantee: 5,000,000 customer approval and invoice",
+  "note": "",
+  "results": {
+   "setup|setup|setup||authenticate: auth-storage/admin.json": {
+    "status": "passed",
+    "durationMs": 23887,
+    "error": ""
+   }
+  }
+ },
+ {
+  "id": "2026-11-26T08:28:50.166Z",
+  "startedAt": "2026-11-26T08:28:50.166Z",
+  "label": "v17-modules-iso: full run",
+  "note": "",
+  "results": {
+   "setup|setup|setup||authenticate: auth-storage/admin.json": {
+    "status": "passed",
+    "durationMs": 10181,
+    "error": ""
+   },
+   "admin|sales|config|Sales Configuration Setup|1. Payment Terms list opens from Accounting > Configuration": {
+    "status": "passed",
+    "durationMs": 9408,
+    "error": ""
+   },
+   "admin|sales|config|Sales Configuration Setup|2. a new payment term can be created and saved": {
+    "status": "passed",
+    "durationMs": 10548,
+    "error": ""
+   },
+   "admin|sales|config|Sales Configuration Setup|3. a saved payment term shows in the Payment Terms list": {
+    "status": "passed",
+    "durationMs": 9405,
+    "error": ""
+   },
+   "admin|sales|config|Sales Configuration Setup|4. a payment term can be assigned to a customer": {
+    "status": "failed",
+    "durationMs": 2057,
+    "error": "Error: Odoo RPC error: x_customer_group"
+   },
+   "admin|sales|config|Sales Teams Configuration|1. Sales Teams list opens from Sales > Configuration": {
+    "status": "passed",
+    "durationMs": 10473,
+    "error": ""
+   },
+   "admin|sales|config|Sales Teams Configuration|2. a new sales team can be created and saved": {
+    "status": "passed",
+    "durationMs": 9440,
+    "error": ""
+   },
+   "admin|sales|config|Sales Teams Configuration|3. a saved sales team shows in the Sales Teams list": {
+    "status": "passed",
+    "durationMs": 9910,
+    "error": ""
+   },
+   "admin|sales|config|Customer Groups Configuration|1. Customer Groups list opens from Sales > Configuration": {
+    "status": "passed",
+    "durationMs": 8990,
+    "error": ""
+   },
+   "admin|sales|config|Customer Groups Configuration|2. a new customer group can be created and saved": {
+    "status": "failed",
+    "durationMs": 241882,
+    "error": "Test timeout of 240000ms exceeded."
+   },
+   "admin|sales|config|Customer Groups Configuration|3. a saved customer group shows in the Customer Groups list": {
+    "status": "failed",
+    "durationMs": 0,
+    "error": "Error: worker process exited unexpectedly (code=3221225794, signal=null)"
+   },
+   "admin|sales|config|Customer Groups Configuration|4. a customer group can be chosen on a customer": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|config|Pricelists Configuration|1. Pricelists list opens from Sales > Products": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|config|Pricelists Configuration|2. a pricelist with a product price rule can be created and saved": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|config|Pricelists Configuration|3. a saved pricelist shows in the Pricelists list": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|config|Products Configuration|1. Products list opens from Sales > Products": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|config|Products Configuration|2. a new product can be created and saved": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|config|Products Configuration|3. a saved product shows in the Products list": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Sales|Sales: opens from Sales > Reporting and shows a view": {
+    "status": "failed",
+    "durationMs": 0,
+    "error": "Error: worker process exited unexpectedly (code=3221225794, signal=null)"
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Sales|Sales: every view-switcher button opens without an error": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Sales|Sales: a filter can be applied and removed": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Invoices|Invoices: opens from Sales > Reporting and shows a view": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Invoices|Invoices: every view-switcher button opens without an error": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Invoices|Invoices: a filter can be applied and removed": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Customers|Customers: opens from Sales > Reporting and shows a view": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Customers|Customers: every view-switcher button opens without an error": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Customers|Customers: a filter can be applied and removed": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Salespersons|Salespersons: opens from Sales > Reporting and shows a view": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Salespersons|Salespersons: every view-switcher button opens without an error": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Salespersons|Salespersons: a filter can be applied and removed": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Products|Products: opens from Sales > Reporting and shows a view": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Products|Products: every view-switcher button opens without an error": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Products|Products: a filter can be applied and removed": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Sales Invoice Lines|Sales Invoice Lines: opens from Sales > Reporting and shows a view": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Sales Invoice Lines|Sales Invoice Lines: every view-switcher button opens without an error": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Sales Invoice Lines|Sales Invoice Lines: a filter can be applied and removed": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|permissions|Sales User Permissions|1. every custom Sales group exists": {
+    "status": "failed",
+    "durationMs": 0,
+    "error": "Error: worker process exited unexpectedly (code=3221225794, signal=null)"
+   },
+   "admin|sales|permissions|Sales User Permissions|2. every approver group has at least one user": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|permissions|Sales User Permissions|3. sales order access rights: Administrator full, Own Documents cannot delete, Read-only cannot write": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|permissions|Sales User Permissions|4. the View Only group has no create, edit or delete right": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|permissions|Sales User Permissions|5. sales orders are protected by record rules; Own Documents Only is limited to own orders": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|permissions|Sales User Permissions|6. admin can open Sales > Configuration > Settings": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|permissions|Sales User Permissions|7. security audit: attach the CRUD matrix of every group on sale.order": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|edge|Sales Edge Cases|placeholder — replace with real test": {
+    "status": "failed",
+    "durationMs": 0,
+    "error": "Error: worker process exited unexpectedly (code=3221225794, signal=null)"
+   },
+   "admin|sales|archive|Sales Archive & Cleanup|customer: archive hides it, unarchive brings it back": {
+    "status": "failed",
+    "durationMs": 0,
+    "error": "Error: worker process exited unexpectedly (code=3221225794, signal=null)"
+   },
+   "admin|sales|archive|Sales Archive & Cleanup|product: archive hides it, unarchive brings it back": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|archive|Sales Archive & Cleanup|pricelist: archive hides it, unarchive brings it back": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|archive|Sales Archive & Cleanup|payment term: archive hides it, unarchive brings it back": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|archive|Sales Archive & Cleanup|sales team: archive hides it, unarchive brings it back": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|1. quotation: Credit order for the bank guarantee customer": {
+    "status": "failed",
+    "durationMs": 0,
+    "error": "Error: worker process exited unexpectedly (code=3221225794, signal=null)"
+   },
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|2. approvals and confirm: any approval the order needs, then Confirm → Sales Order": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|3. delivery: validate → Done": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|4. invoice: create, send the bank guarantee notification if asked, confirm → Posted": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|5. payment: find the order in Sales Orders, open its invoice and register the full cash payment": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|6. trace: payment → Sales Orders smart button leads back to 1 source order": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|7. over guarantee: Confirm is hidden and Request Bank Guarantee Approval is offered": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|8. approval: Request Bank Guarantee Approval, Approve Bank Guarantee, then Confirm → Sales Order": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Low-profit product on a bank guarantee customer: Request / Approve Margin|9. low-profit product: Confirm is hidden and the margin approval button is offered": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Low-profit product on a bank guarantee customer: Request / Approve Margin|10. approval: Request Margin Approval, Approve Margin, then Confirm → Sales Order": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Credit sales order, invoice and cash receipt|1. quotation: Credit order with 14 Days payment terms": {
+    "status": "failed",
+    "durationMs": 0,
+    "error": "Error: worker process exited unexpectedly (code=3221225794, signal=null)"
+   },
+   "admin|sales|business|Credit sales order, invoice and cash receipt|2. confirm: quotation becomes a Sales Order": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Credit sales order, invoice and cash receipt|3. delivery: validate → Done": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Credit sales order, invoice and cash receipt|4. invoice: create and confirm → Posted": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Credit sales order, invoice and cash receipt|5. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Credit sales order, invoice and cash receipt|6. trace: payment → Sales Orders smart button leads back to the order": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Credit order, overdue customer: overdue + credit limit approval, invoice and cash receipt|1. quotation: Credit order for the overdue customer": {
+    "status": "failed",
+    "durationMs": 0,
+    "error": "Error: worker process exited unexpectedly (code=3221225794, signal=null)"
+   },
+   "admin|sales|business|Credit order, overdue customer: overdue + credit limit approval, invoice and cash receipt|2. gating: Confirm is blocked and the overdue details are viewable": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Credit order, overdue customer: overdue + credit limit approval, invoice and cash receipt|3. approvals: overdue + credit limit approvals, then confirm → Sales Order": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Credit order, overdue customer: overdue + credit limit approval, invoice and cash receipt|4. delivery: validate → Done": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Credit order, overdue customer: overdue + credit limit approval, invoice and cash receipt|5. invoice: create and confirm → Posted": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Credit order, overdue customer: overdue + credit limit approval, invoice and cash receipt|6. payment: find the order in Sales Orders, open its invoice and register the full cash payment": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Credit order, overdue customer: overdue + credit limit approval, invoice and cash receipt|7. trace: payment → Sales Orders smart button leads back to 1 source order": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Sales credit order with serial product|precondition: credit customer is set to Credit and has no overdue invoices": {
+    "status": "failed",
+    "durationMs": 0,
+    "error": "Error: worker process exited unexpectedly (code=3221225794, signal=null)"
+   },
+   "admin|sales|business|Sales credit order with serial product|1. quotation: Credit order, serial product, Payment Terms 14 Days": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Sales credit order with serial product|2. confirm: no approval needed, quotation becomes a Sales Order": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Sales credit order with serial product|3. delivery: new serial number, validate → Done": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Sales credit order with serial product|4. invoice: posted, keeps 14 Days, due 14 days after the invoice date": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Sales credit order with serial product|5. payment day: come back through the Sales app, register the payment → IN PAYMENT": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Sales Cash & Credit flows by Customer Group|walk Cash and Credit flow for every Customer Group and collect bugs": {
+    "status": "failed",
+    "durationMs": 0,
+    "error": "Error: worker process exited unexpectedly (code=3221225794, signal=null)"
+   },
+   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|1. quotation: Cash order with a high discount line": {
+    "status": "failed",
+    "durationMs": 0,
+    "error": "Error: worker process exited unexpectedly (code=3221225794, signal=null)"
+   },
+   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|2. approval: Request Over Commission Approval, approve, then confirm → Sales Order": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|3. delivery: validate → Done": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|4. invoice: create and confirm → Posted": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|5. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|6. trace: payment → Sales Orders smart button leads back to the order": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Cash order with profit margin control: margin approval, invoice and cash receipt|1. quotation: Cash order, Immediate Payment, margin shown on the form": {
+    "status": "failed",
+    "durationMs": 0,
+    "error": "Error: worker process exited unexpectedly (code=3221225794, signal=null)"
+   },
+   "admin|sales|business|Cash order with profit margin control: margin approval, invoice and cash receipt|2. gating: Confirm hidden; \"Insufficient Margin Details\" opens a modal and closes": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Cash order with profit margin control: margin approval, invoice and cash receipt|3. approval: Request Insufficient Margin Approval, approve, then confirm → Sales Order": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Cash order with profit margin control: margin approval, invoice and cash receipt|4. delivery: validate → Done": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Cash order with profit margin control: margin approval, invoice and cash receipt|5. invoice: create and confirm → Posted": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Cash order with profit margin control: margin approval, invoice and cash receipt|6. payment: register the full cash payment on the invoice": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Cash order with profit margin control: margin approval, invoice and cash receipt|7. trace: payment → Sales Orders → order → Invoices smart button → invoice": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|1. quotation: Credit order with 14 Days payment terms": {
+    "status": "failed",
+    "durationMs": 0,
+    "error": "Error: worker process exited unexpectedly (code=3221225794, signal=null)"
+   },
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|2. approval: Request Overdue Approval, approve, then confirm → Sales Order": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|3. delivery: validate → Done": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|4. invoice: create and confirm → Posted": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|5. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|6. trace: payment → Sales Orders smart button leads back to the order": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Sales quotation calculations|line, untaxed and total amounts follow the quantity × price arithmetic": {
+    "status": "failed",
+    "durationMs": 0,
+    "error": "Error: worker process exited unexpectedly (code=3221225794, signal=null)"
+   },
+   "admin|sales|business|Sales return of a cash order|1. quotation: Cash order for a Sales quotation": {
+    "status": "failed",
+    "durationMs": 0,
+    "error": "Error: worker process exited unexpectedly (code=3221225794, signal=null)"
+   },
+   "admin|sales|business|Sales return of a cash order|2. confirm: quotation becomes a Sales Order": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Sales return of a cash order|3. delivery: validate → Done": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Sales return of a cash order|4. invoice: create and confirm → Posted": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Sales return of a cash order|5. credit note: reverse with a reason, approval, confirm": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Sales return of a cash order|6. original invoice: reset to draft and confirm again (when offered)": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Sales return of a cash order|7. advance payment on the sales order, then the Payments smart button": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Sales return and re-invoice of a cash order|1. quotation: Cash order for a Sales quotation": {
+    "status": "failed",
+    "durationMs": 0,
+    "error": "Error: worker process exited unexpectedly (code=3221225794, signal=null)"
+   },
+   "admin|sales|business|Sales return and re-invoice of a cash order|2. confirm: quotation becomes a Sales Order": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Sales return and re-invoice of a cash order|3. delivery: validate → Done": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Sales return and re-invoice of a cash order|4. invoice: create and confirm → Posted": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Sales return and re-invoice of a cash order|5. reverse: Credit Note wizard → \"Reverse and Create Invoice\" gives a new draft invoice": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Sales return and re-invoice of a cash order|6. re-invoice: confirm the new invoice and register the cash payment": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Sales return and re-invoice of a cash order|7. credit note: open it from the order's Invoices list, request approval and approve": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|validations|Sales quotation validations › Cash quotation: required fields|blank Customer cannot be saved (Cash)": {
+    "status": "failed",
+    "durationMs": 0,
+    "error": "Error: worker process exited unexpectedly (code=3221225794, signal=null)"
+   },
+   "admin|sales|validations|Sales quotation validations › Cash quotation: required fields|blank Order Payment Type cannot be saved (Cash)": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|validations|Sales quotation validations › Cash quotation: required fields|blank Quotation Type cannot be saved (Cash)": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|validations|Sales quotation validations › Cash quotation: required fields|blank Payment Terms cannot be saved (Cash)": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|validations|Sales quotation validations › Cash quotation: required fields|blank Salesperson cannot be saved (Cash)": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|validations|Sales quotation validations › Cash quotation: required fields|blank Sales Team cannot be saved (Cash)": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|validations|Sales quotation validations › Cash quotation: required fields|blank Warehouse cannot be saved (Cash)": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|validations|Sales quotation validations › Credit quotation: required fields|blank Customer cannot be saved (Credit)": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|validations|Sales quotation validations › Credit quotation: required fields|blank Order Payment Type cannot be saved (Credit)": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|validations|Sales quotation validations › Credit quotation: required fields|blank Payment Terms cannot be saved (Credit)": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|validations|Sales quotation validations › order lines: confirm blocked for invalid lines|quotation with zero quantity cannot be confirmed": {
+    "status": "failed",
+    "durationMs": 0,
+    "error": "Error: worker process exited unexpectedly (code=3221225794, signal=null)"
+   },
+   "admin|sales|validations|Sales quotation validations › order lines: confirm blocked for invalid lines|quotation with zero unit price cannot be confirmed": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   }
+  }
+ },
+ {
+  "id": "2026-11-26T09:08:22.438Z",
+  "startedAt": "2026-11-26T09:08:22.438Z",
+  "label": "66th run",
+  "note": "",
+  "results": {}
+ },
+ {
+  "id": "2026-11-26T08:55:50.271Z",
+  "startedAt": "2026-11-26T08:55:50.271Z",
+  "label": "v17-modules-iso: full run (new tours)",
+  "note": "",
+  "results": {
+   "setup|setup|setup||authenticate: auth-storage/admin.json": {
+    "status": "passed",
+    "durationMs": 11290,
+    "error": ""
+   },
+   "admin|sales|config|Sales Configuration Setup|1. Payment Terms list opens from Accounting > Configuration": {
+    "status": "passed",
+    "durationMs": 9663,
+    "error": ""
+   },
+   "admin|sales|config|Sales Configuration Setup|2. a new payment term can be created and saved": {
+    "status": "passed",
+    "durationMs": 11537,
+    "error": ""
+   },
+   "admin|sales|config|Sales Configuration Setup|3. a saved payment term shows in the Payment Terms list": {
+    "status": "passed",
+    "durationMs": 9813,
+    "error": ""
+   },
+   "admin|sales|config|Sales Configuration Setup|4. a payment term can be assigned to a customer": {
+    "status": "failed",
+    "durationMs": 2812,
+    "error": "Error: Odoo RPC error: x_customer_group"
+   },
+   "admin|sales|config|Sales Teams Configuration|1. Sales Teams list opens from Sales > Configuration": {
+    "status": "passed",
+    "durationMs": 10097,
+    "error": ""
+   },
+   "admin|sales|config|Sales Teams Configuration|2. a new sales team can be created and saved": {
+    "status": "passed",
+    "durationMs": 10674,
+    "error": ""
+   },
+   "admin|sales|config|Sales Teams Configuration|3. a saved sales team shows in the Sales Teams list": {
+    "status": "passed",
+    "durationMs": 10376,
+    "error": ""
+   },
+   "admin|sales|config|Customer Groups Configuration|1. Customer Groups list opens from Sales > Configuration": {
+    "status": "passed",
+    "durationMs": 10452,
+    "error": ""
+   },
+   "admin|sales|config|Customer Groups Configuration|2. a new customer group can be created and saved": {
+    "status": "failed",
+    "durationMs": 241944,
+    "error": "Test timeout of 240000ms exceeded."
+   },
+   "admin|sales|config|Customer Groups Configuration|3. a saved customer group shows in the Customer Groups list": {
+    "status": "failed",
+    "durationMs": 2594,
+    "error": "Error: Odoo RPC error: x_customer_group"
+   },
+   "admin|sales|config|Customer Groups Configuration|4. a customer group can be chosen on a customer": {
+    "status": "failed",
+    "durationMs": 2793,
+    "error": "Error: Odoo RPC error: x_customer_group"
+   },
+   "admin|sales|config|Pricelists Configuration|1. Pricelists list opens from Sales > Products": {
+    "status": "passed",
+    "durationMs": 9553,
+    "error": ""
+   },
+   "admin|sales|config|Pricelists Configuration|2. a pricelist with a product price rule can be created and saved": {
+    "status": "failed",
+    "durationMs": 41922,
+    "error": "Error: the pricelist should exist in Odoo after Save"
+   },
+   "admin|sales|config|Pricelists Configuration|3. a saved pricelist shows in the Pricelists list": {
+    "status": "passed",
+    "durationMs": 10125,
+    "error": ""
+   },
+   "admin|sales|config|Products Configuration|1. Products list opens from Sales > Products": {
+    "status": "passed",
+    "durationMs": 9602,
+    "error": ""
+   },
+   "admin|sales|config|Products Configuration|2. a new product can be created and saved": {
+    "status": "passed",
+    "durationMs": 13872,
+    "error": ""
+   },
+   "admin|sales|config|Products Configuration|3. a saved product shows in the Products list": {
+    "status": "passed",
+    "durationMs": 13205,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Sales|Sales: opens from Sales > Reporting and shows a view": {
+    "status": "passed",
+    "durationMs": 10489,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Sales|Sales: every view-switcher button opens without an error": {
+    "status": "passed",
+    "durationMs": 11174,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Sales|Sales: a filter can be applied and removed": {
+    "status": "passed",
+    "durationMs": 11252,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Invoices|Invoices: opens from Sales > Reporting and shows a view": {
+    "status": "passed",
+    "durationMs": 9323,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Invoices|Invoices: every view-switcher button opens without an error": {
+    "status": "passed",
+    "durationMs": 10064,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Invoices|Invoices: a filter can be applied and removed": {
+    "status": "passed",
+    "durationMs": 13662,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Customers|Customers: opens from Sales > Reporting and shows a view": {
+    "status": "passed",
+    "durationMs": 8628,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Customers|Customers: every view-switcher button opens without an error": {
+    "status": "passed",
+    "durationMs": 11064,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Customers|Customers: a filter can be applied and removed": {
+    "status": "passed",
+    "durationMs": 11785,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Salespersons|Salespersons: opens from Sales > Reporting and shows a view": {
+    "status": "passed",
+    "durationMs": 9058,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Salespersons|Salespersons: every view-switcher button opens without an error": {
+    "status": "passed",
+    "durationMs": 10641,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Salespersons|Salespersons: a filter can be applied and removed": {
+    "status": "passed",
+    "durationMs": 9769,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Products|Products: opens from Sales > Reporting and shows a view": {
+    "status": "passed",
+    "durationMs": 8766,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Products|Products: every view-switcher button opens without an error": {
+    "status": "passed",
+    "durationMs": 8854,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Products|Products: a filter can be applied and removed": {
+    "status": "passed",
+    "durationMs": 9896,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Sales Invoice Lines|Sales Invoice Lines: opens from Sales > Reporting and shows a view": {
+    "status": "passed",
+    "durationMs": 8757,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Sales Invoice Lines|Sales Invoice Lines: every view-switcher button opens without an error": {
+    "status": "passed",
+    "durationMs": 11647,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Sales Invoice Lines|Sales Invoice Lines: a filter can be applied and removed": {
+    "status": "passed",
+    "durationMs": 9180,
+    "error": ""
+   },
+   "admin|sales|permissions|Sales User Permissions|1. every custom Sales group exists": {
+    "status": "passed",
+    "durationMs": 740,
+    "error": ""
+   },
+   "admin|sales|permissions|Sales User Permissions|2. every approver group has at least one user": {
+    "status": "passed",
+    "durationMs": 1026,
+    "error": ""
+   },
+   "admin|sales|permissions|Sales User Permissions|3. sales order access rights: Administrator full, Own Documents cannot delete, Read-only cannot write": {
+    "status": "passed",
+    "durationMs": 958,
+    "error": ""
+   },
+   "admin|sales|permissions|Sales User Permissions|4. the View Only group has no create, edit or delete right": {
+    "status": "failed",
+    "durationMs": 1094,
+    "error": "Error: View Only must not be able to change any model"
+   },
+   "admin|sales|permissions|Sales User Permissions|5. sales orders are protected by record rules; Own Documents Only is limited to own orders": {
+    "status": "passed",
+    "durationMs": 796,
+    "error": ""
+   },
+   "admin|sales|permissions|Sales User Permissions|6. admin can open Sales > Configuration > Settings": {
+    "status": "passed",
+    "durationMs": 11077,
+    "error": ""
+   },
+   "admin|sales|permissions|Sales User Permissions|7. security audit: attach the CRUD matrix of every group on sale.order": {
+    "status": "passed",
+    "durationMs": 832,
+    "error": ""
+   },
+   "admin|sales|edge|Sales Edge Cases|placeholder — replace with real test": {
+    "status": "skipped",
+    "durationMs": 888,
+    "error": ""
+   },
+   "admin|sales|archive|Sales Archive & Cleanup|customer: archive hides it, unarchive brings it back": {
+    "status": "failed",
+    "durationMs": 2265,
+    "error": "Error: Odoo RPC error: x_customer_group"
+   },
+   "admin|sales|archive|Sales Archive & Cleanup|product: archive hides it, unarchive brings it back": {
+    "status": "passed",
+    "durationMs": 13221,
+    "error": ""
+   },
+   "admin|sales|archive|Sales Archive & Cleanup|pricelist: archive hides it, unarchive brings it back": {
+    "status": "passed",
+    "durationMs": 10381,
+    "error": ""
+   },
+   "admin|sales|archive|Sales Archive & Cleanup|payment term: archive hides it, unarchive brings it back": {
+    "status": "passed",
+    "durationMs": 10920,
+    "error": ""
+   },
+   "admin|sales|archive|Sales Archive & Cleanup|sales team: archive hides it, unarchive brings it back": {
+    "status": "passed",
+    "durationMs": 9417,
+    "error": ""
+   },
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|1. quotation: Credit order for the bank guarantee customer": {
+    "status": "failed",
+    "durationMs": 23934,
+    "error": "Error: expect(locator).toBeVisible() failed"
+   },
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|2. approvals and confirm: any approval the order needs, then Confirm → Sales Order": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|3. delivery: validate → Done": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|4. invoice: create, send the bank guarantee notification if asked, confirm → Posted": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|5. payment: find the order in Sales Orders, open its invoice and register the full cash payment": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|6. trace: payment → Sales Orders smart button leads back to 1 source order": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|7. over guarantee: Confirm is hidden and Request Bank Guarantee Approval is offered": {
+    "status": "failed",
+    "durationMs": 27594,
+    "error": "Error: expect(locator).toBeVisible() failed"
+   },
+   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|8. approval: Request Bank Guarantee Approval, Approve Bank Guarantee, then Confirm → Sales Order": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Low-profit product on a bank guarantee customer: Request / Approve Margin|9. low-profit product: Confirm is hidden and the margin approval button is offered": {
+    "status": "failed",
+    "durationMs": 31740,
+    "error": "Error: expect(locator).toBeVisible() failed"
+   },
+   "admin|sales|business|Low-profit product on a bank guarantee customer: Request / Approve Margin|10. approval: Request Margin Approval, Approve Margin, then Confirm → Sales Order": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Credit sales order, invoice and cash receipt|1. quotation: Credit order with 14 Days payment terms": {
+    "status": "failed",
+    "durationMs": 23659,
+    "error": "Error: expect(locator).toBeVisible() failed"
+   },
+   "admin|sales|business|Credit sales order, invoice and cash receipt|2. confirm: quotation becomes a Sales Order": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Credit sales order, invoice and cash receipt|3. delivery: validate → Done": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Credit sales order, invoice and cash receipt|4. invoice: create and confirm → Posted": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Credit sales order, invoice and cash receipt|5. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Credit sales order, invoice and cash receipt|6. trace: payment → Sales Orders smart button leads back to the order": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Credit order, overdue customer: overdue + credit limit approval, invoice and cash receipt|1. quotation: Credit order for the overdue customer": {
+    "status": "failed",
+    "durationMs": 27437,
+    "error": "Error: expect(locator).toBeVisible() failed"
+   },
+   "admin|sales|business|Credit order, overdue customer: overdue + credit limit approval, invoice and cash receipt|2. gating: Confirm is blocked and the overdue details are viewable": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Credit order, overdue customer: overdue + credit limit approval, invoice and cash receipt|3. approvals: overdue + credit limit approvals, then confirm → Sales Order": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Credit order, overdue customer: overdue + credit limit approval, invoice and cash receipt|4. delivery: validate → Done": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Credit order, overdue customer: overdue + credit limit approval, invoice and cash receipt|5. invoice: create and confirm → Posted": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Credit order, overdue customer: overdue + credit limit approval, invoice and cash receipt|6. payment: find the order in Sales Orders, open its invoice and register the full cash payment": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Credit order, overdue customer: overdue + credit limit approval, invoice and cash receipt|7. trace: payment → Sales Orders smart button leads back to 1 source order": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Sales credit order with serial product|precondition: credit customer is set to Credit and has no overdue invoices": {
+    "status": "failed",
+    "durationMs": 8509,
+    "error": "Error: Odoo RPC error: Invalid field 'x_studio_payment_method' on model 'res.partner'"
+   },
+   "admin|sales|business|Sales credit order with serial product|1. quotation: Credit order, serial product, Payment Terms 14 Days": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Sales credit order with serial product|2. confirm: no approval needed, quotation becomes a Sales Order": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Sales credit order with serial product|3. delivery: new serial number, validate → Done": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Sales credit order with serial product|4. invoice: posted, keeps 14 Days, due 14 days after the invoice date": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Sales credit order with serial product|5. payment day: come back through the Sales app, register the payment → IN PAYMENT": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Sales Cash & Credit flows by Customer Group|walk Cash and Credit flow for every Customer Group and collect bugs": {
+    "status": "failed",
+    "durationMs": 3067,
+    "error": "Error: Odoo RPC error: x_customer_group"
+   },
+   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|1. quotation: Cash order with a high discount line": {
+    "status": "failed",
+    "durationMs": 25709,
+    "error": "Error: expect(locator).toBeVisible() failed"
+   },
+   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|2. approval: Request Over Commission Approval, approve, then confirm → Sales Order": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|3. delivery: validate → Done": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|4. invoice: create and confirm → Posted": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|5. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|6. trace: payment → Sales Orders smart button leads back to the order": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Cash order with profit margin control: margin approval, invoice and cash receipt|1. quotation: Cash order, Immediate Payment, margin shown on the form": {
+    "status": "failed",
+    "durationMs": 22769,
+    "error": "Error: expect(locator).toBeVisible() failed"
+   },
+   "admin|sales|business|Cash order with profit margin control: margin approval, invoice and cash receipt|2. gating: Confirm hidden; \"Insufficient Margin Details\" opens a modal and closes": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Cash order with profit margin control: margin approval, invoice and cash receipt|3. approval: Request Insufficient Margin Approval, approve, then confirm → Sales Order": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Cash order with profit margin control: margin approval, invoice and cash receipt|4. delivery: validate → Done": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Cash order with profit margin control: margin approval, invoice and cash receipt|5. invoice: create and confirm → Posted": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Cash order with profit margin control: margin approval, invoice and cash receipt|6. payment: register the full cash payment on the invoice": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Cash order with profit margin control: margin approval, invoice and cash receipt|7. trace: payment → Sales Orders → order → Invoices smart button → invoice": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|1. quotation: Credit order with 14 Days payment terms": {
+    "status": "failed",
+    "durationMs": 23813,
+    "error": "Error: expect(locator).toBeVisible() failed"
+   },
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|2. approval: Request Overdue Approval, approve, then confirm → Sales Order": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|3. delivery: validate → Done": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|4. invoice: create and confirm → Posted": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|5. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|6. trace: payment → Sales Orders smart button leads back to the order": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Sales quotation calculations|line, untaxed and total amounts follow the quantity × price arithmetic": {
+    "status": "failed",
+    "durationMs": 24446,
+    "error": "Error: expect(locator).toBeVisible() failed"
+   },
+   "admin|sales|business|Sales return of a cash order|1. quotation: Cash order for a Sales quotation": {
+    "status": "failed",
+    "durationMs": 22274,
+    "error": "Error: expect(locator).toBeVisible() failed"
+   },
+   "admin|sales|business|Sales return of a cash order|2. confirm: quotation becomes a Sales Order": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Sales return of a cash order|3. delivery: validate → Done": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Sales return of a cash order|4. invoice: create and confirm → Posted": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Sales return of a cash order|5. credit note: reverse with a reason, approval, confirm": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Sales return of a cash order|6. original invoice: reset to draft and confirm again (when offered)": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Sales return of a cash order|7. advance payment on the sales order, then the Payments smart button": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Sales return and re-invoice of a cash order|1. quotation: Cash order for a Sales quotation": {
+    "status": "failed",
+    "durationMs": 24992,
+    "error": "Error: expect(locator).toBeVisible() failed"
+   },
+   "admin|sales|business|Sales return and re-invoice of a cash order|2. confirm: quotation becomes a Sales Order": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Sales return and re-invoice of a cash order|3. delivery: validate → Done": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Sales return and re-invoice of a cash order|4. invoice: create and confirm → Posted": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Sales return and re-invoice of a cash order|5. reverse: Credit Note wizard → \"Reverse and Create Invoice\" gives a new draft invoice": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Sales return and re-invoice of a cash order|6. re-invoice: confirm the new invoice and register the cash payment": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Sales return and re-invoice of a cash order|7. credit note: open it from the order's Invoices list, request approval and approve": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|validations|Sales quotation validations › Cash quotation: required fields|blank Customer cannot be saved (Cash)": {
+    "status": "failed",
+    "durationMs": 22356,
+    "error": "Error: expect(locator).toBeVisible() failed"
+   },
+   "admin|sales|validations|Sales quotation validations › Cash quotation: required fields|blank Order Payment Type cannot be saved (Cash)": {
+    "status": "failed",
+    "durationMs": 25044,
+    "error": "Error: expect(locator).toBeVisible() failed"
+   },
+   "admin|sales|validations|Sales quotation validations › Cash quotation: required fields|blank Quotation Type cannot be saved (Cash)": {
+    "status": "failed",
+    "durationMs": 25560,
+    "error": "Error: expect(locator).toBeVisible() failed"
+   },
+   "admin|sales|validations|Sales quotation validations › Cash quotation: required fields|blank Payment Terms cannot be saved (Cash)": {
+    "status": "failed",
+    "durationMs": 25519,
+    "error": "Error: expect(locator).toBeVisible() failed"
+   },
+   "admin|sales|validations|Sales quotation validations › Cash quotation: required fields|blank Salesperson cannot be saved (Cash)": {
+    "status": "failed",
+    "durationMs": 25667,
+    "error": "Error: expect(locator).toBeVisible() failed"
+   },
+   "admin|sales|validations|Sales quotation validations › Cash quotation: required fields|blank Sales Team cannot be saved (Cash)": {
+    "status": "failed",
+    "durationMs": 24726,
+    "error": "Error: expect(locator).toBeVisible() failed"
+   },
+   "admin|sales|validations|Sales quotation validations › Cash quotation: required fields|blank Warehouse cannot be saved (Cash)": {
+    "status": "failed",
+    "durationMs": 23734,
+    "error": "Error: expect(locator).toBeVisible() failed"
+   },
+   "admin|sales|validations|Sales quotation validations › Credit quotation: required fields|blank Customer cannot be saved (Credit)": {
+    "status": "failed",
+    "durationMs": 24100,
+    "error": "Error: expect(locator).toBeVisible() failed"
+   },
+   "admin|sales|validations|Sales quotation validations › Credit quotation: required fields|blank Order Payment Type cannot be saved (Credit)": {
+    "status": "failed",
+    "durationMs": 23572,
+    "error": "Error: expect(locator).toBeVisible() failed"
+   },
+   "admin|sales|validations|Sales quotation validations › Credit quotation: required fields|blank Payment Terms cannot be saved (Credit)": {
+    "status": "failed",
+    "durationMs": 24618,
+    "error": "Error: expect(locator).toBeVisible() failed"
+   },
+   "admin|sales|validations|Sales quotation validations › order lines: confirm blocked for invalid lines|quotation with zero quantity cannot be confirmed": {
+    "status": "failed",
+    "durationMs": 33217,
+    "error": "Error: expect(locator).toBeVisible() failed"
+   },
+   "admin|sales|validations|Sales quotation validations › order lines: confirm blocked for invalid lines|quotation with zero unit price cannot be confirmed": {
+    "status": "failed",
+    "durationMs": 25419,
+    "error": "Error: expect(locator).toBeVisible() failed"
+   }
+  }
+ },
+ {
+  "id": "2026-11-26T09:24:10.748Z",
+  "startedAt": "2026-11-26T09:24:10.748Z",
+  "label": "v17-modules-iso: full run 2 (field names fixed)",
+  "note": "",
+  "results": {
+   "setup|setup|setup||authenticate: auth-storage/admin.json": {
+    "status": "passed",
+    "durationMs": 15460,
+    "error": ""
+   },
+   "admin|sales|config|Sales Configuration Setup|1. Payment Terms list opens from Accounting > Configuration": {
+    "status": "passed",
+    "durationMs": 10484,
+    "error": ""
+   },
+   "admin|sales|config|Sales Configuration Setup|2. a new payment term can be created and saved": {
+    "status": "passed",
+    "durationMs": 10847,
+    "error": ""
+   },
+   "admin|sales|config|Sales Configuration Setup|3. a saved payment term shows in the Payment Terms list": {
+    "status": "passed",
+    "durationMs": 10515,
+    "error": ""
+   },
+   "admin|sales|config|Sales Configuration Setup|4. a payment term can be assigned to a customer": {
+    "status": "passed",
+    "durationMs": 11377,
+    "error": ""
+   },
+   "admin|sales|config|Sales Teams Configuration|1. Sales Teams list opens from Sales > Configuration": {
+    "status": "passed",
+    "durationMs": 8518,
+    "error": ""
+   },
+   "admin|sales|config|Sales Teams Configuration|2. a new sales team can be created and saved": {
+    "status": "passed",
+    "durationMs": 9796,
+    "error": ""
+   },
+   "admin|sales|config|Sales Teams Configuration|3. a saved sales team shows in the Sales Teams list": {
+    "status": "passed",
+    "durationMs": 10743,
+    "error": ""
+   },
+   "admin|sales|config|Customer Groups Configuration|1. Customer Groups list opens from Sales > Configuration": {
+    "status": "passed",
+    "durationMs": 11381,
+    "error": ""
+   },
+   "admin|sales|config|Customer Groups Configuration|2. a new customer group can be created and saved": {
+    "status": "passed",
+    "durationMs": 19124,
+    "error": ""
+   },
+   "admin|sales|config|Customer Groups Configuration|3. a saved customer group shows in the Customer Groups list": {
+    "status": "passed",
+    "durationMs": 12018,
+    "error": ""
+   },
+   "admin|sales|config|Customer Groups Configuration|4. a customer group can be chosen on a customer": {
+    "status": "passed",
+    "durationMs": 16234,
+    "error": ""
+   },
+   "admin|sales|config|Pricelists Configuration|1. Pricelists list opens from Sales > Products": {
+    "status": "passed",
+    "durationMs": 10600,
+    "error": ""
+   },
+   "admin|sales|config|Pricelists Configuration|2. a pricelist with a product price rule can be created and saved": {
+    "status": "passed",
+    "durationMs": 12167,
+    "error": ""
+   },
+   "admin|sales|config|Pricelists Configuration|3. a saved pricelist shows in the Pricelists list": {
+    "status": "passed",
+    "durationMs": 10482,
+    "error": ""
+   },
+   "admin|sales|config|Products Configuration|1. Products list opens from Sales > Products": {
+    "status": "passed",
+    "durationMs": 12453,
+    "error": ""
+   },
+   "admin|sales|config|Products Configuration|2. a new product can be created and saved": {
+    "status": "passed",
+    "durationMs": 14076,
+    "error": ""
+   },
+   "admin|sales|config|Products Configuration|3. a saved product shows in the Products list": {
+    "status": "passed",
+    "durationMs": 11622,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Sales|Sales: opens from Sales > Reporting and shows a view": {
+    "status": "passed",
+    "durationMs": 9289,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Sales|Sales: every view-switcher button opens without an error": {
+    "status": "passed",
+    "durationMs": 11529,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Sales|Sales: a filter can be applied and removed": {
+    "status": "passed",
+    "durationMs": 10060,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Invoices|Invoices: opens from Sales > Reporting and shows a view": {
+    "status": "passed",
+    "durationMs": 9102,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Invoices|Invoices: every view-switcher button opens without an error": {
+    "status": "passed",
+    "durationMs": 11283,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Invoices|Invoices: a filter can be applied and removed": {
+    "status": "passed",
+    "durationMs": 11575,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Customers|Customers: opens from Sales > Reporting and shows a view": {
+    "status": "passed",
+    "durationMs": 8304,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Customers|Customers: every view-switcher button opens without an error": {
+    "status": "passed",
+    "durationMs": 9627,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Customers|Customers: a filter can be applied and removed": {
+    "status": "passed",
+    "durationMs": 9688,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Salespersons|Salespersons: opens from Sales > Reporting and shows a view": {
+    "status": "passed",
+    "durationMs": 8745,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Salespersons|Salespersons: every view-switcher button opens without an error": {
+    "status": "passed",
+    "durationMs": 10519,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Salespersons|Salespersons: a filter can be applied and removed": {
+    "status": "passed",
+    "durationMs": 9704,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Products|Products: opens from Sales > Reporting and shows a view": {
+    "status": "passed",
+    "durationMs": 8441,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Products|Products: every view-switcher button opens without an error": {
+    "status": "passed",
+    "durationMs": 9536,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Products|Products: a filter can be applied and removed": {
+    "status": "passed",
+    "durationMs": 10223,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Sales Invoice Lines|Sales Invoice Lines: opens from Sales > Reporting and shows a view": {
+    "status": "passed",
+    "durationMs": 8327,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Sales Invoice Lines|Sales Invoice Lines: every view-switcher button opens without an error": {
+    "status": "passed",
+    "durationMs": 10658,
+    "error": ""
+   },
+   "admin|sales|reporting|Sales Reporting › Report: Sales Invoice Lines|Sales Invoice Lines: a filter can be applied and removed": {
+    "status": "passed",
+    "durationMs": 9991,
+    "error": ""
+   },
+   "admin|sales|permissions|Sales User Permissions|1. every custom Sales group exists": {
+    "status": "passed",
+    "durationMs": 1031,
+    "error": ""
+   },
+   "admin|sales|permissions|Sales User Permissions|2. every approver group has at least one user": {
+    "status": "passed",
+    "durationMs": 817,
+    "error": ""
+   },
+   "admin|sales|permissions|Sales User Permissions|3. sales order access rights: Administrator full, Own Documents cannot delete, Read-only cannot write": {
+    "status": "passed",
+    "durationMs": 995,
+    "error": ""
+   },
+   "admin|sales|permissions|Sales User Permissions|4. the View Only group has no create, edit or delete right": {
+    "status": "failed",
+    "durationMs": 1008,
+    "error": "Error: View Only must not be able to change any model"
+   },
+   "admin|sales|permissions|Sales User Permissions|5. sales orders are protected by record rules; Own Documents Only is limited to own orders": {
+    "status": "passed",
+    "durationMs": 899,
+    "error": ""
+   },
+   "admin|sales|permissions|Sales User Permissions|6. admin can open Sales > Configuration > Settings": {
+    "status": "passed",
+    "durationMs": 12835,
+    "error": ""
+   },
+   "admin|sales|permissions|Sales User Permissions|7. security audit: attach the CRUD matrix of every group on sale.order": {
+    "status": "passed",
+    "durationMs": 755,
+    "error": ""
+   },
+   "admin|sales|edge|Sales Edge Cases|placeholder — replace with real test": {
+    "status": "skipped",
+    "durationMs": 925,
+    "error": ""
+   },
+   "admin|sales|archive|Sales Archive & Cleanup|customer: archive hides it, unarchive brings it back": {
+    "status": "passed",
+    "durationMs": 11159,
+    "error": ""
+   },
+   "admin|sales|archive|Sales Archive & Cleanup|product: archive hides it, unarchive brings it back": {
+    "status": "passed",
+    "durationMs": 13531,
+    "error": ""
+   },
+   "admin|sales|archive|Sales Archive & Cleanup|pricelist: archive hides it, unarchive brings it back": {
+    "status": "passed",
+    "durationMs": 10157,
+    "error": ""
+   },
+   "admin|sales|archive|Sales Archive & Cleanup|payment term: archive hides it, unarchive brings it back": {
+    "status": "passed",
+    "durationMs": 14571,
+    "error": ""
+   },
+   "admin|sales|archive|Sales Archive & Cleanup|sales team: archive hides it, unarchive brings it back": {
+    "status": "passed",
+    "durationMs": 9515,
+    "error": ""
+   },
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|1. quotation: Credit order for the bank guarantee customer": {
+    "status": "passed",
+    "durationMs": 17259,
+    "error": ""
+   },
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|2. approvals and confirm: any approval the order needs, then Confirm → Sales Order": {
+    "status": "passed",
+    "durationMs": 9181,
+    "error": ""
+   },
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|3. delivery: validate → Done": {
+    "status": "passed",
+    "durationMs": 14495,
+    "error": ""
+   },
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|4. invoice: create, send the bank guarantee notification if asked, confirm → Posted": {
+    "status": "passed",
+    "durationMs": 12224,
+    "error": ""
+   },
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|5. payment: find the order in Sales Orders, open its invoice and register the full cash payment": {
+    "status": "passed",
+    "durationMs": 15735,
+    "error": ""
+   },
+   "admin|sales|business|Credit order, bank guarantee customer: validity notification, invoice and cash receipt|6. trace: payment → Sales Orders smart button leads back to 1 source order": {
+    "status": "passed",
+    "durationMs": 8366,
+    "error": ""
+   },
+   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|7. over guarantee: Confirm is hidden and Request Bank Guarantee Approval is offered": {
+    "status": "passed",
+    "durationMs": 21602,
+    "error": ""
+   },
+   "admin|sales|business|Credit order above the bank guarantee amount: Request / Approve Bank Guarantee|8. approval: Request Bank Guarantee Approval, Approve Bank Guarantee, then Confirm → Sales Order": {
+    "status": "passed",
+    "durationMs": 18366,
+    "error": ""
+   },
+   "admin|sales|business|Low-profit product on a bank guarantee customer: Request / Approve Margin|9. low-profit product: Confirm is hidden and the margin approval button is offered": {
+    "status": "failed",
+    "durationMs": 20910,
+    "error": "Error: A margin approval request button is expected for a low-profit product. Buttons: Confirm | Preview | Sales Order | Quotation Sent | Quotation"
+   },
+   "admin|sales|business|Low-profit product on a bank guarantee customer: Request / Approve Margin|10. approval: Request Margin Approval, Approve Margin, then Confirm → Sales Order": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Credit sales order, invoice and cash receipt|1. quotation: Credit order with 14 Days payment terms": {
+    "status": "failed",
+    "durationMs": 32977,
+    "error": "TimeoutError: locator.click: Timeout 20000ms exceeded."
+   },
+   "admin|sales|business|Credit sales order, invoice and cash receipt|2. confirm: quotation becomes a Sales Order": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Credit sales order, invoice and cash receipt|3. delivery: validate → Done": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Credit sales order, invoice and cash receipt|4. invoice: create and confirm → Posted": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Credit sales order, invoice and cash receipt|5. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Credit sales order, invoice and cash receipt|6. trace: payment → Sales Orders smart button leads back to the order": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Credit order, overdue customer: overdue + credit limit approval, invoice and cash receipt|1. quotation: Credit order for the overdue customer": {
+    "status": "passed",
+    "durationMs": 17303,
+    "error": ""
+   },
+   "admin|sales|business|Credit order, overdue customer: overdue + credit limit approval, invoice and cash receipt|2. gating: Confirm is blocked and the overdue details are viewable": {
+    "status": "passed",
+    "durationMs": 7380,
+    "error": ""
+   },
+   "admin|sales|business|Credit order, overdue customer: overdue + credit limit approval, invoice and cash receipt|3. approvals: overdue + credit limit approvals, then confirm → Sales Order": {
+    "status": "passed",
+    "durationMs": 19415,
+    "error": ""
+   },
+   "admin|sales|business|Credit order, overdue customer: overdue + credit limit approval, invoice and cash receipt|4. delivery: validate → Done": {
+    "status": "passed",
+    "durationMs": 13363,
+    "error": ""
+   },
+   "admin|sales|business|Credit order, overdue customer: overdue + credit limit approval, invoice and cash receipt|5. invoice: create and confirm → Posted": {
+    "status": "passed",
+    "durationMs": 15956,
+    "error": ""
+   },
+   "admin|sales|business|Credit order, overdue customer: overdue + credit limit approval, invoice and cash receipt|6. payment: find the order in Sales Orders, open its invoice and register the full cash payment": {
+    "status": "passed",
+    "durationMs": 27636,
+    "error": ""
+   },
+   "admin|sales|business|Credit order, overdue customer: overdue + credit limit approval, invoice and cash receipt|7. trace: payment → Sales Orders smart button leads back to 1 source order": {
+    "status": "passed",
+    "durationMs": 8362,
+    "error": ""
+   },
+   "admin|sales|business|Sales credit order with serial product|precondition: credit customer is set to Credit and has no overdue invoices": {
+    "status": "failed",
+    "durationMs": 7797,
+    "error": "Error: DIDULA MOTORES has overdue invoices — choose another customer (CREDIT_CUSTOMER)"
+   },
+   "admin|sales|business|Sales credit order with serial product|1. quotation: Credit order, serial product, Payment Terms 14 Days": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Sales credit order with serial product|2. confirm: no approval needed, quotation becomes a Sales Order": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Sales credit order with serial product|3. delivery: new serial number, validate → Done": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Sales credit order with serial product|4. invoice: posted, keeps 14 Days, due 14 days after the invoice date": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Sales credit order with serial product|5. payment day: come back through the Sales app, register the payment → IN PAYMENT": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Sales Cash & Credit flows by Customer Group|walk Cash and Credit flow for every Customer Group and collect bugs": {
+    "status": "passed",
+    "durationMs": 3020860,
+    "error": ""
+   },
+   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|1. quotation: Cash order with a high discount line": {
+    "status": "passed",
+    "durationMs": 22173,
+    "error": ""
+   },
+   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|2. approval: Request Over Commission Approval, approve, then confirm → Sales Order": {
+    "status": "passed",
+    "durationMs": 22558,
+    "error": ""
+   },
+   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|3. delivery: validate → Done": {
+    "status": "passed",
+    "durationMs": 16269,
+    "error": ""
+   },
+   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|4. invoice: create and confirm → Posted": {
+    "status": "passed",
+    "durationMs": 13026,
+    "error": ""
+   },
+   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|5. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
+    "status": "passed",
+    "durationMs": 21026,
+    "error": ""
+   },
+   "admin|sales|business|High discount cash sales order: over-commission approval, invoice and receipt|6. trace: payment → Sales Orders smart button leads back to the order": {
+    "status": "passed",
+    "durationMs": 8696,
+    "error": ""
+   },
+   "admin|sales|business|Cash order with profit margin control: margin approval, invoice and cash receipt|1. quotation: Cash order, Immediate Payment, margin shown on the form": {
+    "status": "passed",
+    "durationMs": 21362,
+    "error": ""
+   },
+   "admin|sales|business|Cash order with profit margin control: margin approval, invoice and cash receipt|2. gating: Confirm hidden; \"Insufficient Margin Details\" opens a modal and closes": {
+    "status": "skipped",
+    "durationMs": 12671,
+    "error": ""
+   },
+   "admin|sales|business|Cash order with profit margin control: margin approval, invoice and cash receipt|3. approval: Request Insufficient Margin Approval, approve, then confirm → Sales Order": {
+    "status": "passed",
+    "durationMs": 9819,
+    "error": ""
+   },
+   "admin|sales|business|Cash order with profit margin control: margin approval, invoice and cash receipt|4. delivery: validate → Done": {
+    "status": "passed",
+    "durationMs": 14546,
+    "error": ""
+   },
+   "admin|sales|business|Cash order with profit margin control: margin approval, invoice and cash receipt|5. invoice: create and confirm → Posted": {
+    "status": "passed",
+    "durationMs": 11118,
+    "error": ""
+   },
+   "admin|sales|business|Cash order with profit margin control: margin approval, invoice and cash receipt|6. payment: register the full cash payment on the invoice": {
+    "status": "passed",
+    "durationMs": 13414,
+    "error": ""
+   },
+   "admin|sales|business|Cash order with profit margin control: margin approval, invoice and cash receipt|7. trace: payment → Sales Orders → order → Invoices smart button → invoice": {
+    "status": "passed",
+    "durationMs": 11895,
+    "error": ""
+   },
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|1. quotation: Credit order with 14 Days payment terms": {
+    "status": "passed",
+    "durationMs": 20273,
+    "error": ""
+   },
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|2. approval: Request Overdue Approval, approve, then confirm → Sales Order": {
+    "status": "failed",
+    "durationMs": 23975,
+    "error": "Error: Invalid Operation: No rule has been found to replenish '[02BB 023] BALL BEARING 6202-2RS' in False. Verify the routes configuration on the product."
+   },
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|3. delivery: validate → Done": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|4. invoice: create and confirm → Posted": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|5. payment: find the order in Sales Orders, open its invoice and register the cash payment": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Overdue credit sales order: approval, invoice and cash receipt|6. trace: payment → Sales Orders smart button leads back to the order": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Sales quotation calculations|line, untaxed and total amounts follow the quantity × price arithmetic": {
+    "status": "passed",
+    "durationMs": 26889,
+    "error": ""
+   },
+   "admin|sales|business|Sales return of a cash order|1. quotation: Cash order for a Sales quotation": {
+    "status": "passed",
+    "durationMs": 18275,
+    "error": ""
+   },
+   "admin|sales|business|Sales return of a cash order|2. confirm: quotation becomes a Sales Order": {
+    "status": "passed",
+    "durationMs": 9592,
+    "error": ""
+   },
+   "admin|sales|business|Sales return of a cash order|3. delivery: validate → Done": {
+    "status": "passed",
+    "durationMs": 14529,
+    "error": ""
+   },
+   "admin|sales|business|Sales return of a cash order|4. invoice: create and confirm → Posted": {
+    "status": "passed",
+    "durationMs": 11202,
+    "error": ""
+   },
+   "admin|sales|business|Sales return of a cash order|5. credit note: reverse with a reason, approval, confirm": {
+    "status": "passed",
+    "durationMs": 17600,
+    "error": ""
+   },
+   "admin|sales|business|Sales return of a cash order|6. original invoice: reset to draft and confirm again (when offered)": {
+    "status": "passed",
+    "durationMs": 12543,
+    "error": ""
+   },
+   "admin|sales|business|Sales return of a cash order|7. advance payment on the sales order, then the Payments smart button": {
+    "status": "failed",
+    "durationMs": 30984,
+    "error": "Error: expect(locator).toContainText(expected) failed"
+   },
+   "admin|sales|business|Sales return and re-invoice of a cash order|1. quotation: Cash order for a Sales quotation": {
+    "status": "passed",
+    "durationMs": 20885,
+    "error": ""
+   },
+   "admin|sales|business|Sales return and re-invoice of a cash order|2. confirm: quotation becomes a Sales Order": {
+    "status": "passed",
+    "durationMs": 22849,
+    "error": ""
+   },
+   "admin|sales|business|Sales return and re-invoice of a cash order|3. delivery: validate → Done": {
+    "status": "passed",
+    "durationMs": 27515,
+    "error": ""
+   },
+   "admin|sales|business|Sales return and re-invoice of a cash order|4. invoice: create and confirm → Posted": {
+    "status": "failed",
+    "durationMs": 47968,
+    "error": "Error: The invoice stayed in Draft: Confirm was not available. Header buttons: Confirm | Preview | Cancel | Posted | Draft. A \"View Bank Guarantee Validity\" button means the customer has a mandatory Bank Guarantee that is not valid."
+   },
+   "admin|sales|business|Sales return and re-invoice of a cash order|5. reverse: Credit Note wizard → \"Reverse and Create Invoice\" gives a new draft invoice": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Sales return and re-invoice of a cash order|6. re-invoice: confirm the new invoice and register the cash payment": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|business|Sales return and re-invoice of a cash order|7. credit note: open it from the order's Invoices list, request approval and approve": {
+    "status": "skipped",
+    "durationMs": 0,
+    "error": ""
+   },
+   "admin|sales|validations|Sales quotation validations › Cash quotation: required fields|blank Customer cannot be saved (Cash)": {
+    "status": "passed",
+    "durationMs": 25021,
+    "error": ""
+   },
+   "admin|sales|validations|Sales quotation validations › Cash quotation: required fields|blank Order Payment Type cannot be saved (Cash)": {
+    "status": "passed",
+    "durationMs": 21595,
+    "error": ""
+   },
+   "admin|sales|validations|Sales quotation validations › Cash quotation: required fields|blank Quotation Type cannot be saved (Cash)": {
+    "status": "passed",
+    "durationMs": 20123,
+    "error": ""
+   },
+   "admin|sales|validations|Sales quotation validations › Cash quotation: required fields|blank Payment Terms cannot be saved (Cash)": {
+    "status": "passed",
+    "durationMs": 24499,
+    "error": ""
+   },
+   "admin|sales|validations|Sales quotation validations › Cash quotation: required fields|blank Salesperson cannot be saved (Cash)": {
+    "status": "passed",
+    "durationMs": 28112,
+    "error": ""
+   },
+   "admin|sales|validations|Sales quotation validations › Cash quotation: required fields|blank Sales Team cannot be saved (Cash)": {
+    "status": "passed",
+    "durationMs": 25465,
+    "error": ""
+   },
+   "admin|sales|validations|Sales quotation validations › Cash quotation: required fields|blank Warehouse cannot be saved (Cash)": {
+    "status": "passed",
+    "durationMs": 20605,
+    "error": ""
+   },
+   "admin|sales|validations|Sales quotation validations › Credit quotation: required fields|blank Customer cannot be saved (Credit)": {
+    "status": "passed",
+    "durationMs": 19265,
+    "error": ""
+   },
+   "admin|sales|validations|Sales quotation validations › Credit quotation: required fields|blank Order Payment Type cannot be saved (Credit)": {
+    "status": "passed",
+    "durationMs": 18179,
+    "error": ""
+   },
+   "admin|sales|validations|Sales quotation validations › Credit quotation: required fields|blank Payment Terms cannot be saved (Credit)": {
+    "status": "passed",
+    "durationMs": 18596,
+    "error": ""
+   },
+   "admin|sales|validations|Sales quotation validations › order lines: confirm blocked for invalid lines|quotation with zero quantity cannot be confirmed": {
+    "status": "passed",
+    "durationMs": 18576,
+    "error": ""
+   },
+   "admin|sales|validations|Sales quotation validations › order lines: confirm blocked for invalid lines|quotation with zero unit price cannot be confirmed": {
+    "status": "passed",
+    "durationMs": 21197,
     "error": ""
    }
   }

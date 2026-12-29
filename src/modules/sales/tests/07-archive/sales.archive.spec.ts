@@ -13,6 +13,7 @@ import { test, expect } from '../../../../core/fixtures/index';
 import type { OdooRPC } from '../../../../core/api/OdooRPC';
 import { uniqueName } from '../../../../core/utils/RandomDataGenerator';
 import { COMPANY } from '../../flows/flowHelpers';
+import { nameMapper } from '../../flows/fieldNames';
 
 interface Kind {
   label: string;
@@ -27,10 +28,11 @@ const KINDS: Kind[] = [
     model: 'res.partner',
     values: async (rpc, name) => {
       const [co] = await rpc.searchRead<{ id: number }>('res.company', [['name', '=', COMPANY]], ['id'], { limit: 1 });
-      const groups = await rpc.searchRead<{ id: number; x_studio_company_id: [number, string] | false }>(
-        'x_customer_group', [['x_active', '=', true]], ['x_studio_company_id'], { order: 'id' });
-      const group = groups.find(g => g.x_studio_company_id && co && g.x_studio_company_id[0] === co.id);
-      return { name, customer_rank: 1, x_studio_payment_method: 'Cash', ...(group ? { x_studio_customer_group: group.id } : {}) };
+      const m = await nameMapper(rpc);
+      const groups = await rpc.searchRead<Record<string, unknown>>(
+        m('x_customer_group'), [[m('x_active'), '=', true]], [m('x_studio_company_id')], { order: 'id' });
+      const group = groups.find(g => { const c = g[m('x_studio_company_id')]; return Array.isArray(c) && !!co && c[0] === co.id; });
+      return { name, customer_rank: 1, [m('x_studio_payment_method')]: 'Cash', ...(group ? { [m('x_studio_customer_group')]: group.id } : {}) };
     },
   },
   { label: 'product', model: 'product.template', values: async (_r, name) => ({ name }) },

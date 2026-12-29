@@ -8,37 +8,37 @@
         "si_LK": "Cash Sales Order - Serial",
         "ta_IN": "Cash Sales Order - Serial"
       },
-      "description": "Step-by-step guide to selling a serial-number product to a cash customer: create the quotation, confirm it, give the unit its own serial number on the delivery, validate the delivery, invoice the customer and record the cash payment. Before you start: you need access to the Sales app, an existing cash customer, and a product that is tracked by serial number (this guide uses [27PM LJ20] EY20KP PUMP SHAFT ENGINE). A serial number is a unique code that identifies one single unit (like a chassis number), so every unit you deliver needs its own, and it must not be used twice. In every screenshot the red box shows exactly what to click or fill in.",
+      "description": "New Sales Order (with serial number product)",
       "description_i18n": {
-        "en_US": "Step-by-step guide to selling a serial-number product to a cash customer: create the quotation, confirm it, give the unit its own serial number on the delivery, validate the delivery, invoice the customer and record the cash payment. Before you start: you need access to the Sales app, an existing cash customer, and a product that is tracked by serial number (this guide uses [27PM LJ20] EY20KP PUMP SHAFT ENGINE). A serial number is a unique code that identifies one single unit (like a chassis number), so every unit you deliver needs its own, and it must not be used twice. In every screenshot the red box shows exactly what to click or fill in.",
-        "si_LK": "Step-by-step guide to selling a serial-number product to a cash customer: create the quotation, confirm it, give the unit its own serial number on the delivery, validate the delivery, invoice the customer and record the cash payment. Before you start: you need access to the Sales app, an existing cash customer, and a product that is tracked by serial number (this guide uses [27PM LJ20] EY20KP PUMP SHAFT ENGINE). A serial number is a unique code that identifies one single unit (like a chassis number), so every unit you deliver needs its own, and it must not be used twice. In every screenshot the red box shows exactly what to click or fill in.",
-        "ta_IN": "Step-by-step guide to selling a serial-number product to a cash customer: create the quotation, confirm it, give the unit its own serial number on the delivery, validate the delivery, invoice the customer and record the cash payment. Before you start: you need access to the Sales app, an existing cash customer, and a product that is tracked by serial number (this guide uses [27PM LJ20] EY20KP PUMP SHAFT ENGINE). A serial number is a unique code that identifies one single unit (like a chassis number), so every unit you deliver needs its own, and it must not be used twice. In every screenshot the red box shows exactly what to click or fill in."
+        "en_US": "New Sales Order (with serial number product)",
+        "si_LK": "New Sales Order (with serial number product)",
+        "ta_IN": "New Sales Order (with serial number product)"
       },
       "steps": [
         {
           "sequence": 10,
-          "title": "Open the Sales app from the Odoo home screen to start a new sale",
+          "title": "",
           "title_i18n": {
-            "en_US": "Open the Sales app from the Odoo home screen to start a new sale",
-            "si_LK": "Open the Sales app from the Odoo home screen to start a new sale",
-            "ta_IN": "Open the Sales app from the Odoo home screen to start a new sale"
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
           },
           "trigger": "[data-menu-xmlid=\"sale.sale_menu_root\"]",
-          "content": "Log in to Odoo. On the home screen you will see a grid of app icons. Find the **Sales** icon (red box) and click it. The Sales app opens and its menu appears across the top of the screen.",
+          "content": "Click the sales module",
           "content_i18n": {
-            "en_US": "Log in to Odoo. On the home screen you will see a grid of app icons. Find the **Sales** icon (red box) and click it. The Sales app opens and its menu appears across the top of the screen.",
-            "si_LK": "Log in to Odoo. On the home screen you will see a grid of app icons. Find the **Sales** icon (red box) and click it. The Sales app opens and its menu appears across the top of the screen.",
-            "ta_IN": "Log in to Odoo. On the home screen you will see a grid of app icons. Find the **Sales** icon (red box) and click it. The Sales app opens and its menu appears across the top of the screen."
+            "en_US": "Click the sales module",
+            "si_LK": "Click the sales module",
+            "ta_IN": "Click the sales module"
           },
           "position": "bottom",
           "run": "click",
           "is_check": false,
           "validation_type": "none",
-          "description": "Why: every sale starts in the Sales app. Check: you see the menu Orders, To Invoice, Products, Reporting, Configuration. Watch out: if the Sales icon is missing, your user has no Sales access, so ask your administrator.",
+          "description": "",
           "description_i18n": {
-            "en_US": "Why: every sale starts in the Sales app. Check: you see the menu Orders, To Invoice, Products, Reporting, Configuration. Watch out: if the Sales icon is missing, your user has no Sales access, so ask your administrator.",
-            "si_LK": "Why: every sale starts in the Sales app. Check: you see the menu Orders, To Invoice, Products, Reporting, Configuration. Watch out: if the Sales icon is missing, your user has no Sales access, so ask your administrator.",
-            "ta_IN": "Why: every sale starts in the Sales app. Check: you see the menu Orders, To Invoice, Products, Reporting, Configuration. Watch out: if the Sales icon is missing, your user has no Sales access, so ask your administrator."
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
           },
           "validation_regex": "",
           "validation_message": "",
@@ -50,28 +50,28 @@
         },
         {
           "sequence": 20,
-          "title": "Click Orders in the top menu to see the order options",
+          "title": "Orders",
           "title_i18n": {
-            "en_US": "Click Orders in the top menu to see the order options",
-            "si_LK": "Click Orders in the top menu to see the order options",
-            "ta_IN": "Click Orders in the top menu to see the order options"
+            "en_US": "Orders",
+            "si_LK": "Orders",
+            "ta_IN": "Orders"
           },
           "trigger": "[data-menu-xmlid=\"sale.sale_order_menu\"]",
-          "content": "Look at the menu bar at the top of the screen. Click **Orders**. A small dropdown opens just below it.",
+          "content": "Click the Orders",
           "content_i18n": {
-            "en_US": "Look at the menu bar at the top of the screen. Click **Orders**. A small dropdown opens just below it.",
-            "si_LK": "Look at the menu bar at the top of the screen. Click **Orders**. A small dropdown opens just below it.",
-            "ta_IN": "Look at the menu bar at the top of the screen. Click **Orders**. A small dropdown opens just below it."
+            "en_US": "Click the Orders",
+            "si_LK": "Click the Orders",
+            "ta_IN": "Click the Orders"
           },
           "position": "bottom",
           "run": "click",
           "is_check": false,
           "validation_type": "none",
-          "description": "Why: the Orders menu groups quotations and sales orders together. Check: the dropdown lists Quotations.",
+          "description": "",
           "description_i18n": {
-            "en_US": "Why: the Orders menu groups quotations and sales orders together. Check: the dropdown lists Quotations.",
-            "si_LK": "Why: the Orders menu groups quotations and sales orders together. Check: the dropdown lists Quotations.",
-            "ta_IN": "Why: the Orders menu groups quotations and sales orders together. Check: the dropdown lists Quotations."
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
           },
           "validation_regex": "",
           "validation_message": "",
@@ -83,28 +83,28 @@
         },
         {
           "sequence": 30,
-          "title": "Click Quotations to open the list of existing quotations",
+          "title": "Quotations",
           "title_i18n": {
-            "en_US": "Click Quotations to open the list of existing quotations",
-            "si_LK": "Click Quotations to open the list of existing quotations",
-            "ta_IN": "Click Quotations to open the list of existing quotations"
+            "en_US": "Quotations",
+            "si_LK": "Quotations",
+            "ta_IN": "Quotations"
           },
           "trigger": "[data-menu-xmlid=\"sale.menu_sale_quotations\"]",
-          "content": "In the dropdown, click **Quotations**. A list opens with the quotations that already exist, showing the customer, the date and the status of each one.",
+          "content": "Click the Quotations",
           "content_i18n": {
-            "en_US": "In the dropdown, click **Quotations**. A list opens with the quotations that already exist, showing the customer, the date and the status of each one.",
-            "si_LK": "In the dropdown, click **Quotations**. A list opens with the quotations that already exist, showing the customer, the date and the status of each one.",
-            "ta_IN": "In the dropdown, click **Quotations**. A list opens with the quotations that already exist, showing the customer, the date and the status of each one."
+            "en_US": "Click the Quotations",
+            "si_LK": "Click the Quotations",
+            "ta_IN": "Click the Quotations"
           },
           "position": "bottom",
           "run": "click",
           "is_check": false,
           "validation_type": "none",
-          "description": "Why: a quotation is the draft of a sale. It only becomes a Sales Order when you click Confirm. Check: you see a list with a **New** button at the top left.",
+          "description": "",
           "description_i18n": {
-            "en_US": "Why: a quotation is the draft of a sale. It only becomes a Sales Order when you click Confirm. Check: you see a list with a **New** button at the top left.",
-            "si_LK": "Why: a quotation is the draft of a sale. It only becomes a Sales Order when you click Confirm. Check: you see a list with a **New** button at the top left.",
-            "ta_IN": "Why: a quotation is the draft of a sale. It only becomes a Sales Order when you click Confirm. Check: you see a list with a **New** button at the top left."
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
           },
           "validation_regex": "",
           "validation_message": "",
@@ -116,28 +116,28 @@
         },
         {
           "sequence": 40,
-          "title": "Click New to start a blank quotation",
+          "title": "New",
           "title_i18n": {
-            "en_US": "Click New to start a blank quotation",
-            "si_LK": "Click New to start a blank quotation",
-            "ta_IN": "Click New to start a blank quotation"
+            "en_US": "New",
+            "si_LK": "New",
+            "ta_IN": "New"
           },
           "trigger": "div.d-xl-inline-flex.gap-1 > button.btn.btn-primary",
-          "content": "At the top left of the list, click the purple **New** button. A blank quotation form opens.",
+          "content": "Click the new button",
           "content_i18n": {
-            "en_US": "At the top left of the list, click the purple **New** button. A blank quotation form opens.",
-            "si_LK": "At the top left of the list, click the purple **New** button. A blank quotation form opens.",
-            "ta_IN": "At the top left of the list, click the purple **New** button. A blank quotation form opens."
+            "en_US": "Click the new button",
+            "si_LK": "Click the new button",
+            "ta_IN": "Click the new button"
           },
           "position": "bottom",
           "run": "click",
           "is_check": false,
           "validation_type": "none",
-          "description": "Check: the form shows the title \"New\" and empty fields such as Customer and Order Payment Type.",
+          "description": "",
           "description_i18n": {
-            "en_US": "Check: the form shows the title \"New\" and empty fields such as Customer and Order Payment Type.",
-            "si_LK": "Check: the form shows the title \"New\" and empty fields such as Customer and Order Payment Type.",
-            "ta_IN": "Check: the form shows the title \"New\" and empty fields such as Customer and Order Payment Type."
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
           },
           "validation_regex": "",
           "validation_message": "",
@@ -149,28 +149,28 @@
         },
         {
           "sequence": 50,
-          "title": "Click the Customer field and type the customer name to search for them",
+          "title": "",
           "title_i18n": {
-            "en_US": "Click the Customer field and type the customer name to search for them",
-            "si_LK": "Click the Customer field and type the customer name to search for them",
-            "ta_IN": "Click the Customer field and type the customer name to search for them"
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
           },
           "trigger": "div.o_cell.o_wrap_input > div.o_field_widget.o_required_modifier > div.o_field_many2one_selection > div.o_input_dropdown > div.o-autocomplete.dropdown > input.o-autocomplete--input.o_input",
-          "content": "On the form, find the **Customer** field near the top left. Click it and type the customer name, or part of it (in this example **abc**). A list of matching customers opens below the field.",
+          "content": "find a customer...",
           "content_i18n": {
-            "en_US": "On the form, find the **Customer** field near the top left. Click it and type the customer name, or part of it (in this example **abc**). A list of matching customers opens below the field.",
-            "si_LK": "On the form, find the **Customer** field near the top left. Click it and type the customer name, or part of it (in this example **abc**). A list of matching customers opens below the field.",
-            "ta_IN": "On the form, find the **Customer** field near the top left. Click it and type the customer name, or part of it (in this example **abc**). A list of matching customers opens below the field."
+            "en_US": "find a customer...",
+            "si_LK": "find a customer...",
+            "ta_IN": "find a customer..."
           },
           "position": "bottom",
-          "run": "edit",
+          "run": "click",
           "is_check": false,
           "validation_type": "none",
-          "description": "Why: Odoo needs a customer to price the order and to print the invoice. Tip: you can search by name, phone or code. Watch out: for a cash sale choose a cash customer; if the customer does not exist, create them first.",
+          "description": "",
           "description_i18n": {
-            "en_US": "Why: Odoo needs a customer to price the order and to print the invoice. Tip: you can search by name, phone or code. Watch out: for a cash sale choose a cash customer; if the customer does not exist, create them first.",
-            "si_LK": "Why: Odoo needs a customer to price the order and to print the invoice. Tip: you can search by name, phone or code. Watch out: for a cash sale choose a cash customer; if the customer does not exist, create them first.",
-            "ta_IN": "Why: Odoo needs a customer to price the order and to print the invoice. Tip: you can search by name, phone or code. Watch out: for a cash sale choose a cash customer; if the customer does not exist, create them first."
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
           },
           "validation_regex": "",
           "validation_message": "",
@@ -182,28 +182,28 @@
         },
         {
           "sequence": 60,
-          "title": "Select the correct customer from the search results",
+          "title": "abc",
           "title_i18n": {
-            "en_US": "Select the correct customer from the search results",
-            "si_LK": "Select the correct customer from the search results",
-            "ta_IN": "Select the correct customer from the search results"
+            "en_US": "abc",
+            "si_LK": "abc",
+            "ta_IN": "abc"
           },
-          "trigger": "#autocomplete_0_2",
-          "content": "Look through the list and click the correct customer (red box). The name now shows in the Customer field, and the Invoice Address and Delivery Address fill in by themselves.",
+          "trigger": "#autocomplete_0_1",
+          "content": "Select a customer",
           "content_i18n": {
-            "en_US": "Look through the list and click the correct customer (red box). The name now shows in the Customer field, and the Invoice Address and Delivery Address fill in by themselves.",
-            "si_LK": "Look through the list and click the correct customer (red box). The name now shows in the Customer field, and the Invoice Address and Delivery Address fill in by themselves.",
-            "ta_IN": "Look through the list and click the correct customer (red box). The name now shows in the Customer field, and the Invoice Address and Delivery Address fill in by themselves."
+            "en_US": "Select a customer",
+            "si_LK": "Select a customer",
+            "ta_IN": "Select a customer"
           },
           "position": "bottom",
           "run": "click",
           "is_check": false,
           "validation_type": "none",
-          "description": "Check: the customer name and address appear, and the Invoice Address and Delivery Address are filled. Wrong customer? Click the field again and choose another one before saving. Watch out: a cash customer cannot be changed to Credit later on this order.",
+          "description": "",
           "description_i18n": {
-            "en_US": "Check: the customer name and address appear, and the Invoice Address and Delivery Address are filled. Wrong customer? Click the field again and choose another one before saving. Watch out: a cash customer cannot be changed to Credit later on this order.",
-            "si_LK": "Check: the customer name and address appear, and the Invoice Address and Delivery Address are filled. Wrong customer? Click the field again and choose another one before saving. Watch out: a cash customer cannot be changed to Credit later on this order.",
-            "ta_IN": "Check: the customer name and address appear, and the Invoice Address and Delivery Address are filled. Wrong customer? Click the field again and choose another one before saving. Watch out: a cash customer cannot be changed to Credit later on this order."
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
           },
           "validation_regex": "",
           "validation_message": "",
@@ -215,28 +215,28 @@
         },
         {
           "sequence": 70,
-          "title": "Set Order Payment Type to Cash because the customer pays immediately",
+          "title": "Cash Credit",
           "title_i18n": {
-            "en_US": "Set Order Payment Type to Cash because the customer pays immediately",
-            "si_LK": "Set Order Payment Type to Cash because the customer pays immediately",
-            "ta_IN": "Set Order Payment Type to Cash because the customer pays immediately"
+            "en_US": "Cash Credit",
+            "si_LK": "Cash Credit",
+            "ta_IN": "Cash Credit"
           },
-          "trigger": "#x_studio_order_payment_method_0",
-          "content": "Find **Order Payment Type** on the right side of the form and choose **Cash** from the dropdown.",
+          "trigger": "#order_payment_method_0",
+          "content": "Select the Cash",
           "content_i18n": {
-            "en_US": "Find **Order Payment Type** on the right side of the form and choose **Cash** from the dropdown.",
-            "si_LK": "Find **Order Payment Type** on the right side of the form and choose **Cash** from the dropdown.",
-            "ta_IN": "Find **Order Payment Type** on the right side of the form and choose **Cash** from the dropdown."
+            "en_US": "Select the Cash",
+            "si_LK": "Select the Cash",
+            "ta_IN": "Select the Cash"
           },
           "position": "bottom",
           "run": "select",
           "is_check": false,
           "validation_type": "none",
-          "description": "Why: this tells Odoo the customer pays at once, not later on credit. Cash orders normally need no approval. Check: the field shows \"Cash\".",
+          "description": "",
           "description_i18n": {
-            "en_US": "Why: this tells Odoo the customer pays at once, not later on credit. Cash orders normally need no approval. Check: the field shows \"Cash\".",
-            "si_LK": "Why: this tells Odoo the customer pays at once, not later on credit. Cash orders normally need no approval. Check: the field shows \"Cash\".",
-            "ta_IN": "Why: this tells Odoo the customer pays at once, not later on credit. Cash orders normally need no approval. Check: the field shows \"Cash\"."
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
           },
           "validation_regex": "",
           "validation_message": "",
@@ -248,28 +248,28 @@
         },
         {
           "sequence": 80,
-          "title": "Set Quotation Type to Sales to mark this as a normal product sale",
+          "title": "Sales Project Repair",
           "title_i18n": {
-            "en_US": "Set Quotation Type to Sales to mark this as a normal product sale",
-            "si_LK": "Set Quotation Type to Sales to mark this as a normal product sale",
-            "ta_IN": "Set Quotation Type to Sales to mark this as a normal product sale"
+            "en_US": "Sales Project Repair",
+            "si_LK": "Sales Project Repair",
+            "ta_IN": "Sales Project Repair"
           },
-          "trigger": "#x_studio_quotation_type_0",
-          "content": "Just below, open **Quotation Type** and choose **Sales**.",
+          "trigger": "#quotation_type_0",
+          "content": "Select the sales",
           "content_i18n": {
-            "en_US": "Just below, open **Quotation Type** and choose **Sales**.",
-            "si_LK": "Just below, open **Quotation Type** and choose **Sales**.",
-            "ta_IN": "Just below, open **Quotation Type** and choose **Sales**."
+            "en_US": "Select the sales",
+            "si_LK": "Select the sales",
+            "ta_IN": "Select the sales"
           },
           "position": "bottom",
           "run": "select",
           "is_check": false,
           "validation_type": "none",
-          "description": "Check: the field shows \"Sales\". Watch out: Odoo will not let you save the quotation while this field is empty.",
+          "description": "",
           "description_i18n": {
-            "en_US": "Check: the field shows \"Sales\". Watch out: Odoo will not let you save the quotation while this field is empty.",
-            "si_LK": "Check: the field shows \"Sales\". Watch out: Odoo will not let you save the quotation while this field is empty.",
-            "ta_IN": "Check: the field shows \"Sales\". Watch out: Odoo will not let you save the quotation while this field is empty."
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
           },
           "validation_regex": "",
           "validation_message": "",
@@ -281,28 +281,28 @@
         },
         {
           "sequence": 90,
-          "title": "Click Add a product to add a new row to the order lines",
+          "title": "Add a product",
           "title_i18n": {
-            "en_US": "Click Add a product to add a new row to the order lines",
-            "si_LK": "Click Add a product to add a new row to the order lines",
-            "ta_IN": "Click Add a product to add a new row to the order lines"
+            "en_US": "Add a product",
+            "si_LK": "Add a product",
+            "ta_IN": "Add a product"
           },
           "trigger": "td.o_field_x2many_list_row_add > a:nth-of-type(1)",
-          "content": "Scroll down to the **Order Lines** tab at the bottom of the form and click **Add a product**. A new empty row appears.",
+          "content": "Click for dropdown box",
           "content_i18n": {
-            "en_US": "Scroll down to the **Order Lines** tab at the bottom of the form and click **Add a product**. A new empty row appears.",
-            "si_LK": "Scroll down to the **Order Lines** tab at the bottom of the form and click **Add a product**. A new empty row appears.",
-            "ta_IN": "Scroll down to the **Order Lines** tab at the bottom of the form and click **Add a product**. A new empty row appears."
+            "en_US": "Click for dropdown box",
+            "si_LK": "Click for dropdown box",
+            "ta_IN": "Click for dropdown box"
           },
           "position": "bottom",
           "run": "click",
           "is_check": false,
           "validation_type": "none",
-          "description": "Check: the new row is ready, with an empty Product cell.",
+          "description": "",
           "description_i18n": {
-            "en_US": "Check: the new row is ready, with an empty Product cell.",
-            "si_LK": "Check: the new row is ready, with an empty Product cell.",
-            "ta_IN": "Check: the new row is ready, with an empty Product cell."
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
           },
           "validation_regex": "",
           "validation_message": "",
@@ -314,28 +314,28 @@
         },
         {
           "sequence": 100,
-          "title": "Click the Product field on the new row to open the list of products",
+          "title": "",
           "title_i18n": {
-            "en_US": "Click the Product field on the new row to open the list of products",
-            "si_LK": "Click the Product field on the new row to open the list of products",
-            "ta_IN": "Click the Product field on the new row to open the list of products"
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
           },
           "trigger": "td.o_data_cell.cursor-pointer:nth-of-type(2) > div.o_field_widget.o_required_modifier > div.o_field_many2one_selection > div.o_input_dropdown > div.o-autocomplete.dropdown > input.o-autocomplete--input.o_input",
-          "content": "Click the **Product** cell of the new row. A short dropdown opens with the first few products and a **Search More...** option at the bottom.",
+          "content": "Find the JMC6 Product",
           "content_i18n": {
-            "en_US": "Click the **Product** cell of the new row. A short dropdown opens with the first few products and a **Search More...** option at the bottom.",
-            "si_LK": "Click the **Product** cell of the new row. A short dropdown opens with the first few products and a **Search More...** option at the bottom.",
-            "ta_IN": "Click the **Product** cell of the new row. A short dropdown opens with the first few products and a **Search More...** option at the bottom."
+            "en_US": "Find the JMC6 Product",
+            "si_LK": "Find the JMC6 Product",
+            "ta_IN": "Find the JMC6 Product"
           },
           "position": "bottom",
-          "run": "edit",
+          "run": "click",
           "is_check": false,
           "validation_type": "none",
-          "description": "Why: the dropdown only shows the first few products, so the product you want is usually not in it yet. Tip: you can also type a few letters of the product code straight into this cell.",
+          "description": "",
           "description_i18n": {
-            "en_US": "Why: the dropdown only shows the first few products, so the product you want is usually not in it yet. Tip: you can also type a few letters of the product code straight into this cell.",
-            "si_LK": "Why: the dropdown only shows the first few products, so the product you want is usually not in it yet. Tip: you can also type a few letters of the product code straight into this cell.",
-            "ta_IN": "Why: the dropdown only shows the first few products, so the product you want is usually not in it yet. Tip: you can also type a few letters of the product code straight into this cell."
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
           },
           "validation_regex": "",
           "validation_message": "",
@@ -347,28 +347,61 @@
         },
         {
           "sequence": 110,
-          "title": "Click Search More... to open the full product list",
+          "title": "[JMC6] Multi Chopper 6Hp (Tractor Type)",
           "title_i18n": {
-            "en_US": "Click Search More... to open the full product list",
-            "si_LK": "Click Search More... to open the full product list",
-            "ta_IN": "Click Search More... to open the full product list"
+            "en_US": "[JMC6] Multi Chopper 6Hp (Tractor Type)",
+            "si_LK": "[JMC6] Multi Chopper 6Hp (Tractor Type)",
+            "ta_IN": "[JMC6] Multi Chopper 6Hp (Tractor Type)"
           },
-          "trigger": "#autocomplete_0_8",
-          "content": "At the bottom of the dropdown, click **Search More...** (red box). A larger window opens with the complete product list and a search bar at the top.",
+          "trigger": "#autocomplete_0_1",
+          "content": "Click Serial number produuct",
           "content_i18n": {
-            "en_US": "At the bottom of the dropdown, click **Search More...** (red box). A larger window opens with the complete product list and a search bar at the top.",
-            "si_LK": "At the bottom of the dropdown, click **Search More...** (red box). A larger window opens with the complete product list and a search bar at the top.",
-            "ta_IN": "At the bottom of the dropdown, click **Search More...** (red box). A larger window opens with the complete product list and a search bar at the top."
+            "en_US": "Click Serial number produuct",
+            "si_LK": "Click Serial number produuct",
+            "ta_IN": "Click Serial number produuct"
           },
           "position": "bottom",
           "run": "click",
           "is_check": false,
           "validation_type": "none",
-          "description": "Check: the \"Search: Product\" window is open and shows many products.",
+          "description": "",
           "description_i18n": {
-            "en_US": "Check: the \"Search: Product\" window is open and shows many products.",
-            "si_LK": "Check: the \"Search: Product\" window is open and shows many products.",
-            "ta_IN": "Check: the \"Search: Product\" window is open and shows many products."
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
+          },
+          "validation_regex": "",
+          "validation_message": "",
+          "validation_message_i18n": {
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
+          }
+        },
+        {
+          "sequence": 120,
+          "title": "Other Info",
+          "title_i18n": {
+            "en_US": "Other Info",
+            "si_LK": "Other Info",
+            "ta_IN": "Other Info"
+          },
+          "trigger": "a[name=\"other_information\"]",
+          "content": "Click Other Inform",
+          "content_i18n": {
+            "en_US": "Click Other Inform",
+            "si_LK": "Click Other Inform",
+            "ta_IN": "Click Other Inform"
+          },
+          "position": "bottom",
+          "run": "click",
+          "is_check": false,
+          "validation_type": "none",
+          "description": "",
+          "description_i18n": {
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
           },
           "validation_regex": "",
           "validation_message": "",
@@ -380,28 +413,28 @@
         },
         {
           "sequence": 130,
-          "title": "Find and select the serial-number product",
+          "title": "90 Days",
           "title_i18n": {
-            "en_US": "Find and select the serial-number product",
-            "si_LK": "Find and select the serial-number product",
-            "ta_IN": "Find and select the serial-number product"
+            "en_US": "90 Days",
+            "si_LK": "90 Days",
+            "ta_IN": "90 Days"
           },
-          "trigger": "div.o_content > div.o_list_renderer.o_renderer > table.o_list_table.table > tbody.ui-sortable > tr.o_data_row.o_row_draggable:nth-of-type(1) > td.o_data_cell.cursor-pointer:nth-of-type(3)",
-          "content": "In the product window, find the row **[27PM LJ20] EY20KP (PETROL/KEROSENE) PUMP SHAFT ENGINE (LJ20)** and click it (red box). If you do not see it, type **EY20KP** in the search bar at the top of the window and press **Enter**; the list shrinks to the matching product. The window closes and the product appears on the order line.",
+          "trigger": "#payment_term_id_0",
+          "content": "Click Payment Terms",
           "content_i18n": {
-            "en_US": "In the product window, find the row **[27PM LJ20] EY20KP (PETROL/KEROSENE) PUMP SHAFT ENGINE (LJ20)** and click it (red box). If you do not see it, type **EY20KP** in the search bar at the top of the window and press **Enter**; the list shrinks to the matching product. The window closes and the product appears on the order line.",
-            "si_LK": "In the product window, find the row **[27PM LJ20] EY20KP (PETROL/KEROSENE) PUMP SHAFT ENGINE (LJ20)** and click it (red box). If you do not see it, type **EY20KP** in the search bar at the top of the window and press **Enter**; the list shrinks to the matching product. The window closes and the product appears on the order line.",
-            "ta_IN": "In the product window, find the row **[27PM LJ20] EY20KP (PETROL/KEROSENE) PUMP SHAFT ENGINE (LJ20)** and click it (red box). If you do not see it, type **EY20KP** in the search bar at the top of the window and press **Enter**; the list shrinks to the matching product. The window closes and the product appears on the order line."
+            "en_US": "Click Payment Terms",
+            "si_LK": "Click Payment Terms",
+            "ta_IN": "Click Payment Terms"
           },
           "position": "bottom",
           "run": "click",
           "is_check": false,
           "validation_type": "none",
-          "description": "Why: this product is tracked by serial number, so each unit needs its own serial number when you deliver it (steps 24 to 32). Tip: part of the name or code is enough in the search bar. Check: the order line shows the product, quantity 1 and a price.",
+          "description": "",
           "description_i18n": {
-            "en_US": "Why: this product is tracked by serial number, so each unit needs its own serial number when you deliver it (steps 24 to 32). Tip: part of the name or code is enough in the search bar. Check: the order line shows the product, quantity 1 and a price.",
-            "si_LK": "Why: this product is tracked by serial number, so each unit needs its own serial number when you deliver it (steps 24 to 32). Tip: part of the name or code is enough in the search bar. Check: the order line shows the product, quantity 1 and a price.",
-            "ta_IN": "Why: this product is tracked by serial number, so each unit needs its own serial number when you deliver it (steps 24 to 32). Tip: part of the name or code is enough in the search bar. Check: the order line shows the product, quantity 1 and a price."
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
           },
           "validation_regex": "",
           "validation_message": "",
@@ -413,28 +446,28 @@
         },
         {
           "sequence": 140,
-          "title": "Open the Other Info tab to fill in payment terms, sales team and warehouse",
+          "title": "Immediate Payment",
           "title_i18n": {
-            "en_US": "Open the Other Info tab to fill in payment terms, sales team and warehouse",
-            "si_LK": "Open the Other Info tab to fill in payment terms, sales team and warehouse",
-            "ta_IN": "Open the Other Info tab to fill in payment terms, sales team and warehouse"
+            "en_US": "Immediate Payment",
+            "si_LK": "Immediate Payment",
+            "ta_IN": "Immediate Payment"
           },
-          "trigger": "a[name=\"other_information\"]",
-          "content": "Click the **Other Info** tab (next to Order Lines). It holds the payment, delivery and sales team details of the order.",
+          "trigger": "#payment_term_id_0_0_0",
+          "content": "Click Immediate payment because cash order",
           "content_i18n": {
-            "en_US": "Click the **Other Info** tab (next to Order Lines). It holds the payment, delivery and sales team details of the order.",
-            "si_LK": "Click the **Other Info** tab (next to Order Lines). It holds the payment, delivery and sales team details of the order.",
-            "ta_IN": "Click the **Other Info** tab (next to Order Lines). It holds the payment, delivery and sales team details of the order."
+            "en_US": "Click Immediate payment because cash order",
+            "si_LK": "Click Immediate payment because cash order",
+            "ta_IN": "Click Immediate payment because cash order"
           },
           "position": "bottom",
           "run": "click",
           "is_check": false,
           "validation_type": "none",
-          "description": "Check: you see fields such as Payment Terms, Salesperson, Sales Team and Warehouse.",
+          "description": "",
           "description_i18n": {
-            "en_US": "Check: you see fields such as Payment Terms, Salesperson, Sales Team and Warehouse.",
-            "si_LK": "Check: you see fields such as Payment Terms, Salesperson, Sales Team and Warehouse.",
-            "ta_IN": "Check: you see fields such as Payment Terms, Salesperson, Sales Team and Warehouse."
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
           },
           "validation_regex": "",
           "validation_message": "",
@@ -446,28 +479,28 @@
         },
         {
           "sequence": 150,
-          "title": "Check the Payment Terms that Odoo filled in from the customer",
+          "title": "Colombo Sales Centre",
           "title_i18n": {
-            "en_US": "Check the Payment Terms that Odoo filled in from the customer",
-            "si_LK": "Check the Payment Terms that Odoo filled in from the customer",
-            "ta_IN": "Check the Payment Terms that Odoo filled in from the customer"
+            "en_US": "Colombo Sales Centre",
+            "si_LK": "Colombo Sales Centre",
+            "ta_IN": "Colombo Sales Centre"
           },
-          "trigger": "#payment_term_id_0",
-          "content": "When you selected the customer, Odoo **filled in the Payment Terms automatically** from that customer's record. Open the **Other Info** tab and look at the **Payment Terms** field (red box) to read the value. You can click the field to see the other payment terms in the dropdown.",
+          "trigger": "#team_id_0",
+          "content": "Click the Sales Team",
           "content_i18n": {
-            "en_US": "When you selected the customer, Odoo **filled in the Payment Terms automatically** from that customer's record. Open the **Other Info** tab and look at the **Payment Terms** field (red box) to read the value. You can click the field to see the other payment terms in the dropdown.",
-            "si_LK": "When you selected the customer, Odoo **filled in the Payment Terms automatically** from that customer's record. Open the **Other Info** tab and look at the **Payment Terms** field (red box) to read the value. You can click the field to see the other payment terms in the dropdown.",
-            "ta_IN": "When you selected the customer, Odoo **filled in the Payment Terms automatically** from that customer's record. Open the **Other Info** tab and look at the **Payment Terms** field (red box) to read the value. You can click the field to see the other payment terms in the dropdown."
+            "en_US": "Click the Sales Team",
+            "si_LK": "Click the Sales Team",
+            "ta_IN": "Click the Sales Team"
           },
           "position": "bottom",
           "run": "click",
           "is_check": false,
           "validation_type": "none",
-          "description": "Why: the payment terms decide the due date printed on the invoice. Double-check: for a cash sale the value must be **Immediate Payment**. If it shows something else (for example 30 Days), change it in the next step. Check: the field shows a payment term and the dropdown lists the alternatives.",
+          "description": "",
           "description_i18n": {
-            "en_US": "Why: the payment terms decide the due date printed on the invoice. Double-check: for a cash sale the value must be **Immediate Payment**. If it shows something else (for example 30 Days), change it in the next step. Check: the field shows a payment term and the dropdown lists the alternatives.",
-            "si_LK": "Why: the payment terms decide the due date printed on the invoice. Double-check: for a cash sale the value must be **Immediate Payment**. If it shows something else (for example 30 Days), change it in the next step. Check: the field shows a payment term and the dropdown lists the alternatives.",
-            "ta_IN": "Why: the payment terms decide the due date printed on the invoice. Double-check: for a cash sale the value must be **Immediate Payment**. If it shows something else (for example 30 Days), change it in the next step. Check: the field shows a payment term and the dropdown lists the alternatives."
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
           },
           "validation_regex": "",
           "validation_message": "",
@@ -479,28 +512,28 @@
         },
         {
           "sequence": 160,
-          "title": "If the Payment Terms is not Immediate Payment, select it",
+          "title": "Search More...",
           "title_i18n": {
-            "en_US": "If the Payment Terms is not Immediate Payment, select it",
-            "si_LK": "If the Payment Terms is not Immediate Payment, select it",
-            "ta_IN": "If the Payment Terms is not Immediate Payment, select it"
+            "en_US": "Search More...",
+            "si_LK": "Search More...",
+            "ta_IN": "Search More..."
           },
-          "trigger": "#payment_term_id_0_0_0",
-          "content": "If the field already shows **Immediate Payment**, there is nothing to change. Otherwise, click **Immediate Payment** (red box) in the dropdown.",
+          "trigger": "#team_id_0_0_8",
+          "content": "Click Search More",
           "content_i18n": {
-            "en_US": "If the field already shows **Immediate Payment**, there is nothing to change. Otherwise, click **Immediate Payment** (red box) in the dropdown.",
-            "si_LK": "If the field already shows **Immediate Payment**, there is nothing to change. Otherwise, click **Immediate Payment** (red box) in the dropdown.",
-            "ta_IN": "If the field already shows **Immediate Payment**, there is nothing to change. Otherwise, click **Immediate Payment** (red box) in the dropdown."
+            "en_US": "Click Search More",
+            "si_LK": "Click Search More",
+            "ta_IN": "Click Search More"
           },
           "position": "bottom",
           "run": "click",
           "is_check": false,
           "validation_type": "none",
-          "description": "Why: on a cash order the money is due at once, so the invoice must not get a later due date. Check: the field shows \"Immediate Payment\". Watch out: a wrong payment term gives the invoice a future due date.",
+          "description": "",
           "description_i18n": {
-            "en_US": "Why: on a cash order the money is due at once, so the invoice must not get a later due date. Check: the field shows \"Immediate Payment\". Watch out: a wrong payment term gives the invoice a future due date.",
-            "si_LK": "Why: on a cash order the money is due at once, so the invoice must not get a later due date. Check: the field shows \"Immediate Payment\". Watch out: a wrong payment term gives the invoice a future due date.",
-            "ta_IN": "Why: on a cash order the money is due at once, so the invoice must not get a later due date. Check: the field shows \"Immediate Payment\". Watch out: a wrong payment term gives the invoice a future due date."
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
           },
           "validation_regex": "",
           "validation_message": "",
@@ -512,28 +545,28 @@
         },
         {
           "sequence": 170,
-          "title": "Click the Sales Team field to choose the team making this sale",
+          "title": "Colombo Sales Centre",
           "title_i18n": {
-            "en_US": "Click the Sales Team field to choose the team making this sale",
-            "si_LK": "Click the Sales Team field to choose the team making this sale",
-            "ta_IN": "Click the Sales Team field to choose the team making this sale"
+            "en_US": "Colombo Sales Centre",
+            "si_LK": "Colombo Sales Centre",
+            "ta_IN": "Colombo Sales Centre"
           },
-          "trigger": "#team_id_0",
-          "content": "Click the **Sales Team** field. A dropdown opens with a few teams.",
+          "trigger": "tr.o_data_row.o_row_draggable:nth-of-type(7) > td.o_data_cell.cursor-pointer:nth-of-type(2)",
+          "content": "Click Colombo Sales Centre",
           "content_i18n": {
-            "en_US": "Click the **Sales Team** field. A dropdown opens with a few teams.",
-            "si_LK": "Click the **Sales Team** field. A dropdown opens with a few teams.",
-            "ta_IN": "Click the **Sales Team** field. A dropdown opens with a few teams."
+            "en_US": "Click Colombo Sales Centre",
+            "si_LK": "Click Colombo Sales Centre",
+            "ta_IN": "Click Colombo Sales Centre"
           },
           "position": "bottom",
           "run": "click",
           "is_check": false,
           "validation_type": "none",
-          "description": "Why: the sales team decides the sales reports the order is counted in and, here, also the delivery warehouse.",
+          "description": "",
           "description_i18n": {
-            "en_US": "Why: the sales team decides the sales reports the order is counted in and, here, also the delivery warehouse.",
-            "si_LK": "Why: the sales team decides the sales reports the order is counted in and, here, also the delivery warehouse.",
-            "ta_IN": "Why: the sales team decides the sales reports the order is counted in and, here, also the delivery warehouse."
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
           },
           "validation_regex": "",
           "validation_message": "",
@@ -545,28 +578,28 @@
         },
         {
           "sequence": 180,
-          "title": "Click Search More... to see every sales team",
+          "title": "Confirm",
           "title_i18n": {
-            "en_US": "Click Search More... to see every sales team",
-            "si_LK": "Click Search More... to see every sales team",
-            "ta_IN": "Click Search More... to see every sales team"
+            "en_US": "Confirm",
+            "si_LK": "Confirm",
+            "ta_IN": "Confirm"
           },
-          "trigger": "#team_id_0_0_8",
-          "content": "At the bottom of the dropdown, click **Search More...**. A window opens with the full list of sales teams.",
+          "trigger": "[data-hotkey=\"q\"]",
+          "content": "Click the confirm button",
           "content_i18n": {
-            "en_US": "At the bottom of the dropdown, click **Search More...**. A window opens with the full list of sales teams.",
-            "si_LK": "At the bottom of the dropdown, click **Search More...**. A window opens with the full list of sales teams.",
-            "ta_IN": "At the bottom of the dropdown, click **Search More...**. A window opens with the full list of sales teams."
+            "en_US": "Click the confirm button",
+            "si_LK": "Click the confirm button",
+            "ta_IN": "Click the confirm button"
           },
           "position": "bottom",
           "run": "click",
           "is_check": false,
           "validation_type": "none",
-          "description": "Check: the list of teams is shown. Tip: you can also type the team name directly in the field.",
+          "description": "",
           "description_i18n": {
-            "en_US": "Check: the list of teams is shown. Tip: you can also type the team name directly in the field.",
-            "si_LK": "Check: the list of teams is shown. Tip: you can also type the team name directly in the field.",
-            "ta_IN": "Check: the list of teams is shown. Tip: you can also type the team name directly in the field."
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
           },
           "validation_regex": "",
           "validation_message": "",
@@ -578,28 +611,28 @@
         },
         {
           "sequence": 190,
-          "title": "Select the Colombo Sales Centre team",
+          "title": "Delivery",
           "title_i18n": {
-            "en_US": "Select the Colombo Sales Centre team",
-            "si_LK": "Select the Colombo Sales Centre team",
-            "ta_IN": "Select the Colombo Sales Centre team"
+            "en_US": "Delivery",
+            "si_LK": "Delivery",
+            "ta_IN": "Delivery"
           },
-          "trigger": "tr.o_data_row.o_row_draggable:nth-of-type(6) > td.o_data_cell.cursor-pointer:nth-of-type(2)",
-          "content": "Click **Colombo Sales Centre** (red box). The window closes and the team appears in the field.",
+          "trigger": "button[name=\"action_view_delivery\"]",
+          "content": "Click Delivery Smart Button",
           "content_i18n": {
-            "en_US": "Click **Colombo Sales Centre** (red box). The window closes and the team appears in the field.",
-            "si_LK": "Click **Colombo Sales Centre** (red box). The window closes and the team appears in the field.",
-            "ta_IN": "Click **Colombo Sales Centre** (red box). The window closes and the team appears in the field."
+            "en_US": "Click Delivery Smart Button",
+            "si_LK": "Click Delivery Smart Button",
+            "ta_IN": "Click Delivery Smart Button"
           },
           "position": "bottom",
           "run": "click",
           "is_check": false,
           "validation_type": "none",
-          "description": "Check: the Sales Team field shows \"Colombo Sales Centre\". Odoo now also fills the Warehouse on its own.",
+          "description": "",
           "description_i18n": {
-            "en_US": "Check: the Sales Team field shows \"Colombo Sales Centre\". Odoo now also fills the Warehouse on its own.",
-            "si_LK": "Check: the Sales Team field shows \"Colombo Sales Centre\". Odoo now also fills the Warehouse on its own.",
-            "ta_IN": "Check: the Sales Team field shows \"Colombo Sales Centre\". Odoo now also fills the Warehouse on its own."
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
           },
           "validation_regex": "",
           "validation_message": "",
@@ -611,28 +644,28 @@
         },
         {
           "sequence": 200,
-          "title": "Check that the Warehouse is correct",
+          "title": "",
           "title_i18n": {
-            "en_US": "Check that the Warehouse is correct",
-            "si_LK": "Check that the Warehouse is correct",
-            "ta_IN": "Check that the Warehouse is correct"
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
           },
-          "trigger": "#warehouse_id_1",
-          "content": "Look at the **Warehouse** field in the Delivery section (red box). Odoo has already filled it in from the Sales Team: **JAM Warehouse Ekala- (JM-EK)**.",
+          "trigger": "button[name=\"Open Move\"]",
+          "content": "Click serial number add button",
           "content_i18n": {
-            "en_US": "Look at the **Warehouse** field in the Delivery section (red box). Odoo has already filled it in from the Sales Team: **JAM Warehouse Ekala- (JM-EK)**.",
-            "si_LK": "Look at the **Warehouse** field in the Delivery section (red box). Odoo has already filled it in from the Sales Team: **JAM Warehouse Ekala- (JM-EK)**.",
-            "ta_IN": "Look at the **Warehouse** field in the Delivery section (red box). Odoo has already filled it in from the Sales Team: **JAM Warehouse Ekala- (JM-EK)**."
+            "en_US": "Click serial number add button",
+            "si_LK": "Click serial number add button",
+            "ta_IN": "Click serial number add button"
           },
           "position": "bottom",
           "run": "click",
           "is_check": false,
           "validation_type": "none",
-          "description": "Why: the goods will be taken out of stock from this warehouse. Tip: if the field is empty, click it and use the next two steps to pick the warehouse.",
+          "description": "",
           "description_i18n": {
-            "en_US": "Why: the goods will be taken out of stock from this warehouse. Tip: if the field is empty, click it and use the next two steps to pick the warehouse.",
-            "si_LK": "Why: the goods will be taken out of stock from this warehouse. Tip: if the field is empty, click it and use the next two steps to pick the warehouse.",
-            "ta_IN": "Why: the goods will be taken out of stock from this warehouse. Tip: if the field is empty, click it and use the next two steps to pick the warehouse."
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
           },
           "validation_regex": "",
           "validation_message": "",
@@ -644,28 +677,28 @@
         },
         {
           "sequence": 210,
-          "title": "Only if the Warehouse is empty: click Search More...",
+          "title": "Save",
           "title_i18n": {
-            "en_US": "Only if the Warehouse is empty: click Search More...",
-            "si_LK": "Only if the Warehouse is empty: click Search More...",
-            "ta_IN": "Only if the Warehouse is empty: click Search More..."
+            "en_US": "Save",
+            "si_LK": "Save",
+            "ta_IN": "Save"
           },
-          "trigger": "#warehouse_id_1_0_8",
-          "content": "If the Warehouse field was empty, click it and choose **Search More...** at the bottom of the dropdown.",
+          "trigger": "footer.modal-footer.justify-content-around > button.btn.btn-primary",
+          "content": "Click Save Button",
           "content_i18n": {
-            "en_US": "If the Warehouse field was empty, click it and choose **Search More...** at the bottom of the dropdown.",
-            "si_LK": "If the Warehouse field was empty, click it and choose **Search More...** at the bottom of the dropdown.",
-            "ta_IN": "If the Warehouse field was empty, click it and choose **Search More...** at the bottom of the dropdown."
+            "en_US": "Click Save Button",
+            "si_LK": "Click Save Button",
+            "ta_IN": "Click Save Button"
           },
           "position": "bottom",
           "run": "click",
           "is_check": false,
           "validation_type": "none",
-          "description": "Check: a list of warehouses opens. In this example the Warehouse was already filled, so you can skip this step.",
+          "description": "",
           "description_i18n": {
-            "en_US": "Check: a list of warehouses opens. In this example the Warehouse was already filled, so you can skip this step.",
-            "si_LK": "Check: a list of warehouses opens. In this example the Warehouse was already filled, so you can skip this step.",
-            "ta_IN": "Check: a list of warehouses opens. In this example the Warehouse was already filled, so you can skip this step."
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
           },
           "validation_regex": "",
           "validation_message": "",
@@ -677,28 +710,28 @@
         },
         {
           "sequence": 220,
-          "title": "Confirm the delivery Warehouse (JAM Warehouse Ekala- (JM-EK))",
+          "title": "Validate",
           "title_i18n": {
-            "en_US": "Confirm the delivery Warehouse (JAM Warehouse Ekala- (JM-EK))",
-            "si_LK": "Confirm the delivery Warehouse (JAM Warehouse Ekala- (JM-EK))",
-            "ta_IN": "Confirm the delivery Warehouse (JAM Warehouse Ekala- (JM-EK))"
+            "en_US": "Validate",
+            "si_LK": "Validate",
+            "ta_IN": "Validate"
           },
-          "trigger": "tr.o_data_row.o_row_draggable:nth-of-type(4) > td.o_data_cell.cursor-pointer:nth-of-type(3)",
-          "content": "The **Warehouse** field is populated automatically from the Sales Team you selected, so in most cases no action is required. Verify that it reads **JAM Warehouse Ekala- (JM-EK)** (red box). Only if the field is empty, open it and select **JAM Warehouse Ekala- (JM-EK)** from the list.",
+          "trigger": "[data-hotkey=\"v\"]",
+          "content": "Check Validate",
           "content_i18n": {
-            "en_US": "The **Warehouse** field is populated automatically from the Sales Team you selected, so in most cases no action is required. Verify that it reads **JAM Warehouse Ekala- (JM-EK)** (red box). Only if the field is empty, open it and select **JAM Warehouse Ekala- (JM-EK)** from the list.",
-            "si_LK": "The **Warehouse** field is populated automatically from the Sales Team you selected, so in most cases no action is required. Verify that it reads **JAM Warehouse Ekala- (JM-EK)** (red box). Only if the field is empty, open it and select **JAM Warehouse Ekala- (JM-EK)** from the list.",
-            "ta_IN": "The **Warehouse** field is populated automatically from the Sales Team you selected, so in most cases no action is required. Verify that it reads **JAM Warehouse Ekala- (JM-EK)** (red box). Only if the field is empty, open it and select **JAM Warehouse Ekala- (JM-EK)** from the list."
+            "en_US": "Check Validate",
+            "si_LK": "Check Validate",
+            "ta_IN": "Check Validate"
           },
           "position": "bottom",
           "run": "click",
           "is_check": false,
           "validation_type": "none",
-          "description": "Why: the Warehouse determines which stock location the goods are reserved and picked from, and which delivery document (for example JM-EK/OUT/...) is created when the order is confirmed. Check: the Warehouse shows JAM Warehouse Ekala- (JM-EK). Watch out: a warehouse that does not hold the product may prevent Odoo from reserving the stock for the delivery.",
+          "description": "",
           "description_i18n": {
-            "en_US": "Why: the Warehouse determines which stock location the goods are reserved and picked from, and which delivery document (for example JM-EK/OUT/...) is created when the order is confirmed. Check: the Warehouse shows JAM Warehouse Ekala- (JM-EK). Watch out: a warehouse that does not hold the product may prevent Odoo from reserving the stock for the delivery.",
-            "si_LK": "Why: the Warehouse determines which stock location the goods are reserved and picked from, and which delivery document (for example JM-EK/OUT/...) is created when the order is confirmed. Check: the Warehouse shows JAM Warehouse Ekala- (JM-EK). Watch out: a warehouse that does not hold the product may prevent Odoo from reserving the stock for the delivery.",
-            "ta_IN": "Why: the Warehouse determines which stock location the goods are reserved and picked from, and which delivery document (for example JM-EK/OUT/...) is created when the order is confirmed. Check: the Warehouse shows JAM Warehouse Ekala- (JM-EK). Watch out: a warehouse that does not hold the product may prevent Odoo from reserving the stock for the delivery."
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
           },
           "validation_regex": "",
           "validation_message": "",
@@ -710,28 +743,28 @@
         },
         {
           "sequence": 230,
-          "title": "Click Confirm to turn the quotation into a Sales Order",
+          "title": "S01881",
           "title_i18n": {
-            "en_US": "Click Confirm to turn the quotation into a Sales Order",
-            "si_LK": "Click Confirm to turn the quotation into a Sales Order",
-            "ta_IN": "Click Confirm to turn the quotation into a Sales Order"
+            "en_US": "S01881",
+            "si_LK": "S01881",
+            "ta_IN": "S01881"
           },
-          "trigger": "[data-hotkey=\"q\"]",
-          "content": "At the top of the form, click the purple **Confirm** button (red box). Odoo saves the quotation and turns it into a confirmed Sales Order.",
+          "trigger": "[data-hotkey=\"b\"]",
+          "content": "Back to sales order",
           "content_i18n": {
-            "en_US": "At the top of the form, click the purple **Confirm** button (red box). Odoo saves the quotation and turns it into a confirmed Sales Order.",
-            "si_LK": "At the top of the form, click the purple **Confirm** button (red box). Odoo saves the quotation and turns it into a confirmed Sales Order.",
-            "ta_IN": "At the top of the form, click the purple **Confirm** button (red box). Odoo saves the quotation and turns it into a confirmed Sales Order."
+            "en_US": "Back to sales order",
+            "si_LK": "Back to sales order",
+            "ta_IN": "Back to sales order"
           },
           "position": "bottom",
           "run": "click",
           "is_check": false,
           "validation_type": "none",
-          "description": "Why: confirming makes the order official and creates the delivery that you will process next. Check: the status bar moves to \"Sales Order\", the number changes to S0..., and a **Delivery** button appears at the top.",
+          "description": "",
           "description_i18n": {
-            "en_US": "Why: confirming makes the order official and creates the delivery that you will process next. Check: the status bar moves to \"Sales Order\", the number changes to S0..., and a **Delivery** button appears at the top.",
-            "si_LK": "Why: confirming makes the order official and creates the delivery that you will process next. Check: the status bar moves to \"Sales Order\", the number changes to S0..., and a **Delivery** button appears at the top.",
-            "ta_IN": "Why: confirming makes the order official and creates the delivery that you will process next. Check: the status bar moves to \"Sales Order\", the number changes to S0..., and a **Delivery** button appears at the top."
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
           },
           "validation_regex": "",
           "validation_message": "",
@@ -743,28 +776,28 @@
         },
         {
           "sequence": 240,
-          "title": "Click the Delivery button to open the delivery",
+          "title": "Create Invoice",
           "title_i18n": {
-            "en_US": "Click the Delivery button to open the delivery",
-            "si_LK": "Click the Delivery button to open the delivery",
-            "ta_IN": "Click the Delivery button to open the delivery"
+            "en_US": "Create Invoice",
+            "si_LK": "Create Invoice",
+            "ta_IN": "Create Invoice"
           },
-          "trigger": "button[name=\"action_view_delivery\"]",
-          "content": "At the top of the order, click the **Delivery** smart button (red box). The delivery transfer opens, for example JM-EK/OUT/01060.",
+          "trigger": "[data-hotkey=\"q\"]",
+          "content": "Create Invoice",
           "content_i18n": {
-            "en_US": "At the top of the order, click the **Delivery** smart button (red box). The delivery transfer opens, for example JM-EK/OUT/01060.",
-            "si_LK": "At the top of the order, click the **Delivery** smart button (red box). The delivery transfer opens, for example JM-EK/OUT/01060.",
-            "ta_IN": "At the top of the order, click the **Delivery** smart button (red box). The delivery transfer opens, for example JM-EK/OUT/01060."
+            "en_US": "Create Invoice",
+            "si_LK": "Create Invoice",
+            "ta_IN": "Create Invoice"
           },
           "position": "bottom",
           "run": "click",
           "is_check": false,
           "validation_type": "none",
-          "description": "Why: the delivery is the document your warehouse uses to hand the goods to the customer. Check: you see the delivery with the product line and the status \"Waiting\".",
+          "description": "",
           "description_i18n": {
-            "en_US": "Why: the delivery is the document your warehouse uses to hand the goods to the customer. Check: you see the delivery with the product line and the status \"Waiting\".",
-            "si_LK": "Why: the delivery is the document your warehouse uses to hand the goods to the customer. Check: you see the delivery with the product line and the status \"Waiting\".",
-            "ta_IN": "Why: the delivery is the document your warehouse uses to hand the goods to the customer. Check: you see the delivery with the product line and the status \"Waiting\"."
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
           },
           "validation_regex": "",
           "validation_message": "",
@@ -776,28 +809,28 @@
         },
         {
           "sequence": 250,
-          "title": "Click the list icon on the product line to enter the serial number",
+          "title": "Confirm",
           "title_i18n": {
-            "en_US": "Click the list icon on the product line to enter the serial number",
-            "si_LK": "Click the list icon on the product line to enter the serial number",
-            "ta_IN": "Click the list icon on the product line to enter the serial number"
+            "en_US": "Confirm",
+            "si_LK": "Confirm",
+            "ta_IN": "Confirm"
           },
-          "trigger": "button[name=\"Open Move\"]",
-          "content": "On the product line in the Operations tab, click the small **list icon** at the right end of the line (red box). A window titled \"Open: Stock move\" opens.",
+          "trigger": "[data-hotkey=\"q\"]",
+          "content": "Click Confirm",
           "content_i18n": {
-            "en_US": "On the product line in the Operations tab, click the small **list icon** at the right end of the line (red box). A window titled \"Open: Stock move\" opens.",
-            "si_LK": "On the product line in the Operations tab, click the small **list icon** at the right end of the line (red box). A window titled \"Open: Stock move\" opens.",
-            "ta_IN": "On the product line in the Operations tab, click the small **list icon** at the right end of the line (red box). A window titled \"Open: Stock move\" opens."
+            "en_US": "Click Confirm",
+            "si_LK": "Click Confirm",
+            "ta_IN": "Click Confirm"
           },
           "position": "bottom",
           "run": "click",
           "is_check": false,
           "validation_type": "none",
-          "description": "Why: a serial-number product cannot be delivered until each unit has its serial number. This window is where you give it one. Check: the window shows the product, the Demand quantity and an **Add a line** link.",
+          "description": "",
           "description_i18n": {
-            "en_US": "Why: a serial-number product cannot be delivered until each unit has its serial number. This window is where you give it one. Check: the window shows the product, the Demand quantity and an **Add a line** link.",
-            "si_LK": "Why: a serial-number product cannot be delivered until each unit has its serial number. This window is where you give it one. Check: the window shows the product, the Demand quantity and an **Add a line** link.",
-            "ta_IN": "Why: a serial-number product cannot be delivered until each unit has its serial number. This window is where you give it one. Check: the window shows the product, the Demand quantity and an **Add a line** link."
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
           },
           "validation_regex": "",
           "validation_message": "",
@@ -809,94 +842,28 @@
         },
         {
           "sequence": 260,
-          "title": "Click Add a line to add a serial number",
+          "title": "Register Payment",
           "title_i18n": {
-            "en_US": "Click Add a line to add a serial number",
-            "si_LK": "Click Add a line to add a serial number",
-            "ta_IN": "Click Add a line to add a serial number"
+            "en_US": "Register Payment",
+            "si_LK": "Register Payment",
+            "ta_IN": "Register Payment"
           },
-          "trigger": "tr:nth-of-type(1) > td.o_field_x2many_list_row_add > a",
-          "content": "In that window, click **Add a line**. A second window lists the serial numbers that are already in stock, with a **New** button at the bottom.",
+          "trigger": "[data-hotkey=\"g\"]",
+          "content": "Click register payment",
           "content_i18n": {
-            "en_US": "In that window, click **Add a line**. A second window lists the serial numbers that are already in stock, with a **New** button at the bottom.",
-            "si_LK": "In that window, click **Add a line**. A second window lists the serial numbers that are already in stock, with a **New** button at the bottom.",
-            "ta_IN": "In that window, click **Add a line**. A second window lists the serial numbers that are already in stock, with a **New** button at the bottom."
+            "en_US": "Click register payment",
+            "si_LK": "Click register payment",
+            "ta_IN": "Click register payment"
           },
           "position": "bottom",
           "run": "click",
           "is_check": false,
           "validation_type": "none",
-          "description": "Tip: if the serial number you need is already in the list, you can simply select it. This guide creates a brand new one. Check: the \"Add line\" list is open.",
+          "description": "",
           "description_i18n": {
-            "en_US": "Tip: if the serial number you need is already in the list, you can simply select it. This guide creates a brand new one. Check: the \"Add line\" list is open.",
-            "si_LK": "Tip: if the serial number you need is already in the list, you can simply select it. This guide creates a brand new one. Check: the \"Add line\" list is open.",
-            "ta_IN": "Tip: if the serial number you need is already in the list, you can simply select it. This guide creates a brand new one. Check: the \"Add line\" list is open."
-          },
-          "validation_regex": "",
-          "validation_message": "",
-          "validation_message_i18n": {
             "en_US": "",
             "si_LK": "",
             "ta_IN": ""
-          }
-        },
-        {
-          "sequence": 270,
-          "title": "Click New to create a new serial number",
-          "title_i18n": {
-            "en_US": "Click New to create a new serial number",
-            "si_LK": "Click New to create a new serial number",
-            "ta_IN": "Click New to create a new serial number"
-          },
-          "trigger": ".modal-footer .o_create_button",
-          "content": "Click the purple **New** button at the bottom of the list. A small window titled \"Create Move Line\" opens.",
-          "content_i18n": {
-            "en_US": "Click the purple **New** button at the bottom of the list. A small window titled \"Create Move Line\" opens.",
-            "si_LK": "Click the purple **New** button at the bottom of the list. A small window titled \"Create Move Line\" opens.",
-            "ta_IN": "Click the purple **New** button at the bottom of the list. A small window titled \"Create Move Line\" opens."
-          },
-          "position": "bottom",
-          "run": "click",
-          "is_check": false,
-          "validation_type": "none",
-          "description": "Check: the window shows a **Lot/Serial Number** field and a yellow warning about negative stock. Do not worry about the warning: it simply says this serial number has no stock yet.",
-          "description_i18n": {
-            "en_US": "Check: the window shows a **Lot/Serial Number** field and a yellow warning about negative stock. Do not worry about the warning: it simply says this serial number has no stock yet.",
-            "si_LK": "Check: the window shows a **Lot/Serial Number** field and a yellow warning about negative stock. Do not worry about the warning: it simply says this serial number has no stock yet.",
-            "ta_IN": "Check: the window shows a **Lot/Serial Number** field and a yellow warning about negative stock. Do not worry about the warning: it simply says this serial number has no stock yet."
-          },
-          "validation_regex": "",
-          "validation_message": "",
-          "validation_message_i18n": {
-            "en_US": "",
-            "si_LK": "",
-            "ta_IN": ""
-          }
-        },
-        {
-          "sequence": 280,
-          "title": "Type the new serial number in the Lot/Serial Number field",
-          "title_i18n": {
-            "en_US": "Type the new serial number in the Lot/Serial Number field",
-            "si_LK": "Type the new serial number in the Lot/Serial Number field",
-            "ta_IN": "Type the new serial number in the Lot/Serial Number field"
-          },
-          "trigger": "#lot_id_0",
-          "content": "Click the **Lot/Serial Number** field and type the new serial number, for example **DOC12345**. A dropdown appears below with the option Create \"your serial number\".",
-          "content_i18n": {
-            "en_US": "Click the **Lot/Serial Number** field and type the new serial number, for example **DOC12345**. A dropdown appears below with the option Create \"your serial number\".",
-            "si_LK": "Click the **Lot/Serial Number** field and type the new serial number, for example **DOC12345**. A dropdown appears below with the option Create \"your serial number\".",
-            "ta_IN": "Click the **Lot/Serial Number** field and type the new serial number, for example **DOC12345**. A dropdown appears below with the option Create \"your serial number\"."
-          },
-          "position": "bottom",
-          "run": "click",
-          "is_check": false,
-          "validation_type": "none",
-          "description": "Tip: use the code that is written on the unit itself or on its label. Watch out: every serial number must be unique for the product. Odoo will not accept one that already exists.",
-          "description_i18n": {
-            "en_US": "Tip: use the code that is written on the unit itself or on its label. Watch out: every serial number must be unique for the product. Odoo will not accept one that already exists.",
-            "si_LK": "Tip: use the code that is written on the unit itself or on its label. Watch out: every serial number must be unique for the product. Odoo will not accept one that already exists.",
-            "ta_IN": "Tip: use the code that is written on the unit itself or on its label. Watch out: every serial number must be unique for the product. Odoo will not accept one that already exists."
           },
           "validation_regex": "",
           "validation_message": "",
@@ -908,28 +875,28 @@
         },
         {
           "sequence": 281,
-          "title": "Click Create to register the new serial number",
+          "title": "12345",
           "title_i18n": {
-            "en_US": "Click Create to register the new serial number",
-            "si_LK": "Click Create to register the new serial number",
-            "ta_IN": "Click Create to register the new serial number"
+            "en_US": "12345",
+            "si_LK": "12345",
+            "ta_IN": "12345"
           },
-          "trigger": "#lot_id_0_0_0",
-          "content": "In the dropdown, click **Create \"your serial number\"** (red box). Odoo creates the serial number and puts it in the field.",
+          "trigger": "#journal_id_0",
+          "content": "Click the bank",
           "content_i18n": {
-            "en_US": "In the dropdown, click **Create \"your serial number\"** (red box). Odoo creates the serial number and puts it in the field.",
-            "si_LK": "In the dropdown, click **Create \"your serial number\"** (red box). Odoo creates the serial number and puts it in the field.",
-            "ta_IN": "In the dropdown, click **Create \"your serial number\"** (red box). Odoo creates the serial number and puts it in the field."
+            "en_US": "Click the bank",
+            "si_LK": "Click the bank",
+            "ta_IN": "Click the bank"
           },
           "position": "bottom",
-          "run": "type",
+          "run": "click",
           "is_check": false,
           "validation_type": "none",
-          "description": "Check: the field now shows your serial number, with a small arrow icon at its right.",
+          "description": "",
           "description_i18n": {
-            "en_US": "Check: the field now shows your serial number, with a small arrow icon at its right.",
-            "si_LK": "Check: the field now shows your serial number, with a small arrow icon at its right.",
-            "ta_IN": "Check: the field now shows your serial number, with a small arrow icon at its right."
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
           },
           "validation_regex": "",
           "validation_message": "",
@@ -941,28 +908,28 @@
         },
         {
           "sequence": 282,
-          "title": "Check that the serial number is in the field",
+          "title": "Cash",
           "title_i18n": {
-            "en_US": "Check that the serial number is in the field",
-            "si_LK": "Check that the serial number is in the field",
-            "ta_IN": "Check that the serial number is in the field"
+            "en_US": "Cash",
+            "si_LK": "Cash",
+            "ta_IN": "Cash"
           },
-          "trigger": "#lot_id_0",
-          "content": "Look at the **Lot/Serial Number** field (red box). Your serial number is shown there. If it is not, press **Enter** to confirm it.",
+          "trigger": "#journal_id_0_0_5",
+          "content": "Select the Cash",
           "content_i18n": {
-            "en_US": "Look at the **Lot/Serial Number** field (red box). Your serial number is shown there. If it is not, press **Enter** to confirm it.",
-            "si_LK": "Look at the **Lot/Serial Number** field (red box). Your serial number is shown there. If it is not, press **Enter** to confirm it.",
-            "ta_IN": "Look at the **Lot/Serial Number** field (red box). Your serial number is shown there. If it is not, press **Enter** to confirm it."
+            "en_US": "Select the Cash",
+            "si_LK": "Select the Cash",
+            "ta_IN": "Select the Cash"
           },
           "position": "bottom",
-          "run": "press Enter",
+          "run": "click",
           "is_check": false,
           "validation_type": "none",
-          "description": "Check: the serial number is visible and the \"Save & Close\" button is available at the bottom.",
+          "description": "",
           "description_i18n": {
-            "en_US": "Check: the serial number is visible and the \"Save & Close\" button is available at the bottom.",
-            "si_LK": "Check: the serial number is visible and the \"Save & Close\" button is available at the bottom.",
-            "ta_IN": "Check: the serial number is visible and the \"Save & Close\" button is available at the bottom."
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
           },
           "validation_regex": "",
           "validation_message": "",
@@ -974,28 +941,28 @@
         },
         {
           "sequence": 283,
-          "title": "Click Save & Close to keep the serial number",
+          "title": "Create Payment",
           "title_i18n": {
-            "en_US": "Click Save & Close to keep the serial number",
-            "si_LK": "Click Save & Close to keep the serial number",
-            "ta_IN": "Click Save & Close to keep the serial number"
+            "en_US": "Create Payment",
+            "si_LK": "Create Payment",
+            "ta_IN": "Create Payment"
           },
-          "trigger": "div.o_form_buttons_edit.d-flex > button.btn.btn-primary",
-          "content": "Click **Save & Close** (red box) at the bottom of the small window. It closes and you return to the \"Open: Stock move\" window.",
+          "trigger": "[data-hotkey=\"q\"]",
+          "content": "Click create payment bank",
           "content_i18n": {
-            "en_US": "Click **Save & Close** (red box) at the bottom of the small window. It closes and you return to the \"Open: Stock move\" window.",
-            "si_LK": "Click **Save & Close** (red box) at the bottom of the small window. It closes and you return to the \"Open: Stock move\" window.",
-            "ta_IN": "Click **Save & Close** (red box) at the bottom of the small window. It closes and you return to the \"Open: Stock move\" window."
+            "en_US": "Click create payment bank",
+            "si_LK": "Click create payment bank",
+            "ta_IN": "Click create payment bank"
           },
           "position": "bottom",
           "run": "click",
           "is_check": false,
           "validation_type": "none",
-          "description": "Check: the Create Move Line window is gone and the stock move now lists a line with your serial number and quantity 1.",
+          "description": "",
           "description_i18n": {
-            "en_US": "Check: the Create Move Line window is gone and the stock move now lists a line with your serial number and quantity 1.",
-            "si_LK": "Check: the Create Move Line window is gone and the stock move now lists a line with your serial number and quantity 1.",
-            "ta_IN": "Check: the Create Move Line window is gone and the stock move now lists a line with your serial number and quantity 1."
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
           },
           "validation_regex": "",
           "validation_message": "",
@@ -1007,94 +974,28 @@
         },
         {
           "sequence": 284,
-          "title": "Click Save to attach the serial number to the delivery",
+          "title": "Sale Orders",
           "title_i18n": {
-            "en_US": "Click Save to attach the serial number to the delivery",
-            "si_LK": "Click Save to attach the serial number to the delivery",
-            "ta_IN": "Click Save to attach the serial number to the delivery"
+            "en_US": "Sale Orders",
+            "si_LK": "Sale Orders",
+            "ta_IN": "Sale Orders"
           },
-          "trigger": "footer.modal-footer.justify-content-around > button.btn.btn-primary",
-          "content": "In the \"Open: Stock move\" window, click **Save** (red box). The window closes and you are back on the delivery.",
+          "trigger": "button[name=\"action_view_source_sale_orders\"]",
+          "content": "Click Sales Order smart button",
           "content_i18n": {
-            "en_US": "In the \"Open: Stock move\" window, click **Save** (red box). The window closes and you are back on the delivery.",
-            "si_LK": "In the \"Open: Stock move\" window, click **Save** (red box). The window closes and you are back on the delivery.",
-            "ta_IN": "In the \"Open: Stock move\" window, click **Save** (red box). The window closes and you are back on the delivery."
+            "en_US": "Click Sales Order smart button",
+            "si_LK": "Click Sales Order smart button",
+            "ta_IN": "Click Sales Order smart button"
           },
           "position": "bottom",
           "run": "click",
           "is_check": false,
           "validation_type": "none",
-          "description": "Check: the product line on the delivery now shows quantity 1.0000 in the Quantity column.",
+          "description": "",
           "description_i18n": {
-            "en_US": "Check: the product line on the delivery now shows quantity 1.0000 in the Quantity column.",
-            "si_LK": "Check: the product line on the delivery now shows quantity 1.0000 in the Quantity column.",
-            "ta_IN": "Check: the product line on the delivery now shows quantity 1.0000 in the Quantity column."
-          },
-          "validation_regex": "",
-          "validation_message": "",
-          "validation_message_i18n": {
             "en_US": "",
             "si_LK": "",
             "ta_IN": ""
-          }
-        },
-        {
-          "sequence": 285,
-          "title": "Save the delivery",
-          "title_i18n": {
-            "en_US": "Save the delivery",
-            "si_LK": "Save the delivery",
-            "ta_IN": "Save the delivery"
-          },
-          "trigger": "[data-hotkey=\"s\"]",
-          "content": "If the **Save** (cloud) icon is shown at the top left next to the delivery number, click it so that the delivery is saved with the serial number.",
-          "content_i18n": {
-            "en_US": "If the **Save** (cloud) icon is shown at the top left next to the delivery number, click it so that the delivery is saved with the serial number.",
-            "si_LK": "If the **Save** (cloud) icon is shown at the top left next to the delivery number, click it so that the delivery is saved with the serial number.",
-            "ta_IN": "If the **Save** (cloud) icon is shown at the top left next to the delivery number, click it so that the delivery is saved with the serial number."
-          },
-          "position": "bottom",
-          "run": "click",
-          "is_check": false,
-          "validation_type": "none",
-          "description": "Check: the cloud icon disappears. Tip: if it was not shown, the delivery was saved already, so go on to the next step.",
-          "description_i18n": {
-            "en_US": "Check: the cloud icon disappears. Tip: if it was not shown, the delivery was saved already, so go on to the next step.",
-            "si_LK": "Check: the cloud icon disappears. Tip: if it was not shown, the delivery was saved already, so go on to the next step.",
-            "ta_IN": "Check: the cloud icon disappears. Tip: if it was not shown, the delivery was saved already, so go on to the next step."
-          },
-          "validation_regex": "",
-          "validation_message": "",
-          "validation_message_i18n": {
-            "en_US": "",
-            "si_LK": "",
-            "ta_IN": ""
-          }
-        },
-        {
-          "sequence": 286,
-          "title": "Click Validate to deliver the goods",
-          "title_i18n": {
-            "en_US": "Click Validate to deliver the goods",
-            "si_LK": "Click Validate to deliver the goods",
-            "ta_IN": "Click Validate to deliver the goods"
-          },
-          "trigger": "[data-hotkey=\"v\"]",
-          "content": "Click the purple **Validate** button at the top left (red box). If Odoo asks a question, confirm it.",
-          "content_i18n": {
-            "en_US": "Click the purple **Validate** button at the top left (red box). If Odoo asks a question, confirm it.",
-            "si_LK": "Click the purple **Validate** button at the top left (red box). If Odoo asks a question, confirm it.",
-            "ta_IN": "Click the purple **Validate** button at the top left (red box). If Odoo asks a question, confirm it."
-          },
-          "position": "bottom",
-          "run": "click",
-          "is_check": false,
-          "validation_type": "none",
-          "description": "Why: this hands the goods to the customer and takes the unit out of stock. Check: the status bar at the top right moves to **Done**. Watch out: Odoo refuses to deliver a serial number that has no stock (\"negative stock\"). Make sure the serial number is in stock before validating, or the delivery will not complete.",
-          "description_i18n": {
-            "en_US": "Why: this hands the goods to the customer and takes the unit out of stock. Check: the status bar at the top right moves to **Done**. Watch out: Odoo refuses to deliver a serial number that has no stock (\"negative stock\"). Make sure the serial number is in stock before validating, or the delivery will not complete.",
-            "si_LK": "Why: this hands the goods to the customer and takes the unit out of stock. Check: the status bar at the top right moves to **Done**. Watch out: Odoo refuses to deliver a serial number that has no stock (\"negative stock\"). Make sure the serial number is in stock before validating, or the delivery will not complete.",
-            "ta_IN": "Why: this hands the goods to the customer and takes the unit out of stock. Check: the status bar at the top right moves to **Done**. Watch out: Odoo refuses to deliver a serial number that has no stock (\"negative stock\"). Make sure the serial number is in stock before validating, or the delivery will not complete."
           },
           "validation_regex": "",
           "validation_message": "",
@@ -1106,490 +1007,28 @@
         },
         {
           "sequence": 287,
-          "title": "Go back to the sales order",
+          "title": "Invoices",
           "title_i18n": {
-            "en_US": "Go back to the sales order",
-            "si_LK": "Go back to the sales order",
-            "ta_IN": "Go back to the sales order"
-          },
-          "trigger": "[data-hotkey=\"b\"]",
-          "content": "The delivery is now **Done**. At the top left, click the sales order number (red box, for example S02729) to go back to the order.",
-          "content_i18n": {
-            "en_US": "The delivery is now **Done**. At the top left, click the sales order number (red box, for example S02729) to go back to the order.",
-            "si_LK": "The delivery is now **Done**. At the top left, click the sales order number (red box, for example S02729) to go back to the order.",
-            "ta_IN": "The delivery is now **Done**. At the top left, click the sales order number (red box, for example S02729) to go back to the order."
-          },
-          "position": "bottom",
-          "run": "click",
-          "is_check": false,
-          "validation_type": "none",
-          "description": "Check: the order opens again and now shows a **Create Invoice** button.",
-          "description_i18n": {
-            "en_US": "Check: the order opens again and now shows a **Create Invoice** button.",
-            "si_LK": "Check: the order opens again and now shows a **Create Invoice** button.",
-            "ta_IN": "Check: the order opens again and now shows a **Create Invoice** button."
-          },
-          "validation_regex": "",
-          "validation_message": "",
-          "validation_message_i18n": {
-            "en_US": "",
-            "si_LK": "",
-            "ta_IN": ""
-          }
-        },
-        {
-          "sequence": 288,
-          "title": "Click Create Invoice to bill the customer",
-          "title_i18n": {
-            "en_US": "Click Create Invoice to bill the customer",
-            "si_LK": "Click Create Invoice to bill the customer",
-            "ta_IN": "Click Create Invoice to bill the customer"
-          },
-          "trigger": "[data-hotkey=\"q\"]",
-          "content": "Click **Create Invoice** (red box). If a small window asks which kind of invoice to create, keep the default \"Regular invoice\" and click **Create Draft Invoice**.",
-          "content_i18n": {
-            "en_US": "Click **Create Invoice** (red box). If a small window asks which kind of invoice to create, keep the default \"Regular invoice\" and click **Create Draft Invoice**.",
-            "si_LK": "Click **Create Invoice** (red box). If a small window asks which kind of invoice to create, keep the default \"Regular invoice\" and click **Create Draft Invoice**.",
-            "ta_IN": "Click **Create Invoice** (red box). If a small window asks which kind of invoice to create, keep the default \"Regular invoice\" and click **Create Draft Invoice**."
-          },
-          "position": "bottom",
-          "run": "click",
-          "is_check": false,
-          "validation_type": "none",
-          "description": "Why: the invoice is the document you give the customer to ask for payment. Check: a draft invoice opens with the customer, the product and the amount.",
-          "description_i18n": {
-            "en_US": "Why: the invoice is the document you give the customer to ask for payment. Check: a draft invoice opens with the customer, the product and the amount.",
-            "si_LK": "Why: the invoice is the document you give the customer to ask for payment. Check: a draft invoice opens with the customer, the product and the amount.",
-            "ta_IN": "Why: the invoice is the document you give the customer to ask for payment. Check: a draft invoice opens with the customer, the product and the amount."
-          },
-          "validation_regex": "",
-          "validation_message": "",
-          "validation_message_i18n": {
-            "en_US": "",
-            "si_LK": "",
-            "ta_IN": ""
-          }
-        },
-        {
-          "sequence": 289,
-          "title": "Click Confirm to post the invoice",
-          "title_i18n": {
-            "en_US": "Click Confirm to post the invoice",
-            "si_LK": "Click Confirm to post the invoice",
-            "ta_IN": "Click Confirm to post the invoice"
-          },
-          "trigger": "[data-hotkey=\"q\"]",
-          "content": "On the draft invoice, click **Confirm** (red box). The invoice gets its final number, for example FTI/2026/00602.",
-          "content_i18n": {
-            "en_US": "On the draft invoice, click **Confirm** (red box). The invoice gets its final number, for example FTI/2026/00602.",
-            "si_LK": "On the draft invoice, click **Confirm** (red box). The invoice gets its final number, for example FTI/2026/00602.",
-            "ta_IN": "On the draft invoice, click **Confirm** (red box). The invoice gets its final number, for example FTI/2026/00602."
-          },
-          "position": "bottom",
-          "run": "click",
-          "is_check": false,
-          "validation_type": "none",
-          "description": "Why: a draft invoice has no accounting effect; confirming it records the sale in the books. Check: the status bar moves to **Posted** and a **Register Payment** button appears.",
-          "description_i18n": {
-            "en_US": "Why: a draft invoice has no accounting effect; confirming it records the sale in the books. Check: the status bar moves to **Posted** and a **Register Payment** button appears.",
-            "si_LK": "Why: a draft invoice has no accounting effect; confirming it records the sale in the books. Check: the status bar moves to **Posted** and a **Register Payment** button appears.",
-            "ta_IN": "Why: a draft invoice has no accounting effect; confirming it records the sale in the books. Check: the status bar moves to **Posted** and a **Register Payment** button appears."
-          },
-          "validation_regex": "",
-          "validation_message": "",
-          "validation_message_i18n": {
-            "en_US": "",
-            "si_LK": "",
-            "ta_IN": ""
-          }
-        },
-        {
-          "sequence": 290,
-          "title": "Click Register Payment to record the money received",
-          "title_i18n": {
-            "en_US": "Click Register Payment to record the money received",
-            "si_LK": "Click Register Payment to record the money received",
-            "ta_IN": "Click Register Payment to record the money received"
-          },
-          "trigger": "[data-hotkey=\"g\"]",
-          "content": "Click **Register Payment** (red box) at the top of the invoice. A payment window opens.",
-          "content_i18n": {
-            "en_US": "Click **Register Payment** (red box) at the top of the invoice. A payment window opens.",
-            "si_LK": "Click **Register Payment** (red box) at the top of the invoice. A payment window opens.",
-            "ta_IN": "Click **Register Payment** (red box) at the top of the invoice. A payment window opens."
-          },
-          "position": "bottom",
-          "run": "click",
-          "is_check": false,
-          "validation_type": "none",
-          "description": "Why: this records that the customer has paid. Check: the Register Payment window opens.",
-          "description_i18n": {
-            "en_US": "Why: this records that the customer has paid. Check: the Register Payment window opens.",
-            "si_LK": "Why: this records that the customer has paid. Check: the Register Payment window opens.",
-            "ta_IN": "Why: this records that the customer has paid. Check: the Register Payment window opens."
-          },
-          "validation_regex": "",
-          "validation_message": "",
-          "validation_message_i18n": {
-            "en_US": "",
-            "si_LK": "",
-            "ta_IN": ""
-          }
-        },
-        {
-          "sequence": 291,
-          "title": "Review the Register Payment window",
-          "title_i18n": {
-            "en_US": "Review the Register Payment window",
-            "si_LK": "Review the Register Payment window",
-            "ta_IN": "Review the Register Payment window"
-          },
-          "trigger": "#lot_id_0_0_0",
-          "content": "The **Register Payment** window shows the Journal, the Payment Method, the Amount and the Payment Date.",
-          "content_i18n": {
-            "en_US": "The **Register Payment** window shows the Journal, the Payment Method, the Amount and the Payment Date.",
-            "si_LK": "The **Register Payment** window shows the Journal, the Payment Method, the Amount and the Payment Date.",
-            "ta_IN": "The **Register Payment** window shows the Journal, the Payment Method, the Amount and the Payment Date."
-          },
-          "position": "bottom",
-          "run": "click",
-          "is_check": false,
-          "validation_type": "none",
-          "description": "Check: the Amount equals the invoice total and the Payment Date is today. Watch out: the Journal may be pre-filled with a bank journal. For a cash sale you must change it to the cash journal (next steps).",
-          "description_i18n": {
-            "en_US": "Check: the Amount equals the invoice total and the Payment Date is today. Watch out: the Journal may be pre-filled with a bank journal. For a cash sale you must change it to the cash journal (next steps).",
-            "si_LK": "Check: the Amount equals the invoice total and the Payment Date is today. Watch out: the Journal may be pre-filled with a bank journal. For a cash sale you must change it to the cash journal (next steps).",
-            "ta_IN": "Check: the Amount equals the invoice total and the Payment Date is today. Watch out: the Journal may be pre-filled with a bank journal. For a cash sale you must change it to the cash journal (next steps)."
-          },
-          "validation_regex": "",
-          "validation_message": "",
-          "validation_message_i18n": {
-            "en_US": "",
-            "si_LK": "",
-            "ta_IN": ""
-          }
-        },
-        {
-          "sequence": 311,
-          "title": "Click the Journal field to choose where the payment is recorded",
-          "title_i18n": {
-            "en_US": "Click the Journal field to choose where the payment is recorded",
-            "si_LK": "Click the Journal field to choose where the payment is recorded",
-            "ta_IN": "Click the Journal field to choose where the payment is recorded"
-          },
-          "trigger": "#journal_id_0",
-          "content": "Click the **Journal** field at the top left of the window. A short list of journals opens.",
-          "content_i18n": {
-            "en_US": "Click the **Journal** field at the top left of the window. A short list of journals opens.",
-            "si_LK": "Click the **Journal** field at the top left of the window. A short list of journals opens.",
-            "ta_IN": "Click the **Journal** field at the top left of the window. A short list of journals opens."
-          },
-          "position": "bottom",
-          "run": "click",
-          "is_check": false,
-          "validation_type": "none",
-          "description": "Why: the journal decides which account the money goes to: cash or bank. Check: the list of journals is open.",
-          "description_i18n": {
-            "en_US": "Why: the journal decides which account the money goes to: cash or bank. Check: the list of journals is open.",
-            "si_LK": "Why: the journal decides which account the money goes to: cash or bank. Check: the list of journals is open.",
-            "ta_IN": "Why: the journal decides which account the money goes to: cash or bank. Check: the list of journals is open."
-          },
-          "validation_regex": "",
-          "validation_message": "",
-          "validation_message_i18n": {
-            "en_US": "",
-            "si_LK": "",
-            "ta_IN": ""
-          }
-        },
-        {
-          "sequence": 312,
-          "title": "Look for Customer Receipts - Cash in the journal list",
-          "title_i18n": {
-            "en_US": "Look for Customer Receipts - Cash in the journal list",
-            "si_LK": "Look for Customer Receipts - Cash in the journal list",
-            "ta_IN": "Look for Customer Receipts - Cash in the journal list"
-          },
-          "trigger": "td.o_data_cell.cursor-pointer:nth-of-type(2) > div.o_field_widget.o_required_modifier > div.o_field_many2one_selection > div.o_input_dropdown > div.o-autocomplete.dropdown > input.o-autocomplete--input.o_input",
-          "content": "In the list, look for **Customer Receipts - Cash**. It is the journal used for payments received in cash.",
-          "content_i18n": {
-            "en_US": "In the list, look for **Customer Receipts - Cash**. It is the journal used for payments received in cash.",
-            "si_LK": "In the list, look for **Customer Receipts - Cash**. It is the journal used for payments received in cash.",
-            "ta_IN": "In the list, look for **Customer Receipts - Cash**. It is the journal used for payments received in cash."
-          },
-          "position": "bottom",
-          "run": "edit",
-          "is_check": false,
-          "validation_type": "none",
-          "description": "Tip: if you do not see it in the short list, choose **Search More...** at the bottom of the list or type \"Cash\" in the field.",
-          "description_i18n": {
-            "en_US": "Tip: if you do not see it in the short list, choose **Search More...** at the bottom of the list or type \"Cash\" in the field.",
-            "si_LK": "Tip: if you do not see it in the short list, choose **Search More...** at the bottom of the list or type \"Cash\" in the field.",
-            "ta_IN": "Tip: if you do not see it in the short list, choose **Search More...** at the bottom of the list or type \"Cash\" in the field."
-          },
-          "validation_regex": "",
-          "validation_message": "",
-          "validation_message_i18n": {
-            "en_US": "",
-            "si_LK": "",
-            "ta_IN": ""
-          }
-        },
-        {
-          "sequence": 313,
-          "title": "Click Search More... to see all the journals",
-          "title_i18n": {
-            "en_US": "Click Search More... to see all the journals",
-            "si_LK": "Click Search More... to see all the journals",
-            "ta_IN": "Click Search More... to see all the journals"
-          },
-          "trigger": "#journal_id_0_0_8",
-          "content": "At the bottom of the dropdown, click **Search More...**. A window opens with every journal.",
-          "content_i18n": {
-            "en_US": "At the bottom of the dropdown, click **Search More...**. A window opens with every journal.",
-            "si_LK": "At the bottom of the dropdown, click **Search More...**. A window opens with every journal.",
-            "ta_IN": "At the bottom of the dropdown, click **Search More...**. A window opens with every journal."
-          },
-          "position": "bottom",
-          "run": "click",
-          "is_check": false,
-          "validation_type": "none",
-          "description": "Check: the full list of journals is shown.",
-          "description_i18n": {
-            "en_US": "Check: the full list of journals is shown.",
-            "si_LK": "Check: the full list of journals is shown.",
-            "ta_IN": "Check: the full list of journals is shown."
-          },
-          "validation_regex": "",
-          "validation_message": "",
-          "validation_message_i18n": {
-            "en_US": "",
-            "si_LK": "",
-            "ta_IN": ""
-          }
-        },
-        {
-          "sequence": 314,
-          "title": "Select Customer Receipts - Cash",
-          "title_i18n": {
-            "en_US": "Select Customer Receipts - Cash",
-            "si_LK": "Select Customer Receipts - Cash",
-            "ta_IN": "Select Customer Receipts - Cash"
-          },
-          "trigger": "tr.o_data_row.o_row_draggable:nth-of-type(4) > td.o_data_cell.cursor-pointer:nth-of-type(2)",
-          "content": "Click the row **Customer Receipts - Cash** (red box).",
-          "content_i18n": {
-            "en_US": "Click the row **Customer Receipts - Cash** (red box).",
-            "si_LK": "Click the row **Customer Receipts - Cash** (red box).",
-            "ta_IN": "Click the row **Customer Receipts - Cash** (red box)."
-          },
-          "position": "bottom",
-          "run": "click",
-          "is_check": false,
-          "validation_type": "none",
-          "description": "Check: the Journal field now shows \"Customer Receipts - Cash\". Watch out: choosing a bank journal by mistake would record the money as a bank deposit.",
-          "description_i18n": {
-            "en_US": "Check: the Journal field now shows \"Customer Receipts - Cash\". Watch out: choosing a bank journal by mistake would record the money as a bank deposit.",
-            "si_LK": "Check: the Journal field now shows \"Customer Receipts - Cash\". Watch out: choosing a bank journal by mistake would record the money as a bank deposit.",
-            "ta_IN": "Check: the Journal field now shows \"Customer Receipts - Cash\". Watch out: choosing a bank journal by mistake would record the money as a bank deposit."
-          },
-          "validation_regex": "",
-          "validation_message": "",
-          "validation_message_i18n": {
-            "en_US": "",
-            "si_LK": "",
-            "ta_IN": ""
-          }
-        },
-        {
-          "sequence": 315,
-          "title": "Click Create Payment to finish the payment",
-          "title_i18n": {
-            "en_US": "Click Create Payment to finish the payment",
-            "si_LK": "Click Create Payment to finish the payment",
-            "ta_IN": "Click Create Payment to finish the payment"
-          },
-          "trigger": "[data-hotkey=\"q\"]",
-          "content": "Click **Create Payment** (red box). The window closes and the invoice is updated.",
-          "content_i18n": {
-            "en_US": "Click **Create Payment** (red box). The window closes and the invoice is updated.",
-            "si_LK": "Click **Create Payment** (red box). The window closes and the invoice is updated.",
-            "ta_IN": "Click **Create Payment** (red box). The window closes and the invoice is updated."
-          },
-          "position": "bottom",
-          "run": "click",
-          "is_check": false,
-          "validation_type": "none",
-          "description": "Check: a green **IN PAYMENT** ribbon appears at the top right of the invoice, or **PAID** if the payment is already reconciled.",
-          "description_i18n": {
-            "en_US": "Check: a green **IN PAYMENT** ribbon appears at the top right of the invoice, or **PAID** if the payment is already reconciled.",
-            "si_LK": "Check: a green **IN PAYMENT** ribbon appears at the top right of the invoice, or **PAID** if the payment is already reconciled.",
-            "ta_IN": "Check: a green **IN PAYMENT** ribbon appears at the top right of the invoice, or **PAID** if the payment is already reconciled."
-          },
-          "validation_regex": "",
-          "validation_message": "",
-          "validation_message_i18n": {
-            "en_US": "",
-            "si_LK": "",
-            "ta_IN": ""
-          }
-        },
-        {
-          "sequence": 316,
-          "title": "Click the Sale Orders button to see the original order",
-          "title_i18n": {
-            "en_US": "Click the Sale Orders button to see the original order",
-            "si_LK": "Click the Sale Orders button to see the original order",
-            "ta_IN": "Click the Sale Orders button to see the original order"
-          },
-          "trigger": "button[name=\"action_view_source_sale_orders\"]",
-          "content": "At the top of the invoice, click the **Sale Orders** button (red box). The sales order this invoice came from opens.",
-          "content_i18n": {
-            "en_US": "At the top of the invoice, click the **Sale Orders** button (red box). The sales order this invoice came from opens.",
-            "si_LK": "At the top of the invoice, click the **Sale Orders** button (red box). The sales order this invoice came from opens.",
-            "ta_IN": "At the top of the invoice, click the **Sale Orders** button (red box). The sales order this invoice came from opens."
-          },
-          "position": "bottom",
-          "run": "click",
-          "is_check": false,
-          "validation_type": "none",
-          "description": "Why: it lets you jump between the order and its invoice at any time. Check: the sales order opens.",
-          "description_i18n": {
-            "en_US": "Why: it lets you jump between the order and its invoice at any time. Check: the sales order opens.",
-            "si_LK": "Why: it lets you jump between the order and its invoice at any time. Check: the sales order opens.",
-            "ta_IN": "Why: it lets you jump between the order and its invoice at any time. Check: the sales order opens."
-          },
-          "validation_regex": "",
-          "validation_message": "",
-          "validation_message_i18n": {
-            "en_US": "",
-            "si_LK": "",
-            "ta_IN": ""
-          }
-        },
-        {
-          "sequence": 317,
-          "title": "Click the Invoices button to return to the invoice",
-          "title_i18n": {
-            "en_US": "Click the Invoices button to return to the invoice",
-            "si_LK": "Click the Invoices button to return to the invoice",
-            "ta_IN": "Click the Invoices button to return to the invoice"
+            "en_US": "Invoices",
+            "si_LK": "Invoices",
+            "ta_IN": "Invoices"
           },
           "trigger": "button[name=\"action_view_invoice\"]",
-          "content": "On the sales order, click the **Invoices** button (red box) to go back to the invoice.",
+          "content": "Click the invoice smart button",
           "content_i18n": {
-            "en_US": "On the sales order, click the **Invoices** button (red box) to go back to the invoice.",
-            "si_LK": "On the sales order, click the **Invoices** button (red box) to go back to the invoice.",
-            "ta_IN": "On the sales order, click the **Invoices** button (red box) to go back to the invoice."
+            "en_US": "Click the invoice smart button",
+            "si_LK": "Click the invoice smart button",
+            "ta_IN": "Click the invoice smart button"
           },
           "position": "bottom",
           "run": "click",
           "is_check": false,
           "validation_type": "none",
-          "description": "Check: the invoice opens again.",
+          "description": "",
           "description_i18n": {
-            "en_US": "Check: the invoice opens again.",
-            "si_LK": "Check: the invoice opens again.",
-            "ta_IN": "Check: the invoice opens again."
-          },
-          "validation_regex": "",
-          "validation_message": "",
-          "validation_message_i18n": {
             "en_US": "",
             "si_LK": "",
             "ta_IN": ""
-          }
-        },
-        {
-          "sequence": 318,
-          "title": "Review the finished customer invoice",
-          "title_i18n": {
-            "en_US": "Review the finished customer invoice",
-            "si_LK": "Review the finished customer invoice",
-            "ta_IN": "Review the finished customer invoice"
-          },
-          "trigger": "footer.modal-footer.justify-content-around > button.btn.btn-primary",
-          "content": "The customer invoice is open. At the top right the status bar shows **Posted**, and the customer, the invoice number and the dates are shown.",
-          "content_i18n": {
-            "en_US": "The customer invoice is open. At the top right the status bar shows **Posted**, and the customer, the invoice number and the dates are shown.",
-            "si_LK": "The customer invoice is open. At the top right the status bar shows **Posted**, and the customer, the invoice number and the dates are shown.",
-            "ta_IN": "The customer invoice is open. At the top right the status bar shows **Posted**, and the customer, the invoice number and the dates are shown."
-          },
-          "position": "bottom",
-          "run": "click",
-          "is_check": false,
-          "validation_type": "none",
-          "description": "Check: the invoice number (for example FTI/2026/00602) and the customer name are correct.",
-          "description_i18n": {
-            "en_US": "Check: the invoice number (for example FTI/2026/00602) and the customer name are correct.",
-            "si_LK": "Check: the invoice number (for example FTI/2026/00602) and the customer name are correct.",
-            "ta_IN": "Check: the invoice number (for example FTI/2026/00602) and the customer name are correct."
-          },
-          "validation_regex": "",
-          "validation_message": "",
-          "validation_message_i18n": {
-            "en_US": "",
-            "si_LK": "",
-            "ta_IN": ""
-          }
-        },
-        {
-          "sequence": 319,
-          "title": "Check the invoice lines and the amount due",
-          "title_i18n": {
-            "en_US": "Check the invoice lines and the amount due",
-            "si_LK": "Check the invoice lines and the amount due",
-            "ta_IN": "Check the invoice lines and the amount due"
-          },
-          "trigger": "td[name=\"default_code\"]",
-          "content": "Scroll down to the **Invoice Lines**. They list the serial-number product you sold. At the bottom right you see the Total and the **Amount Due**.",
-          "content_i18n": {
-            "en_US": "Scroll down to the **Invoice Lines**. They list the serial-number product you sold. At the bottom right you see the Total and the **Amount Due**.",
-            "si_LK": "Scroll down to the **Invoice Lines**. They list the serial-number product you sold. At the bottom right you see the Total and the **Amount Due**.",
-            "ta_IN": "Scroll down to the **Invoice Lines**. They list the serial-number product you sold. At the bottom right you see the Total and the **Amount Due**."
-          },
-          "position": "bottom",
-          "run": "click",
-          "is_check": false,
-          "validation_type": "none",
-          "description": "Check: the line shows [27PM LJ20] EY20KP PUMP SHAFT ENGINE, quantity 1, and the **Amount Due is 0.0000** because the customer has paid.",
-          "description_i18n": {
-            "en_US": "Check: the line shows [27PM LJ20] EY20KP PUMP SHAFT ENGINE, quantity 1, and the **Amount Due is 0.0000** because the customer has paid.",
-            "si_LK": "Check: the line shows [27PM LJ20] EY20KP PUMP SHAFT ENGINE, quantity 1, and the **Amount Due is 0.0000** because the customer has paid.",
-            "ta_IN": "Check: the line shows [27PM LJ20] EY20KP PUMP SHAFT ENGINE, quantity 1, and the **Amount Due is 0.0000** because the customer has paid."
-          },
-          "validation_regex": "",
-          "validation_message": "",
-          "validation_message_i18n": {
-            "en_US": "",
-            "si_LK": "",
-            "ta_IN": ""
-          }
-        },
-        {
-          "sequence": 320,
-          "title": "Confirm that the payment is registered",
-          "title_i18n": {
-            "en_US": "Confirm that the payment is registered",
-            "si_LK": "Confirm that the payment is registered",
-            "ta_IN": "Confirm that the payment is registered"
-          },
-          "trigger": "div.o_form_buttons_edit.d-flex > button.btn.btn-primary",
-          "content": "Look at the top right of the invoice: the green **IN PAYMENT** ribbon (red box) shows that the payment has been registered. The sale is now complete.",
-          "content_i18n": {
-            "en_US": "Look at the top right of the invoice: the green **IN PAYMENT** ribbon (red box) shows that the payment has been registered. The sale is now complete.",
-            "si_LK": "Look at the top right of the invoice: the green **IN PAYMENT** ribbon (red box) shows that the payment has been registered. The sale is now complete.",
-            "ta_IN": "Look at the top right of the invoice: the green **IN PAYMENT** ribbon (red box) shows that the payment has been registered. The sale is now complete."
-          },
-          "position": "bottom",
-          "run": "click",
-          "is_check": false,
-          "validation_type": "none",
-          "description": "Result: product delivered with its own serial number, customer invoiced, payment recorded. Tip: \"In Payment\" becomes **Paid** after the payment is reconciled with your cash or bank statement.",
-          "description_i18n": {
-            "en_US": "Result: product delivered with its own serial number, customer invoiced, payment recorded. Tip: \"In Payment\" becomes **Paid** after the payment is reconciled with your cash or bank statement.",
-            "si_LK": "Result: product delivered with its own serial number, customer invoiced, payment recorded. Tip: \"In Payment\" becomes **Paid** after the payment is reconciled with your cash or bank statement.",
-            "ta_IN": "Result: product delivered with its own serial number, customer invoiced, payment recorded. Tip: \"In Payment\" becomes **Paid** after the payment is reconciled with your cash or bank statement."
           },
           "validation_regex": "",
           "validation_message": "",

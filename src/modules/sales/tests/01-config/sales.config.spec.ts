@@ -30,6 +30,7 @@
 import type { Page } from '@playwright/test';
 import { test, expect } from '../../../../core/fixtures/index';
 import { uniqueName } from '../../../../core/utils/RandomDataGenerator';
+import { fieldSel, idSel, nameMapper } from '../../flows/fieldNames';
 import { COMPANY } from '../../flows/flowHelpers';
 
 const TERM_MODEL = 'account.payment.term';
@@ -83,7 +84,10 @@ test.describe('Sales Configuration Setup @module:sales @step:config', () => {
   test.afterEach(async ({ rpc }) => {
     if (partnerIds.length) await rpc.archive('res.partner', partnerIds.splice(0)).catch(() => undefined);
     if (termIds.length) await rpc.archive(TERM_MODEL, termIds.splice(0)).catch(() => undefined);
-    if (groupIds.length) await rpc.callMethod('x_customer_group', 'write', [groupIds.splice(0), { x_active: false }]).catch(() => undefined);
+    if (groupIds.length) {
+      const m = await nameMapper(rpc);
+      await rpc.callMethod(m('x_customer_group'), 'write', [groupIds.splice(0), { [m('x_active')]: false }]).catch(() => undefined);
+    }
   });
 
   test('1. Payment Terms list opens from Accounting > Configuration @smoke', async ({ page }) => {
@@ -120,16 +124,17 @@ test.describe('Sales Configuration Setup @module:sales @step:config', () => {
     // Customer Group and Payment Type are required (Studio) fields on the customer form → fill them so Save works
     const [co] = await rpc.searchRead<{ id: number }>('res.company', [['name', '=', COMPANY]], ['id'], { limit: 1 });
     if (!co) throw new Error(`Company "${COMPANY}" not found.`);
-    const groups = await rpc.searchRead<{ id: number; x_studio_company_id: [number, string] | false }>(
-      'x_customer_group', [['x_active', '=', true]], ['x_studio_company_id'], { order: 'id' });
-    let groupId = groups.find(g => g.x_studio_company_id && g.x_studio_company_id[0] === co.id)?.id;
+    const m = await nameMapper(rpc);
+    const groups = await rpc.searchRead<Record<string, unknown>>(
+      m('x_customer_group'), [[m('x_active'), '=', true]], [m('x_studio_company_id')], { order: 'id' });
+    let groupId = groups.find(g => { const c = g[m('x_studio_company_id')]; return Array.isArray(c) && c[0] === co.id; })?.id as number | undefined;
     if (!groupId) {
       // no active group for this company → make one for the test (removed again in afterEach)
       const [term] = await rpc.searchRead<{ id: number }>('account.payment.term', [], ['id'], { limit: 1 });
       const [acc] = await rpc.searchRead<{ id: number }>('account.account', [['account_type', '=', 'asset_receivable']], ['id'], { limit: 1 });
-      groupId = await rpc.callMethod<number>('x_customer_group', 'create', [{
-        x_name: uniqueName('Config Group'), x_studio_company_id: co.id,
-        x_studio_payment_term: term?.id, x_studio_receivable_account: acc?.id,
+      groupId = await rpc.callMethod<number>(m('x_customer_group'), 'create', [{
+        [m('x_name')]: uniqueName('Config Group'), [m('x_studio_company_id')]: co.id,
+        [m('x_studio_payment_term')]: term?.id, [m('x_studio_receivable_account')]: acc?.id,
       }], { context: { allowed_company_ids: [co.id], company_id: co.id } });
       groupIds.push(groupId);
     }
@@ -142,7 +147,7 @@ test.describe('Sales Configuration Setup @module:sales @step:config', () => {
       }).catch(() => []);
     const idOf = (v: unknown) => (Array.isArray(v) ? (v[0] as number) : false);
     const partnerId = await rpc.callMethod<number>('res.partner', 'create', [{
-      name: uniqueName('Config Customer'), customer_rank: 1, x_studio_customer_group: groupId, x_studio_payment_method: 'Cash',
+      name: uniqueName('Config Customer'), customer_rank: 1, [m('x_studio_customer_group')]: groupId, [m('x_studio_payment_method')]: 'Cash',
       ...(ref ? {
         property_account_receivable_id: idOf(ref.property_account_receivable_id),
         property_account_payable_id: idOf(ref.property_account_payable_id),
@@ -223,7 +228,6 @@ test.describe('Sales Teams Configuration @module:sales @step:config', () => {
   });
 });
 
-const GROUP_MODEL = 'x_customer_group';
 // Studio generates this menu's xmlid with a random suffix on every build → match the prefix or the label
 const GROUP_MENU = '[data-menu-xmlid^="studio_customization.sales_customer_group"], .dropdown-menu a:has-text("Customer Groups")';
 
@@ -244,9 +248,10 @@ test.describe('Customer Groups Configuration @module:sales @step:config', () => 
   const groupIds: number[] = [];
 
   test.afterEach(async ({ rpc }) => {
-    // customer groups use x_active (not "active") → deactivate instead of deleting
+    // customer groups use x_active (Studio build) / active (modules build) → deactivate instead of deleting
     if (groupIds.length) {
-      await rpc.callMethod(GROUP_MODEL, 'write', [groupIds.splice(0), { x_active: false }]).catch(() => undefined);
+      const m = await nameMapper(rpc);
+      await rpc.callMethod(m('x_customer_group'), 'write', [groupIds.splice(0), { [m('x_active')]: false }]).catch(() => undefined);
     }
   });
 
@@ -259,12 +264,13 @@ test.describe('Customer Groups Configuration @module:sales @step:config', () => 
     const name = uniqueName('Customer Group');
     await openCustomerGroups(page);
     await page.locator('button.o_list_button_add:visible, button.o-kanban-button-new:visible').first().click();
-    await page.locator('#x_name_0').fill(name);
-    await page.locator('#x_name_0').press('Enter'); // the tour presses Enter after typing the name
+    const nameInput = page.locator(idSel('x_name')).first();
+    await nameInput.fill(name);
+    await nameInput.press('Enter'); // the tour presses Enter after typing the name
     // Payment Term and Receivable Account are required on this build (not in the recorded tour) → fill both
     const [receivable] = await rpc.searchRead<{ code: string }>(
       'account.account', [['account_type', '=', 'asset_receivable']], ['code'], { limit: 1 });
-    const term = page.locator('[name="x_studio_payment_term"] input').first();
+    const term = page.locator(fieldSel('x_studio_payment_term', ' input')).first();
     if (await term.isVisible({ timeout: 3_000 }).catch(() => false) && !(await term.inputValue())) {
       await term.fill('Immediate');
       const termOpt = page.locator('.ui-autocomplete .ui-menu-item', { hasText: 'Immediate Payment' }).first();
@@ -272,7 +278,7 @@ test.describe('Customer Groups Configuration @module:sales @step:config', () => 
       await termOpt.click();
       await expect(term).toHaveValue(/Immediate/);
     }
-    const acc = page.locator('[name="x_studio_receivable_account"] input').first();
+    const acc = page.locator(fieldSel('x_studio_receivable_account', ' input')).first();
     if (receivable && await acc.isVisible({ timeout: 3_000 }).catch(() => false) && !(await acc.inputValue())) {
       await acc.fill(receivable.code);
       const opt = page.locator('.ui-autocomplete .ui-menu-item', { hasText: receivable.code }).first();
@@ -283,7 +289,8 @@ test.describe('Customer Groups Configuration @module:sales @step:config', () => 
     if (await save.isEnabled({ timeout: 3_000 }).catch(() => false)) await save.click();
 
     await expect.poll(async () => {
-      const rows = await rpc.searchRead<{ id: number }>(GROUP_MODEL, [['x_name', '=', name]], ['id']);
+      const m = await nameMapper(rpc);
+      const rows = await rpc.searchRead<{ id: number }>(m('x_customer_group'), [[m('x_name'), '=', name]], ['id']);
       groupIds.push(...rows.map(r => r.id).filter(id => !groupIds.includes(id)));
       return rows.length;
     }, { timeout: 30_000, message: 'the customer group should exist in Odoo after Save' }).toBe(1);
@@ -292,7 +299,8 @@ test.describe('Customer Groups Configuration @module:sales @step:config', () => 
 
   test('3. a saved customer group shows in the Customer Groups list', async ({ page, rpc }) => {
     const name = uniqueName('Customer Group');
-    groupIds.push(await rpc.create(GROUP_MODEL, { x_name: name }) as number);
+    const m = await nameMapper(rpc);
+    groupIds.push(await rpc.create(m('x_customer_group'), { [m('x_name')]: name }) as number);
 
     await openCustomerGroups(page);
     await page.locator('.o_searchview_input').fill(name);
@@ -303,7 +311,8 @@ test.describe('Customer Groups Configuration @module:sales @step:config', () => 
   test('4. a customer group can be chosen on a customer', async ({ page, rpc }) => {
     const [co] = await rpc.searchRead<{ id: number }>('res.company', [['name', '=', COMPANY]], ['id'], { limit: 1 });
     const name = uniqueName('Customer Group');
-    groupIds.push(await rpc.callMethod<number>(GROUP_MODEL, 'create', [{ x_name: name, x_studio_company_id: co?.id }],
+    const m = await nameMapper(rpc);
+    groupIds.push(await rpc.callMethod<number>(m('x_customer_group'), 'create', [{ [m('x_name')]: name, [m('x_studio_company_id')]: co?.id }],
       { context: { allowed_company_ids: co ? [co.id] : [] } }));
 
     await ensureLoggedIn(page);
@@ -316,7 +325,7 @@ test.describe('Customer Groups Configuration @module:sales @step:config', () => 
     await page.locator('.o_menu_sections .dropdown-menu').getByText('Customers').first().click();
     await page.locator('button.o_list_button_add:visible, button.o-kanban-button-new:visible').first().click();
     await page.locator('.o_form_view').waitFor();
-    const field = page.locator('[name="x_studio_customer_group"] input');
+    const field = page.locator(fieldSel('x_studio_customer_group', ' input'));
     await field.fill(name);
     await expect(page.locator('.ui-autocomplete .ui-menu-item', { hasText: name }).first()).toBeVisible({ timeout: 20_000 });
   });
@@ -371,7 +380,7 @@ test.describe('Pricelists Configuration @module:sales @step:config', () => {
 
     // Group Type and Order Payment Method are required on this build (not in the recorded tour)
     for (const [field, value] of [['x_studio_group_type', 'General'], ['x_studio_order_payment_method', 'Cash']]) {
-      const select = page.locator(`[name="${field}"] select`).first();
+      const select = page.locator(fieldSel(field, ' select')).first();
       if (await select.isVisible({ timeout: 3_000 }).catch(() => false)) await select.selectOption(value);
     }
     await page.locator('td.o_field_x2many_list_row_add > a').first().click(); // Add a line
@@ -399,7 +408,7 @@ test.describe('Pricelists Configuration @module:sales @step:config', () => {
     }
     // Group Type and Order Payment Method are required on this build (not in the recorded tour)
     for (const [field, value] of [['x_studio_group_type', 'General'], ['x_studio_order_payment_method', 'Cash']]) {
-      const sel = page.locator(`[name="${field}"] select`).first();
+      const sel = page.locator(fieldSel(field, ' select')).first();
       if (await sel.isVisible({ timeout: 3_000 }).catch(() => false)) await sel.selectOption(value);
     }
     await page.locator('.o_form_button_save:visible').first().click();

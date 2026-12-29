@@ -128,8 +128,8 @@ test.describe.serial('Cash order with profit margin control: margin approval, in
     });
     orderUrl = page.url();
     expect(orderNumber).toMatch(/^S\d+/);
-    await expect(page.locator('[name="x_studio_order_payment_method"] select').first()).toHaveValue(/cash/i);
-    await expect(page.locator('[name="x_studio_quotation_type"] select').first()).toHaveValue(/sales/i).catch(() => {});
+    await expect(page.locator('[name="x_studio_order_payment_method"] select, [name="order_payment_method"] select').first()).toHaveValue(/cash/i);
+    await expect(page.locator('[name="x_studio_quotation_type"] select, [name="quotation_type"] select').first()).toHaveValue(/sales/i).catch(() => {});
     await expect(page.locator('.o_data_row').first()).toContainText(PRODUCT_CODE);
     await page.getByRole('tab', { name: /other\s*info/i }).click();
     await expect(page.locator('[name="payment_term_id"] input').first()).toHaveValue(/immediate/i);

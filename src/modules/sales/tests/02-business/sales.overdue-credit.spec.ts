@@ -55,7 +55,7 @@ test.describe.serial('Overdue credit sales order: approval, invoice and cash rec
     orderNumber = await createQuotation(page, { customer: CUSTOMER, paymentType: 'Credit', paymentTerm: '14 Days' });
     orderUrl = page.url();
     expect(orderNumber).toMatch(/^S\d+/);
-    await expect(page.locator('[name="x_studio_order_payment_method"] select').first()).toHaveValue(/credit/i);
+    await expect(page.locator('[name="x_studio_order_payment_method"] select, [name="order_payment_method"] select').first()).toHaveValue(/credit/i);
     await page.getByRole('tab', { name: /other\s*info/i }).click();
     await expect(page.locator('[name="payment_term_id"] input').first()).toHaveValue(/14 days/i);
   });

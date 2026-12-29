@@ -56,7 +56,7 @@ test.describe.serial('High discount cash sales order: over-commission approval, 
     orderNumber = await createQuotation(page, { customer: CUSTOMER, paymentType: 'Cash', discount: DISCOUNT });
     orderUrl = page.url();
     expect(orderNumber).toMatch(/^S\d+/);
-    await expect(page.locator('[name="x_studio_order_payment_method"] select').first()).toHaveValue(/cash/i);
+    await expect(page.locator('[name="x_studio_order_payment_method"] select, [name="order_payment_method"] select').first()).toHaveValue(/cash/i);
     await expect(page.locator('.o_data_row [name="discount"]').first()).toContainText(String(DISCOUNT));
     await page.getByRole('tab', { name: /other\s*info/i }).click();
     await expect(page.locator('[name="payment_term_id"] input').first()).toHaveValue(/immediate/i);

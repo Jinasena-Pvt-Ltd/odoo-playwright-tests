@@ -103,10 +103,10 @@ test('Cash Sales Order tour replay', async ({ page }) => {
   await shotThenClick(page, 60, 'select-customer', option(page, 'abc'));
 
   // 70/80 — selections (highlight the field after choosing, so the chosen value is visible)
-  const paymentType = page.locator('#x_studio_order_payment_method_0');
+  const paymentType = page.locator('#order_payment_method_0, #x_studio_order_payment_method_0');
   await paymentType.selectOption({ label: 'Cash' });
   await shot(page, 70, 'payment-type', paymentType);
-  const quotationType = page.locator('#x_studio_quotation_type_0');
+  const quotationType = page.locator('#quotation_type_0, #x_studio_quotation_type_0');
   await quotationType.selectOption({ label: 'Sales' });
   await shot(page, 80, 'quotation-type', quotationType);
 
@@ -119,6 +119,9 @@ test('Cash Sales Order tour replay', async ({ page }) => {
   await shot(page, 100, 'search-product', productInput);
   await shotThenClick(page, 110, 'select-product', option(page, '[02BB 023] BALL BEARING 6202-2RS'));
   await shotThenClick(page, 120, 'quantity', page.locator('td[name="product_uom_qty"]').first());
+
+  // 125 — discount cell (new step in the updated tour)
+  await shotThenClick(page, 125, 'discount', page.locator('td[name="discount"]').first());
 
   // 130–183 — Other Info tab
   await shotThenClick(page, 130, 'other-info', page.locator('a[name="other_information"]'));
@@ -135,7 +138,11 @@ test('Cash Sales Order tour replay', async ({ page }) => {
   const whInput = await openMany2one(page, 'warehouse_id');
   await shot(page, 181, 'warehouse', whInput);
   await shotThenClick(page, 182, 'warehouse-search-more', page.getByText('Search More...').first());
-  await shotThenClick(page, 183, 'warehouse-selected', listRow(page, 'JAM Warehouse Ekala'));
+  const whRow = listRow(page, 'JAM Warehouse Ekala');
+  const whTarget = (await whRow.isVisible({ timeout: 5_000 }).catch(() => false))
+    ? whRow
+    : page.locator('.modal .o_data_row, .o_list_table .o_data_row').first(); // this database has no Ekala warehouse
+  await shotThenClick(page, 183, 'warehouse-selected', whTarget);
 
   // --- real records are created from here on: only replayed when CONFIRM_REAL_RECORDS=true ---
   if (process.env.CONFIRM_REAL_RECORDS !== 'true') return;
@@ -157,7 +164,7 @@ test('Cash Sales Order tour replay', async ({ page }) => {
   const journalInput = await openMany2one(page, 'journal_id');
   await shot(page, 193, 'journal', journalInput);
   await shotThenClick(page, 194, 'journal-search-more', page.getByText('Search More...').first());
-  await shotThenClick(page, 195, 'journal-selected', listRow(page, 'Customer Receipts - Cash'));
+  await shotThenClick(page, 195, 'journal-selected', listRow(page, process.env.FLOW_CASH_JOURNAL ?? 'Customer Receipts - Cash'));
 
   await shotThenClick(page, 196, 'create-payment', page.locator('[data-hotkey="q"]').first());
   await page.waitForTimeout(2000);

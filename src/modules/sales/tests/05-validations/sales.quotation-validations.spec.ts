@@ -28,7 +28,7 @@ interface FieldCase { type: 'Cash' | 'Credit'; customer: string; fields: BlankFi
 const FIELD_CASES: FieldCase[] = [
   { type: 'Cash', customer: CASH_CUSTOMER, fields: BLANK_FIELDS },
   // Credit orders: the fields that differ in meaning for a credit sale.
-  { type: 'Credit', customer: CREDIT_CUSTOMER, fields: BLANK_FIELDS.filter(f => ['partner_id', 'x_studio_order_payment_method', 'payment_term_id'].includes(f.name)) },
+  { type: 'Credit', customer: CREDIT_CUSTOMER, fields: BLANK_FIELDS.filter(f => ['partner_id', 'order_payment_method', 'payment_term_id'].includes(f.name)) },
 ];
 
 test.describe('Sales quotation validations @module:sales @step:validations', () => {

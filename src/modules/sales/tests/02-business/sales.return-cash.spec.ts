@@ -56,7 +56,7 @@ test.describe.serial('Sales return of a cash order @module:sales @step:business 
     orderNumber = await createQuotation(page, { customer: CUSTOMER, paymentType: 'Cash' });
     orderUrl = page.url();
     expect(orderNumber).toMatch(/^S\d+/);
-    await expect(page.locator('[name="x_studio_order_payment_method"] select').first()).toHaveValue(/cash/i);
+    await expect(page.locator('[name="x_studio_order_payment_method"] select, [name="order_payment_method"] select').first()).toHaveValue(/cash/i);
   });
 
   test('2. confirm: quotation becomes a Sales Order', async ({ page, browser }) => {

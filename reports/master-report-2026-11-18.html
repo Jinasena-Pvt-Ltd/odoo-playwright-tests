@@ -193,7 +193,7 @@
   <div class="nav-section">
     <div class="nav-module-label"><span class="mod-dot" style="background:#64748b"></span>sales</div>
     <a class="nav-item" href="#sales-config"><span class="nav-dot green"></span>Config<span class="nav-count">25/25</span></a>
-    <a class="nav-item" href="#sales-business"><span class="nav-dot green"></span>Business<span class="nav-count">66/66</span></a>
+    <a class="nav-item" href="#sales-business"><span class="nav-dot green"></span>Business<span class="nav-count">71/71</span></a>
     <a class="nav-item" href="#sales-reporting"><span class="nav-dot green"></span>Reporting<span class="nav-count">18/18</span></a>
     <a class="nav-item" href="#sales-permissions"><span class="nav-dot green"></span>Permissions<span class="nav-count">7/7</span></a>
     <a class="nav-item" href="#sales-validations"><span class="nav-dot green"></span>Field Validations<span class="nav-count">12/12</span></a>
@@ -216,16 +216,16 @@
     <div class="hero-top">
       <div>
         <div class="hero-title">odoo-playwright-tests — Master E2E Report</div>
-        <div class="hero-sub">1 Modules · 137 tests · 2026-11-18</div>
+        <div class="hero-sub">1 Modules · 142 tests · 2026-11-18</div>
       </div>
       <div class="hero-badge">Auto-generated</div>
     </div>
     <div class="hero-stats">
       <div class="hero-stat"><div class="num">1</div><div class="lbl">Modules</div></div>
       <div class="hero-divider"></div>
-      <div class="hero-stat"><div class="num">137</div><div class="lbl">Total Tests</div></div>
+      <div class="hero-stat"><div class="num">142</div><div class="lbl">Total Tests</div></div>
       <div class="hero-divider"></div>
-      <div class="hero-stat"><div class="num green">136</div><div class="lbl">Passed</div></div>
+      <div class="hero-stat"><div class="num green">141</div><div class="lbl">Passed</div></div>
       <div class="hero-divider"></div>
       <div class="hero-stat"><div class="num red">0</div><div class="lbl">Failed</div></div>
       <div class="hero-divider"></div>
@@ -233,7 +233,7 @@
       
     </div>
     <div class="hero-bar-wrap">
-      <div class="hero-bar-label"><span>Pass rate (of tests that ran)</span><span>100% · 136/136</span></div>
+      <div class="hero-bar-label"><span>Pass rate (of tests that ran)</span><span>100% · 141/141</span></div>
       <div class="hero-bar-bg"><div class="hero-bar-fill" style="width:100%"></div></div>
     </div>
   </div>
@@ -244,17 +244,17 @@
       <div class="module-card-name">sales</div>
       <div class="module-card-sub"></div>
       <div class="module-card-stats">
-        <span class="p">✔ 136</span>
+        <span class="p">✔ 141</span>
         <span class="s">⏭ 1</span>
         
-        <span class="t">of 137</span>
+        <span class="t">of 142</span>
       </div>
       <div class="module-mini-bar">
         <div class="seg-pass" style="width:99%"></div>
         <div class="seg-skip" style="width:1%"></div>
         <div class="seg-fail" style="width:0%"></div>
       </div>
-      <div style="font-size:0.68rem;color:var(--muted);margin-top:6px;">19 spec files</div>
+      <div style="font-size:0.68rem;color:var(--muted);margin-top:6px;">20 spec files</div>
     </div>
   </div>
 
@@ -265,9 +265,9 @@
       <span class="mod-header-icon">📦</span>
       <div>
         <div class="mod-header-title">sales</div>
-        <div class="mod-header-meta">src/modules/sales/ · 19 spec files · 137 tests</div>
+        <div class="mod-header-meta">src/modules/sales/ · 20 spec files · 142 tests</div>
       </div>
-      <div class="mod-header-pills"><span class="pill green">136 passed</span> <span class="pill purple">1 skipped</span></div>
+      <div class="mod-header-pills"><span class="pill green">141 passed</span> <span class="pill purple">1 skipped</span></div>
     </div>
     
     
@@ -840,8 +840,8 @@ async function openProducts(page: Page): Promise&lt;void&gt; {
       <div class="suite-hdr">
         <span class="suite-hdr-icon">💼</span>
         <span class="suite-hdr-title">Business</span>
-        <span class="pill green">66 passed</span>
-        <span class="suite-hdr-file">11 files</span>
+        <span class="pill green">71 passed</span>
+        <span class="suite-hdr-file">12 files</span>
       </div>
       
       <div class="suite-hdr" style="margin-top:4px;">
@@ -1998,7 +1998,7 @@ test.describe.serial('Low-profit product on a bank guarantee customer: Request /
       <div class="suite-hdr" style="margin-top:16px;">
         <span class="suite-hdr-icon">💼</span>
         <span class="suite-hdr-title">sales.quotation-calculations</span>
-        <span class="pill green">1 passed</span>
+        <span class="pill green">2 passed</span>
         <span class="suite-hdr-file">sales.quotation-calculations.spec.ts</span>
       </div>
       <div class="test-list">
@@ -2024,6 +2024,28 @@ test.describe.serial('Low-profit product on a bank guarantee customer: Request /
     const expectedLine = lineSubtotal({ quantity: qty, unitPrice: price, discountPct: discount });
     await test.step(`Line Tax excl. = ${qty} × ${price} × (1 − ${discount}%) = ${expectedLine}`, async () =&gt; {
       expect(Math.abs(shownSubtotal - expectedLine), `line Tax excl. ${shownSubtotal} vs ${expectedLine}`).toBeLessThanOrEqual(TOLERANCE);</pre></details></div>
+        <div class="test-row pass"><span class="test-row-icon">✅</span><span class="test-row-name">taxes follow the tax set on the order lines (e.g. VAT 18%)</span><div class="test-row-tags"><span class="tag ui">UI</span><span class="tag rpc">RPC</span></div><details class="code-snippet"><summary></summary><pre class="code">  test('taxes follow the tax set on the order lines (e.g. VAT 18%)', async ({ page, rpc }) =&gt; {
+    test.setTimeout(180_000);
+    await openSalesApp(page);
+    await switchCompany(page, COMPANY);
+    orderNumber = await createQuotation(page, {
+      customer: CUSTOMER, paymentType: 'Cash', quantity: QUANTITY, unitPrice: UNIT_PRICE,
+    });
+
+    const [order] = await rpc.searchRead&lt;{ id: number; amount_untaxed: number; amount_tax: number; amount_total: number }&gt;(
+      'sale.order', [['name', '=', orderNumber]], ['amount_untaxed', 'amount_tax', 'amount_total'], { limit: 1 });
+    const lines = await rpc.searchRead&lt;{ price_subtotal: number; tax_id: number[] }&gt;(
+      'sale.order.line', [['order_id', '=', order.id], ['display_type', '=', false]], ['price_subtotal', 'tax_id']);
+    const taxIds = [...new Set(lines.flatMap(l =&gt; l.tax_id))];
+    const taxes = taxIds.length
+      ? await rpc.searchRead&lt;{ id: number; name: string; amount: number; amount_type: string; price_include: boolean }&gt;(
+        'account.tax', [['id', 'in', taxIds]], ['name', 'amount', 'amount_type', 'price_include'])
+      : [];
+    test.info().annotations.push({
+      type: 'taxes',
+      description: taxes.length ? taxes.map(t =&gt; `${t.name} (${t.amount}${t.amount_type === 'percent' ? '%' : ''})`).join(', ') : 'no tax on the lines',
+    });
+</pre></details></div>
       </div>
       <div class="suite-hdr" style="margin-top:16px;">
         <span class="suite-hdr-icon">💼</span>
@@ -2348,6 +2370,89 @@ test.describe.serial('Low-profit product on a bank guarantee customer: Request /
 
   test('4. invoice: create and confirm → Posted', async ({ page }) =&gt; {
     test.skip(!invoiceUrl &amp;&amp; !orderUrl, 'No order from step 1');</pre></details></div>
+      </div>
+      <div class="suite-hdr" style="margin-top:16px;">
+        <span class="suite-hdr-icon">💼</span>
+        <span class="suite-hdr-title">sales.tax-invoice</span>
+        <span class="pill green">4 passed</span>
+        <span class="suite-hdr-file">sales.tax-invoice.spec.ts</span>
+      </div>
+      <div class="test-list">
+        <div class="test-row pass"><span class="test-row-icon">✅</span><span class="test-row-name">1. quotation: Cash order with a VAT 18% product → Taxes = 18% of Untaxed</span><div class="test-row-tags"><span class="tag smoke">@smoke</span><span class="tag ui">UI</span><span class="tag rpc">RPC</span></div><details class="code-snippet"><summary></summary><pre class="code">  test('1. quotation: Cash order with a VAT 18% product → Taxes = 18% of Untaxed @smoke', async ({ page, rpc }) =&gt; {
+    test.setTimeout(240_000);
+    const [company] = await rpc.searchRead&lt;{ id: number }&gt;('res.company', [['name', '=', COMPANY]], ['id'], { limit: 1 });
+    const [tax] = await rpc.searchRead&lt;{ id: number; amount: number; amount_type: string }&gt;(
+      'account.tax', [['name', '=', TAX_NAME], ['type_tax_use', '=', 'sale']], ['amount', 'amount_type'], { limit: 1 });
+    expect(tax, `Sales tax &quot;${TAX_NAME}&quot; not found — set FLOW_TAX_NAME`).toBeTruthy();
+    taxPercent = tax.amount;
+
+    productName = uniqueName('Tax Service');
+    productCode = `TSTTAX${Date.now()}`;
+    productId = await rpc.callMethod&lt;number&gt;('product.template', 'create', [{
+      name: productName, default_code: productCode, type: 'service', sale_ok: true, purchase_ok: false,
+      list_price: UNIT_PRICE, invoice_policy: 'order', taxes_id: [[6, 0, [tax.id]]],
+    }], { context: { allowed_company_ids: [company.id], company_id: company.id } });
+
+    orderNumber = await createQuotation(page, {
+      customer: CUSTOMER, paymentType: 'Cash', quantity: QUANTITY, unitPrice: UNIT_PRICE, productCode, productName,
+    });
+    orderUrl = page.url();
+    expect(orderNumber).toMatch(/^S\d+/);
+
+    expectedUntaxed = QUANTITY * UNIT_PRICE;</pre></details></div>
+        <div class="test-row pass"><span class="test-row-icon">✅</span><span class="test-row-name">2. confirm: quotation becomes a Sales Order with the same amounts</span><div class="test-row-tags"><span class="tag ui">UI</span><span class="tag rpc">RPC</span></div><details class="code-snippet"><summary></summary><pre class="code">  test('2. confirm: quotation becomes a Sales Order with the same amounts', async ({ page, browser, rpc }) =&gt; {
+    test.skip(!orderUrl, 'No quotation from step 1');
+    await openRecord(page, orderUrl);
+    await approveAndConfirm(page, browser);
+    await expect(stage(page)).toContainText(/sales order/i);
+    const [order] = await rpc.searchRead&lt;{ amount_untaxed: number; amount_tax: number }&gt;(
+      'sale.order', [['name', '=', orderNumber]], ['amount_untaxed', 'amount_tax'], { limit: 1 });
+    expect(Math.abs(order.amount_untaxed - expectedUntaxed)).toBeLessThanOrEqual(TOLERANCE);
+    expect(Math.abs(order.amount_tax - expectedTax)).toBeLessThanOrEqual(TOLERANCE);
+  });
+
+  test('3. invoice: create and post → tax line booked to a non-Payable account', async ({ page, rpc }) =&gt; {
+    test.setTimeout(240_000);
+    test.skip(!orderUrl, 'No order from step 1');
+    await openRecord(page, orderUrl);
+    const invoiceNumber = await createInvoice(page); // also runs the generic tax check (Untaxed / Tax / Total = order's)
+    await expect(stage(page)).toContainText(/posted/i);
+
+    const [inv] = await rpc.searchRead&lt;{ id: number; amount_untaxed: number; amount_tax: number; amount_total: number }&gt;(
+      'account.move', [['name', '=', invoiceNumber], ['move_type', '=', 'out_invoice']],
+      ['amount_untaxed', 'amount_tax', 'amount_total'], { limit: 1 });
+    await test.step(`Invoice Untaxed ${expectedUntaxed} · Taxes ${expectedTax} · Total ${expectedUntaxed + expectedTax}`, async () =&gt; {</pre></details></div>
+        <div class="test-row pass"><span class="test-row-icon">✅</span><span class="test-row-name">3. invoice: create and post → tax line booked to a non-Payable account</span><div class="test-row-tags"><span class="tag ui">UI</span><span class="tag rpc">RPC</span></div><details class="code-snippet"><summary></summary><pre class="code">  test('3. invoice: create and post → tax line booked to a non-Payable account', async ({ page, rpc }) =&gt; {
+    test.setTimeout(240_000);
+    test.skip(!orderUrl, 'No order from step 1');
+    await openRecord(page, orderUrl);
+    const invoiceNumber = await createInvoice(page); // also runs the generic tax check (Untaxed / Tax / Total = order's)
+    await expect(stage(page)).toContainText(/posted/i);
+
+    const [inv] = await rpc.searchRead&lt;{ id: number; amount_untaxed: number; amount_tax: number; amount_total: number }&gt;(
+      'account.move', [['name', '=', invoiceNumber], ['move_type', '=', 'out_invoice']],
+      ['amount_untaxed', 'amount_tax', 'amount_total'], { limit: 1 });
+    await test.step(`Invoice Untaxed ${expectedUntaxed} · Taxes ${expectedTax} · Total ${expectedUntaxed + expectedTax}`, async () =&gt; {
+      expect(Math.abs(inv.amount_untaxed - expectedUntaxed)).toBeLessThanOrEqual(TOLERANCE);
+      expect(Math.abs(inv.amount_tax - expectedTax)).toBeLessThanOrEqual(TOLERANCE);
+      expect(Math.abs(inv.amount_total - (expectedUntaxed + expectedTax))).toBeLessThanOrEqual(TOLERANCE);
+    });
+
+    const taxLines = await rpc.searchRead&lt;{ account_id: [number, string]; credit: number }&gt;(
+      'account.move.line', [['move_id', '=', inv.id], ['tax_line_id', '!=', false]], ['account_id', 'credit']);
+    expect(taxLines.length, 'the posted invoice should have a tax journal line').toBeGreaterThan(0);
+    const accounts = await rpc.searchRead&lt;{ code: string; account_type: string }&gt;(
+      'account.account', [['id', 'in', taxLines.map(l =&gt; l.account_id[0])]], ['code', 'account_type']);
+    await test.step(`Tax booked to ${accounts.map(a =&gt; `${a.code} (${a.account_type})`).join(', ')}`, async () =&gt; {</pre></details></div>
+        <div class="test-row pass"><span class="test-row-icon">✅</span><span class="test-row-name">4. cleanup: the test product is archived</span><div class="test-row-tags"><span class="tag rpc">RPC</span></div><details class="code-snippet"><summary></summary><pre class="code">  test('4. cleanup: the test product is archived', async ({ rpc }) =&gt; {
+    expect(productId, 'the test product should have been created in step 1').toBeGreaterThan(0);
+    await rpc.archive('product.template', [productId]);
+    const rows = await rpc.searchRead&lt;{ id: number }&gt;('product.template', [['default_code', '=', productCode]], ['id']);
+    expect(rows, 'the test product should be archived (not found by the normal search)').toHaveLength(0);
+    productId = 0;
+  });
+});
+</pre></details></div>
       </div>
     </div>
 
