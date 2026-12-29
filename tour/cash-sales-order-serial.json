@@ -182,13 +182,46 @@
         },
         {
           "sequence": 60,
+          "title": "",
+          "title_i18n": {
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
+          },
+          "trigger": "div.o_cell.o_wrap_input > div.o_field_widget.o_required_modifier > div.o_field_many2one_selection > div.o_input_dropdown > div.o-autocomplete.dropdown > input.o-autocomplete--input.o_input",
+          "content": "Type the customer's name \"abc\"",
+          "content_i18n": {
+            "en_US": "Type the customer's name \"abc\"",
+            "si_LK": "Type the customer's name \"abc\"",
+            "ta_IN": "Type the customer's name \"abc\""
+          },
+          "position": "bottom",
+          "run": "edit",
+          "is_check": false,
+          "validation_type": "none",
+          "description": "",
+          "description_i18n": {
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
+          },
+          "validation_regex": "",
+          "validation_message": "",
+          "validation_message_i18n": {
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
+          }
+        },
+        {
+          "sequence": 61,
           "title": "abc",
           "title_i18n": {
             "en_US": "abc",
             "si_LK": "abc",
             "ta_IN": "abc"
           },
-          "trigger": "#autocomplete_0_1",
+          "trigger": "#autocomplete_0_0",
           "content": "Select a customer",
           "content_i18n": {
             "en_US": "Select a customer",
@@ -214,7 +247,7 @@
           }
         },
         {
-          "sequence": 70,
+          "sequence": 62,
           "title": "Cash Credit",
           "title_i18n": {
             "en_US": "Cash Credit",
@@ -247,7 +280,7 @@
           }
         },
         {
-          "sequence": 80,
+          "sequence": 63,
           "title": "Sales Project Repair",
           "title_i18n": {
             "en_US": "Sales Project Repair",
@@ -280,7 +313,7 @@
           }
         },
         {
-          "sequence": 90,
+          "sequence": 64,
           "title": "Add a product",
           "title_i18n": {
             "en_US": "Add a product",
@@ -313,7 +346,7 @@
           }
         },
         {
-          "sequence": 100,
+          "sequence": 65,
           "title": "",
           "title_i18n": {
             "en_US": "",
@@ -346,7 +379,7 @@
           }
         },
         {
-          "sequence": 110,
+          "sequence": 66,
           "title": "[JMC6] Multi Chopper 6Hp (Tractor Type)",
           "title_i18n": {
             "en_US": "[JMC6] Multi Chopper 6Hp (Tractor Type)",
@@ -379,7 +412,40 @@
           }
         },
         {
-          "sequence": 120,
+          "sequence": 67,
+          "title": "0.00",
+          "title_i18n": {
+            "en_US": "0.00",
+            "si_LK": "0.00",
+            "ta_IN": "0.00"
+          },
+          "trigger": "td.o_data_cell.cursor-pointer:nth-of-type(11) > div.o_field_widget.o_field_float > input.o_input",
+          "content": "Add the Discount, if available",
+          "content_i18n": {
+            "en_US": "Add the Discount, if available",
+            "si_LK": "Add the Discount, if available",
+            "ta_IN": "Add the Discount, if available"
+          },
+          "position": "bottom",
+          "run": "click",
+          "is_check": false,
+          "validation_type": "none",
+          "description": "",
+          "description_i18n": {
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
+          },
+          "validation_regex": "",
+          "validation_message": "",
+          "validation_message_i18n": {
+            "en_US": "",
+            "si_LK": "",
+            "ta_IN": ""
+          }
+        },
+        {
+          "sequence": 68,
           "title": "Other Info",
           "title_i18n": {
             "en_US": "Other Info",
@@ -412,7 +478,7 @@
           }
         },
         {
-          "sequence": 130,
+          "sequence": 69,
           "title": "90 Days",
           "title_i18n": {
             "en_US": "90 Days",
@@ -445,7 +511,7 @@
           }
         },
         {
-          "sequence": 140,
+          "sequence": 70,
           "title": "Immediate Payment",
           "title_i18n": {
             "en_US": "Immediate Payment",
@@ -478,106 +544,7 @@
           }
         },
         {
-          "sequence": 150,
-          "title": "Colombo Sales Centre",
-          "title_i18n": {
-            "en_US": "Colombo Sales Centre",
-            "si_LK": "Colombo Sales Centre",
-            "ta_IN": "Colombo Sales Centre"
-          },
-          "trigger": "#team_id_0",
-          "content": "Click the Sales Team",
-          "content_i18n": {
-            "en_US": "Click the Sales Team",
-            "si_LK": "Click the Sales Team",
-            "ta_IN": "Click the Sales Team"
-          },
-          "position": "bottom",
-          "run": "click",
-          "is_check": false,
-          "validation_type": "none",
-          "description": "",
-          "description_i18n": {
-            "en_US": "",
-            "si_LK": "",
-            "ta_IN": ""
-          },
-          "validation_regex": "",
-          "validation_message": "",
-          "validation_message_i18n": {
-            "en_US": "",
-            "si_LK": "",
-            "ta_IN": ""
-          }
-        },
-        {
-          "sequence": 160,
-          "title": "Search More...",
-          "title_i18n": {
-            "en_US": "Search More...",
-            "si_LK": "Search More...",
-            "ta_IN": "Search More..."
-          },
-          "trigger": "#team_id_0_0_8",
-          "content": "Click Search More",
-          "content_i18n": {
-            "en_US": "Click Search More",
-            "si_LK": "Click Search More",
-            "ta_IN": "Click Search More"
-          },
-          "position": "bottom",
-          "run": "click",
-          "is_check": false,
-          "validation_type": "none",
-          "description": "",
-          "description_i18n": {
-            "en_US": "",
-            "si_LK": "",
-            "ta_IN": ""
-          },
-          "validation_regex": "",
-          "validation_message": "",
-          "validation_message_i18n": {
-            "en_US": "",
-            "si_LK": "",
-            "ta_IN": ""
-          }
-        },
-        {
-          "sequence": 170,
-          "title": "Colombo Sales Centre",
-          "title_i18n": {
-            "en_US": "Colombo Sales Centre",
-            "si_LK": "Colombo Sales Centre",
-            "ta_IN": "Colombo Sales Centre"
-          },
-          "trigger": "tr.o_data_row.o_row_draggable:nth-of-type(7) > td.o_data_cell.cursor-pointer:nth-of-type(2)",
-          "content": "Click Colombo Sales Centre",
-          "content_i18n": {
-            "en_US": "Click Colombo Sales Centre",
-            "si_LK": "Click Colombo Sales Centre",
-            "ta_IN": "Click Colombo Sales Centre"
-          },
-          "position": "bottom",
-          "run": "click",
-          "is_check": false,
-          "validation_type": "none",
-          "description": "",
-          "description_i18n": {
-            "en_US": "",
-            "si_LK": "",
-            "ta_IN": ""
-          },
-          "validation_regex": "",
-          "validation_message": "",
-          "validation_message_i18n": {
-            "en_US": "",
-            "si_LK": "",
-            "ta_IN": ""
-          }
-        },
-        {
-          "sequence": 180,
+          "sequence": 74,
           "title": "Confirm",
           "title_i18n": {
             "en_US": "Confirm",
@@ -610,7 +577,7 @@
           }
         },
         {
-          "sequence": 190,
+          "sequence": 75,
           "title": "Delivery",
           "title_i18n": {
             "en_US": "Delivery",
@@ -643,7 +610,7 @@
           }
         },
         {
-          "sequence": 200,
+          "sequence": 76,
           "title": "",
           "title_i18n": {
             "en_US": "",
@@ -676,7 +643,7 @@
           }
         },
         {
-          "sequence": 210,
+          "sequence": 77,
           "title": "Save",
           "title_i18n": {
             "en_US": "Save",
@@ -709,7 +676,7 @@
           }
         },
         {
-          "sequence": 220,
+          "sequence": 78,
           "title": "Validate",
           "title_i18n": {
             "en_US": "Validate",
@@ -742,7 +709,7 @@
           }
         },
         {
-          "sequence": 230,
+          "sequence": 79,
           "title": "S01881",
           "title_i18n": {
             "en_US": "S01881",
@@ -775,7 +742,7 @@
           }
         },
         {
-          "sequence": 240,
+          "sequence": 80,
           "title": "Create Invoice",
           "title_i18n": {
             "en_US": "Create Invoice",
@@ -808,7 +775,7 @@
           }
         },
         {
-          "sequence": 250,
+          "sequence": 81,
           "title": "Confirm",
           "title_i18n": {
             "en_US": "Confirm",
@@ -841,7 +808,7 @@
           }
         },
         {
-          "sequence": 260,
+          "sequence": 82,
           "title": "Register Payment",
           "title_i18n": {
             "en_US": "Register Payment",
@@ -874,7 +841,7 @@
           }
         },
         {
-          "sequence": 281,
+          "sequence": 83,
           "title": "12345",
           "title_i18n": {
             "en_US": "12345",
@@ -907,7 +874,7 @@
           }
         },
         {
-          "sequence": 282,
+          "sequence": 84,
           "title": "Cash",
           "title_i18n": {
             "en_US": "Cash",
@@ -940,7 +907,7 @@
           }
         },
         {
-          "sequence": 283,
+          "sequence": 85,
           "title": "Create Payment",
           "title_i18n": {
             "en_US": "Create Payment",
@@ -973,7 +940,7 @@
           }
         },
         {
-          "sequence": 284,
+          "sequence": 86,
           "title": "Sale Orders",
           "title_i18n": {
             "en_US": "Sale Orders",
@@ -1006,7 +973,7 @@
           }
         },
         {
-          "sequence": 287,
+          "sequence": 87,
           "title": "Invoices",
           "title_i18n": {
             "en_US": "Invoices",
