@@ -1,0 +1,10 @@
+# Secrets
+.env
+
+# Business data
+*.xlsx
+*.csv
+
+# Temporary files
+~$*
+__pycache__/
